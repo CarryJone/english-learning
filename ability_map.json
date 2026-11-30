@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-27",
+  "updatedAt": "2026-11-30",
   "weekStartsOn": "monday",
   "abilities": {
     "travelSpeaking": {
@@ -45,6 +45,26 @@
     }
   },
   "sessions": [
+    {
+      "date": "2026-11-30",
+      "day": 162,
+      "title": "A Free Afternoon Without My Bag",
+      "url": "daily/2026-11-30/",
+      "primary": [
+        "travelSpeaking",
+        "publicEnglish"
+      ],
+      "secondary": [
+        "dailyResponse"
+      ],
+      "evidence": [
+        "Mission: leave a backpack before check-in and collect it after six.",
+        "Input: hotel bag-storage sign. Find who gets free storage and what to keep.",
+        "Can I leave my bag here before check-in?",
+        "Where do I pick it up after six?",
+        "Listen for the price and the after-eight pickup point in a new theater dialogue."
+      ]
+    },
     {
       "date": "2026-11-27",
       "day": 161,

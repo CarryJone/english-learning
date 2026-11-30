@@ -4979,6 +4979,36 @@
       "reviewCount": 0,
       "nextReview": "2026-11-28",
       "lastReviewedDate": null
+    },
+    {
+      "word": "backpack",
+      "partOfSpeech": "n.",
+      "chineseMeaning": "後背包",
+      "exampleSentence": "Can I leave my backpack here?",
+      "dateAdded": "2026-11-30",
+      "reviewCount": 0,
+      "nextReview": "2026-12-01",
+      "lastReviewedDate": null
+    },
+    {
+      "word": "guest",
+      "partOfSpeech": "n.",
+      "chineseMeaning": "房客；訪客",
+      "exampleSentence": "Bag storage is free for hotel guests.",
+      "dateAdded": "2026-11-30",
+      "reviewCount": 0,
+      "nextReview": "2026-12-01",
+      "lastReviewedDate": null
+    },
+    {
+      "word": "slip",
+      "partOfSpeech": "n.",
+      "chineseMeaning": "小紙條；憑條",
+      "exampleSentence": "Keep your claim slip until you pick up your bag.",
+      "dateAdded": "2026-11-30",
+      "reviewCount": 0,
+      "nextReview": "2026-12-01",
+      "lastReviewedDate": null
     }
   ]
 }

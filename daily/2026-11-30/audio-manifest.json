@@ -1,0 +1,239 @@
+{
+  "provider": "kokoro",
+  "speed": 0.8,
+  "language": "en-us",
+  "modelSHA256": "beb0d1848dee9a49da392cc3df26958d46cfa35d321edf434f52949153f0df3a",
+  "voicesSHA256": "bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d",
+  "pauses": {
+    "sameSpeaker": 0.15,
+    "speakerChange": 0.25,
+    "stageChange": 0.4
+  },
+  "sentences": [
+    {
+      "index": 1,
+      "speaker": "narrator",
+      "voice": "af_sarah",
+      "text": "I've got a few hours before I can check in.",
+      "seconds": 2.953333333333333
+    },
+    {
+      "index": 2,
+      "speaker": "narrator",
+      "voice": "af_sarah",
+      "text": "I'd like to see the city without my heavy backpack.",
+      "seconds": 3.5832916666666668
+    },
+    {
+      "index": 3,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "Hi, I've got a room here for tonight.",
+      "seconds": 2.7552916666666665
+    },
+    {
+      "index": 4,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "Sure, let me pull up your booking.",
+      "seconds": 2.6926666666666668
+    },
+    {
+      "index": 5,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "Could I get the name on the booking?",
+      "seconds": 2.6026666666666665
+    },
+    {
+      "index": 6,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "It's under Lin, and I've got the email right here.",
+      "seconds": 3.469333333333333
+    },
+    {
+      "index": 7,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "I've found it, but your room isn't ready yet.",
+      "seconds": 3.498666666666667
+    },
+    {
+      "index": 8,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "Can I leave my bag here before check-in?",
+      "seconds": 2.938625
+    },
+    {
+      "index": 9,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "Of course, it's free for hotel guests.",
+      "seconds": 3.1859583333333332
+    },
+    {
+      "index": 10,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "Great, I've just got this one bag to leave.",
+      "seconds": 3.128
+    },
+    {
+      "index": 11,
+      "speaker": "narrator",
+      "voice": "af_sarah",
+      "text": "I set my backpack down beside the front desk.",
+      "seconds": 3.232
+    },
+    {
+      "index": 12,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "Do you have anything in there you'll need this afternoon?",
+      "seconds": 4.266666666666667
+    },
+    {
+      "index": 13,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "Let me take out my water bottle and phone charger.",
+      "seconds": 3.61
+    },
+    {
+      "index": 14,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "That's everything I need for the afternoon.",
+      "seconds": 2.9913333333333334
+    },
+    {
+      "index": 15,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "Each item gets a number, so here's your claim slip.",
+      "seconds": 4.650666666666667
+    },
+    {
+      "index": 16,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "Keep it with you, and we'll match it to your bag.",
+      "seconds": 3.52
+    },
+    {
+      "index": 17,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "I might stay out late to watch the lights.",
+      "seconds": 2.8192916666666665
+    },
+    {
+      "index": 18,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "Am I allowed to pick it up after six?",
+      "seconds": 2.6813333333333333
+    },
+    {
+      "index": 19,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "If you're back after six, we'll have your bag at the front desk.",
+      "seconds": 4.906666666666666
+    },
+    {
+      "index": 20,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "Sorry, where do I pick it up after six?",
+      "seconds": 2.831958333333333
+    },
+    {
+      "index": 21,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "Right here at the front desk.",
+      "seconds": 2.3893333333333335
+    },
+    {
+      "index": 22,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "Great, I'll keep the slip in my phone case.",
+      "seconds": 3.0539583333333336
+    },
+    {
+      "index": 23,
+      "speaker": "narrator",
+      "voice": "af_sarah",
+      "text": "When I get back, the same clerk's still here.",
+      "seconds": 3.0072916666666667
+    },
+    {
+      "index": 24,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "Hi again, I'm here to pick up my backpack.",
+      "seconds": 3.1493333333333333
+    },
+    {
+      "index": 25,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "Sure, have you still got your claim slip?",
+      "seconds": 3.0933333333333333
+    },
+    {
+      "index": 26,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "Yep, here it is, number twenty-eight.",
+      "seconds": 2.6473333333333335
+    },
+    {
+      "index": 27,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "Is yours the black one?",
+      "seconds": 2.304
+    },
+    {
+      "index": 28,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "Yeah, that's mine, with the little blue tag.",
+      "seconds": 3.074
+    },
+    {
+      "index": 29,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "Here you go.",
+      "seconds": 1.472
+    },
+    {
+      "index": 30,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "Thanks for looking after it.",
+      "seconds": 2.0313333333333334
+    },
+    {
+      "index": 31,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "Of course, and your room's ready now, too.",
+      "seconds": 3.3212916666666668
+    },
+    {
+      "index": 32,
+      "speaker": "narrator",
+      "voice": "af_sarah",
+      "text": "I've seen the lights, and I've got my backpack back.",
+      "seconds": 3.3912916666666666
+    }
+  ],
+  "articleSeconds": 106.95225
+}

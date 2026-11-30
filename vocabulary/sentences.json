@@ -15162,7 +15162,177 @@
       "reviewCount": 0,
       "nextReview": "2026-11-28",
       "lastReviewedDate": null
+    },
+    {
+      "id": "2026-11-30-leave-bag-before-check-in",
+      "type": "sentence",
+      "zhPrompt": "還沒到入住時間，問能不能先把包放在旅館。",
+      "answer": "Can I leave my bag here before check-in?",
+      "sourceDate": "2026-11-30",
+      "sourceTitle": "A Free Afternoon Without My Bag",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv1",
+      "hint": "Can I leave …?",
+      "reviewCount": 0,
+      "nextReview": "2026-12-01",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-11-30-pick-it-up-after-six",
+      "type": "sentence",
+      "zhPrompt": "你可能看完燈才回旅館，問過了六點還可以領包嗎。",
+      "answer": "Am I allowed to pick it up after six?",
+      "sourceDate": "2026-11-30",
+      "sourceTitle": "A Free Afternoon Without My Bag",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv1",
+      "hint": "Am I allowed to …?",
+      "reviewCount": 0,
+      "nextReview": "2026-12-01",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-11-30-free-for-hotel-guests",
+      "type": "sentence",
+      "zhPrompt": "向同行者轉述告示：旅館房客寄放行李是免費的。",
+      "answer": "Bag storage is free for hotel guests.",
+      "sourceDate": "2026-11-30",
+      "sourceTitle": "A Free Afternoon Without My Bag",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv2",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-01",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-11-30-keep-your-claim-slip",
+      "type": "sentence",
+      "zhPrompt": "依告示提醒同伴保留領取憑條。",
+      "answer": "Keep your claim slip.",
+      "sourceDate": "2026-11-30",
+      "sourceTitle": "A Free Afternoon Without My Bag",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv2",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-01",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-11-30-where-after-five",
+      "type": "sentence",
+      "zhPrompt": "角色扮演裡，你聽到行李五點會換地方，追問五點後去哪裡領。",
+      "answer": "Where can I pick it up after five?",
+      "sourceDate": "2026-11-30",
+      "sourceTitle": "A Free Afternoon Without My Bag",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv2",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-01",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-11-30-show-your-slip-at-the-desk",
+      "type": "sentence",
+      "zhPrompt": "同伴問咖啡店旁的櫃檯要看什麼，你告訴他出示領取憑條。",
+      "answer": "Show your claim slip at the desk next to the café.",
+      "sourceDate": "2026-11-30",
+      "sourceTitle": "A Free Afternoon Without My Bag",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv2",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-01",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-11-30-tickets-on-this-level",
+      "type": "sentence",
+      "zhPrompt": "在展覽館用學過的字問，售票處是不是在這一層。",
+      "answer": "Is the ticket desk on this level?",
+      "sourceDate": "2026-11-30",
+      "sourceTitle": "A Free Afternoon Without My Bag",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv2",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-01",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-11-30-lift-to-roof",
+      "type": "sentence",
+      "zhPrompt": "想推嬰兒車去飯店頂樓，問能不能搭電梯上去。",
+      "answer": "Can I take the lift to the roof?",
+      "sourceDate": "2026-11-30",
+      "sourceTitle": "A Free Afternoon Without My Bag",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv2",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-01",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-11-30-pick-it-up-at-the-airport",
+      "type": "sentence",
+      "zhPrompt": "租車網站說取車點可選，你問客服可以在機場取車嗎。",
+      "answer": "Can I pick it up at the airport?",
+      "sourceDate": "2026-11-30",
+      "sourceTitle": "A Free Afternoon Without My Bag",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv2",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-01",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-11-30-breakfast-before-check-in",
+      "type": "context",
+      "zhPrompt": "你提早到度假村，想先吃早餐。問辦好入住前能不能用早餐。",
+      "answer": "Can I have breakfast before check-in?",
+      "sourceDate": "2026-11-30",
+      "sourceTitle": "A Free Afternoon Without My Bag",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv3",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-01",
+      "lastReviewedDate": null
     }
   ],
-  "updatedAt": "2026-11-03"
+  "updatedAt": "2026-11-30"
 }
