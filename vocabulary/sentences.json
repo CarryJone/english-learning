@@ -15176,9 +15176,10 @@
       ],
       "level": "lv1",
       "hint": "Can I leave …?",
-      "reviewCount": 0,
+      "reviewCount": 1,
       "nextReview": "2026-12-01",
-      "lastReviewedDate": null
+      "lastReviewedDate": "2026-11-30",
+      "lastRating": "remembered"
     },
     {
       "id": "2026-11-30-pick-it-up-after-six",
@@ -15193,9 +15194,10 @@
       ],
       "level": "lv1",
       "hint": "Am I allowed to …?",
-      "reviewCount": 0,
+      "reviewCount": 1,
       "nextReview": "2026-12-01",
-      "lastReviewedDate": null
+      "lastReviewedDate": "2026-11-30",
+      "lastRating": "remembered"
     },
     {
       "id": "2026-11-30-free-for-hotel-guests",
@@ -15210,9 +15212,10 @@
       ],
       "level": "lv2",
       "hint": "",
-      "reviewCount": 0,
+      "reviewCount": 1,
       "nextReview": "2026-12-01",
-      "lastReviewedDate": null
+      "lastReviewedDate": "2026-11-30",
+      "lastRating": "remembered"
     },
     {
       "id": "2026-11-30-keep-your-claim-slip",
@@ -15229,7 +15232,8 @@
       "hint": "",
       "reviewCount": 0,
       "nextReview": "2026-12-01",
-      "lastReviewedDate": null
+      "lastReviewedDate": "2026-11-30",
+      "lastRating": "hinted"
     },
     {
       "id": "2026-11-30-where-after-five",
@@ -15244,9 +15248,10 @@
       ],
       "level": "lv2",
       "hint": "",
-      "reviewCount": 0,
+      "reviewCount": 1,
       "nextReview": "2026-12-01",
-      "lastReviewedDate": null
+      "lastReviewedDate": "2026-11-30",
+      "lastRating": "remembered"
     },
     {
       "id": "2026-11-30-show-your-slip-at-the-desk",
@@ -15261,9 +15266,10 @@
       ],
       "level": "lv2",
       "hint": "",
-      "reviewCount": 0,
+      "reviewCount": 1,
       "nextReview": "2026-12-01",
-      "lastReviewedDate": null
+      "lastReviewedDate": "2026-11-30",
+      "lastRating": "remembered"
     },
     {
       "id": "2026-11-30-tickets-on-this-level",
@@ -15280,7 +15286,8 @@
       "hint": "",
       "reviewCount": 0,
       "nextReview": "2026-12-01",
-      "lastReviewedDate": null
+      "lastReviewedDate": "2026-11-30",
+      "lastRating": "hinted"
     },
     {
       "id": "2026-11-30-lift-to-roof",
@@ -15297,7 +15304,8 @@
       "hint": "",
       "reviewCount": 0,
       "nextReview": "2026-12-01",
-      "lastReviewedDate": null
+      "lastReviewedDate": "2026-11-30",
+      "lastRating": "hinted"
     },
     {
       "id": "2026-11-30-pick-it-up-at-the-airport",
@@ -15312,9 +15320,10 @@
       ],
       "level": "lv2",
       "hint": "",
-      "reviewCount": 0,
+      "reviewCount": 1,
       "nextReview": "2026-12-01",
-      "lastReviewedDate": null
+      "lastReviewedDate": "2026-11-30",
+      "lastRating": "remembered"
     },
     {
       "id": "2026-11-30-breakfast-before-check-in",
@@ -15329,9 +15338,10 @@
       ],
       "level": "lv3",
       "hint": "",
-      "reviewCount": 0,
+      "reviewCount": 1,
       "nextReview": "2026-12-01",
-      "lastReviewedDate": null
+      "lastReviewedDate": "2026-11-30",
+      "lastRating": "remembered"
     }
   ],
   "updatedAt": "2026-11-30"
