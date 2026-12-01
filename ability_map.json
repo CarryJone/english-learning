@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-30",
+  "updatedAt": "2026-12-01",
   "weekStartsOn": "monday",
   "abilities": {
     "travelSpeaking": {
@@ -45,6 +45,26 @@
     }
   },
   "sessions": [
+    {
+      "date": "2026-12-01",
+      "day": 163,
+      "title": "The Date on My Museum Ticket",
+      "url": "daily/2026-12-01/",
+      "primary": [
+        "travelSpeaking",
+        "publicEnglish"
+      ],
+      "secondary": [
+        "dailyResponse"
+      ],
+      "evidence": [
+        "Mission: change a museum ticket to a same-day slot before the train leaves.",
+        "Input: museum ticket policy. Find where to reschedule and how many changes are free.",
+        "Can I reschedule here?",
+        "Can I switch to the two o’clock slot today?",
+        "New listening dialogue: identify the boat departure time and gate."
+      ]
+    },
     {
       "date": "2026-11-30",
       "day": 162,

@@ -15342,7 +15342,177 @@
       "nextReview": "2026-12-01",
       "lastReviewedDate": "2026-11-30",
       "lastRating": "remembered"
+    },
+    {
+      "id": "2026-12-01-switch-to-two",
+      "type": "sentence",
+      "zhPrompt": "你想問可否改到今天兩點的時段。",
+      "answer": "Can I switch to the two o'clock slot today?",
+      "sourceDate": "2026-12-01",
+      "sourceTitle": "The Date on My Museum Ticket",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv1",
+      "hint": "Can I switch to …?",
+      "reviewCount": 0,
+      "nextReview": "2026-12-02",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-01-ask-the-time-again",
+      "type": "sentence",
+      "zhPrompt": "店員講得很快，你沒聽清楚他說幾點。",
+      "answer": "Sorry, what time did you say?",
+      "sourceDate": "2026-12-01",
+      "sourceTitle": "The Date on My Museum Ticket",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv1",
+      "hint": "Sorry, what …?",
+      "reviewCount": 0,
+      "nextReview": "2026-12-02",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-01-change-it-once",
+      "type": "sentence",
+      "zhPrompt": "依告示告訴朋友，票可以免費改期一次。",
+      "answer": "You can change it once for free.",
+      "sourceDate": "2026-12-01",
+      "sourceTitle": "The Date on My Museum Ticket",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv2",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-02",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-01-see-the-ticket-desk",
+      "type": "sentence",
+      "zhPrompt": "依告示告訴旅伴，改期要去售票櫃檯。",
+      "answer": "Go to the ticket desk to change your date.",
+      "sourceDate": "2026-12-01",
+      "sourceTitle": "The Date on My Museum Ticket",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv2",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-02",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-01-slot-after-lunch",
+      "type": "sentence",
+      "zhPrompt": "水族館上午已滿，你問可否改到午餐後的時段。",
+      "answer": "Can I switch to a slot after lunch?",
+      "sourceDate": "2026-12-01",
+      "sourceTitle": "The Date on My Museum Ticket",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv2",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-02",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-01-show-my-old-ticket",
+      "type": "sentence",
+      "zhPrompt": "你已改好水族館的票，想問入場是否要出示舊票。",
+      "answer": "Do I need to show my old ticket?",
+      "sourceDate": "2026-12-01",
+      "sourceTitle": "The Date on My Museum Ticket",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv2",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-02",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-01-save-the-transcript",
+      "type": "sentence",
+      "zhPrompt": "用前幾天學的字問，語音導覽的逐字稿能不能存下來。",
+      "answer": "Can I save the transcript?",
+      "sourceDate": "2026-12-01",
+      "sourceTitle": "The Date on My Museum Ticket",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv2",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-02",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-01-phone-in-backpack",
+      "type": "sentence",
+      "zhPrompt": "你在機場要拿手機找登機證，先跟同行者說手機在背包裡。",
+      "answer": "My phone's in my backpack.",
+      "sourceDate": "2026-12-01",
+      "sourceTitle": "The Date on My Museum Ticket",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv2",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-02",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-01-switch-to-an-outdoor-table",
+      "type": "sentence",
+      "zhPrompt": "餐廳室內有些吵，問能不能換到戶外桌。",
+      "answer": "Can I switch to an outdoor table?",
+      "sourceDate": "2026-12-01",
+      "sourceTitle": "The Date on My Museum Ticket",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv2",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-02",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-01-reschedule-here",
+      "type": "context",
+      "zhPrompt": "你趕不上自行車租借的取車時段，致電門市問能不能在這邊改時間。",
+      "answer": "Can I reschedule here?",
+      "sourceDate": "2026-12-01",
+      "sourceTitle": "The Date on My Museum Ticket",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv3",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-02",
+      "lastReviewedDate": null
     }
   ],
-  "updatedAt": "2026-11-30"
+  "updatedAt": "2026-12-01"
 }

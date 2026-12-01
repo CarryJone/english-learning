@@ -5009,6 +5009,36 @@
       "reviewCount": 0,
       "nextReview": "2026-12-01",
       "lastReviewedDate": null
+    },
+    {
+      "word": "email",
+      "partOfSpeech": "n.",
+      "chineseMeaning": "電子郵件",
+      "exampleSentence": "Can you show me the booking email?",
+      "dateAdded": "2026-12-01",
+      "reviewCount": 0,
+      "nextReview": "2026-12-02",
+      "lastReviewedDate": null
+    },
+    {
+      "word": "reschedule",
+      "partOfSpeech": "v.",
+      "chineseMeaning": "重新安排日期或時間；改期",
+      "exampleSentence": "Can I reschedule my visit?",
+      "dateAdded": "2026-12-01",
+      "reviewCount": 0,
+      "nextReview": "2026-12-02",
+      "lastReviewedDate": null
+    },
+    {
+      "word": "afternoon",
+      "partOfSpeech": "n.",
+      "chineseMeaning": "下午",
+      "exampleSentence": "We've got time this afternoon.",
+      "dateAdded": "2026-12-01",
+      "reviewCount": 0,
+      "nextReview": "2026-12-02",
+      "lastReviewedDate": null
     }
   ]
 }
