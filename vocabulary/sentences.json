@@ -15512,7 +15512,177 @@
       "reviewCount": 0,
       "nextReview": "2026-12-02",
       "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-02-any-open-dock",
+      "type": "sentence",
+      "zhPrompt": "你把租來的單車推到車架旁，問能不能用任一空的車柱。",
+      "answer": "Can I leave the bike in any open dock?",
+      "sourceDate": "2026-12-02",
+      "sourceTitle": "The Green Light at the Bike Dock",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv1",
+      "hint": "Can I leave …?",
+      "reviewCount": 0,
+      "nextReview": "2026-12-03",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-02-look-for-in-the-app",
+      "type": "sentence",
+      "zhPrompt": "綠燈已亮，問工作人員還要在 App 看哪個提示。",
+      "answer": "What should I look for in the app?",
+      "sourceDate": "2026-12-02",
+      "sourceTitle": "The Green Light at the Bike Dock",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv1",
+      "hint": "What should I look for …?",
+      "reviewCount": 0,
+      "nextReview": "2026-12-03",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-02-push-it-in-until-click",
+      "type": "sentence",
+      "zhPrompt": "照指南提醒朋友，把車推進去直到有喀噠一聲。",
+      "answer": "Push the bike in until you hear a click.",
+      "sourceDate": "2026-12-02",
+      "sourceTitle": "The Green Light at the Bike Dock",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv2",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-03",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-02-steady-green-light",
+      "type": "sentence",
+      "zhPrompt": "照指南提醒朋友，要等綠燈持續亮著。",
+      "answer": "Wait for a steady green light.",
+      "sourceDate": "2026-12-02",
+      "sourceTitle": "The Green Light at the Bike Dock",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv2",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-03",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-02-wait-for-key-box",
+      "type": "sentence",
+      "zhPrompt": "要還置物櫃鑰匙，問把鑰匙投入回收盒後要等什麼。",
+      "answer": "What should I wait for after I drop the key in?",
+      "sourceDate": "2026-12-02",
+      "sourceTitle": "The Green Light at the Bike Dock",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv2",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-03",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-02-look-for-on-screen",
+      "type": "sentence",
+      "zhPrompt": "鑰匙回收盒已經嗶一聲，追問畫面上還要看什麼。",
+      "answer": "What should I look for on the screen?",
+      "sourceDate": "2026-12-02",
+      "sourceTitle": "The Green Light at the Bike Dock",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv2",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-03",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-02-under-the-seat",
+      "type": "sentence",
+      "zhPrompt": "坐上遊覽車後，問能不能把背包放座位下面。",
+      "answer": "Can I put my backpack under the seat?",
+      "sourceDate": "2026-12-02",
+      "sourceTitle": "The Green Light at the Bike Dock",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv2",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-03",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-02-leave-it-on-the-rack",
+      "type": "sentence",
+      "zhPrompt": "到了旅館門口，問濕雨傘能不能放架上。",
+      "answer": "Can I leave my umbrella on the rack?",
+      "sourceDate": "2026-12-02",
+      "sourceTitle": "The Green Light at the Bike Dock",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv2",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-03",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-02-look-for-paid",
+      "type": "sentence",
+      "zhPrompt": "教同行者確認停車費已付，請他在 App 裡找 Paid 這個字。",
+      "answer": "Look for ‘Paid’ in the app.",
+      "sourceDate": "2026-12-02",
+      "sourceTitle": "The Green Light at the Bike Dock",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv2",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-03",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-02-wait-for-your-number",
+      "type": "context",
+      "zhPrompt": "你點了外帶餐，問店員要不要等店員叫你的號碼。",
+      "answer": "Should I wait for you to call my number?",
+      "sourceDate": "2026-12-02",
+      "sourceTitle": "The Green Light at the Bike Dock",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv3",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-03",
+      "lastReviewedDate": null
     }
   ],
-  "updatedAt": "2026-12-01"
+  "updatedAt": "2026-12-02"
 }

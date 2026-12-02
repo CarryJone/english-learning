@@ -5039,6 +5039,36 @@
       "reviewCount": 0,
       "nextReview": "2026-12-02",
       "lastReviewedDate": null
+    },
+    {
+      "word": "click",
+      "partOfSpeech": "n.",
+      "chineseMeaning": "喀噠一聲",
+      "exampleSentence": "You'll hear a click when the door shuts.",
+      "dateAdded": "2026-12-02",
+      "reviewCount": 0,
+      "nextReview": "2026-12-03",
+      "lastReviewedDate": null
+    },
+    {
+      "word": "steady",
+      "partOfSpeech": "adj.",
+      "chineseMeaning": "穩定的；持續不閃的",
+      "exampleSentence": "Wait for a steady green light.",
+      "dateAdded": "2026-12-02",
+      "reviewCount": 0,
+      "nextReview": "2026-12-03",
+      "lastReviewedDate": null
+    },
+    {
+      "word": "pull",
+      "partOfSpeech": "v.",
+      "chineseMeaning": "拉",
+      "exampleSentence": "Pull the handle toward you.",
+      "dateAdded": "2026-12-02",
+      "reviewCount": 0,
+      "nextReview": "2026-12-03",
+      "lastReviewedDate": null
     }
   ]
 }

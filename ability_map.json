@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-01",
+  "updatedAt": "2026-12-02",
   "weekStartsOn": "monday",
   "abilities": {
     "travelSpeaking": {
@@ -45,6 +45,26 @@
     }
   },
   "sessions": [
+    {
+      "date": "2026-12-02",
+      "day": 164,
+      "title": "The Green Light at the Bike Dock",
+      "url": "daily/2026-12-02/",
+      "primary": [
+        "onlineReading",
+        "travelSpeaking"
+      ],
+      "secondary": [
+        "dailyResponse"
+      ],
+      "evidence": [
+        "Mission: return the rental bike and confirm the ride has ended.",
+        "Input: app instructions. Wait for a steady green light, then look for Ride ended.",
+        "Which dock should I try next?",
+        "What should I look for in the app?",
+        "New listening dialogue: identify the audio-guide return box location and number of beeps."
+      ]
+    },
     {
       "date": "2026-12-01",
       "day": 163,

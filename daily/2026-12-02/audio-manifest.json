@@ -1,0 +1,260 @@
+{
+  "provider": "kokoro",
+  "speed": 0.8,
+  "language": "en-us",
+  "modelSHA256": "beb0d1848dee9a49da392cc3df26958d46cfa35d321edf434f52949153f0df3a",
+  "voicesSHA256": "bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d",
+  "pauses": {
+    "sameSpeaker": 0.15,
+    "speakerChange": 0.25,
+    "stageChange": 0.4
+  },
+  "sentences": [
+    {
+      "index": 1,
+      "speaker": "narrator",
+      "voice": "af_sarah",
+      "text": "I'm back at the park office with my rental bike.",
+      "seconds": 3.552
+    },
+    {
+      "index": 2,
+      "speaker": "narrator",
+      "voice": "af_sarah",
+      "text": "I open the app's return guide by the office door.",
+      "seconds": 3.7
+    },
+    {
+      "index": 3,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "Hi, can I leave the bike in any open dock?",
+      "seconds": 3.4053333333333335
+    },
+    {
+      "index": 4,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "Sure, any open dock in that rack should work.",
+      "seconds": 3.743333333333333
+    },
+    {
+      "index": 5,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "Do I just push the bike in until it clicks?",
+      "seconds": 2.822
+    },
+    {
+      "index": 6,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "Yeah, push it straight in and listen for a click.",
+      "seconds": 3.52
+    },
+    {
+      "index": 7,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "Okay, I heard a click that time.",
+      "seconds": 2.4992916666666667
+    },
+    {
+      "index": 8,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "Great, now wait for a steady green light.",
+      "seconds": 3.3099583333333333
+    },
+    {
+      "index": 9,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "The light's red, and my ride's still going.",
+      "seconds": 3.1066666666666665
+    },
+    {
+      "index": 10,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "Hang on, let me come out and have a look.",
+      "seconds": 3.21
+    },
+    {
+      "index": 11,
+      "speaker": "narrator",
+      "voice": "af_sarah",
+      "text": "The clerk walks out to the rack beside me.",
+      "seconds": 2.912
+    },
+    {
+      "index": 12,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "Oh, this dock's out of order.",
+      "seconds": 2.3893333333333335
+    },
+    {
+      "index": 13,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "Can I pull the bike back out?",
+      "seconds": 2.1566666666666667
+    },
+    {
+      "index": 14,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "Yeah, it hasn't locked, so it'll come right out.",
+      "seconds": 3.6266666666666665
+    },
+    {
+      "index": 15,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "Does the ride keep running while I move the bike?",
+      "seconds": 3.1506666666666665
+    },
+    {
+      "index": 16,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "Yeah, but it'll stop once you've locked the bike in.",
+      "seconds": 3.934
+    },
+    {
+      "index": 17,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "Which dock should I try next?",
+      "seconds": 2.2132916666666667
+    },
+    {
+      "index": 18,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "If you go past the sign, the last dock's working fine today.",
+      "seconds": 5.327958333333333
+    },
+    {
+      "index": 19,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "Sorry, which dock did you say?",
+      "seconds": 2.3513333333333333
+    },
+    {
+      "index": 20,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "The last one, past the sign.",
+      "seconds": 2.6626666666666665
+    },
+    {
+      "index": 21,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "Okay, I'll walk the bike over there.",
+      "seconds": 2.754
+    },
+    {
+      "index": 22,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "I'll come with you to make sure it locks.",
+      "seconds": 2.8586666666666667
+    },
+    {
+      "index": 23,
+      "speaker": "narrator",
+      "voice": "af_sarah",
+      "text": "At the last dock, I push the bike in again.",
+      "seconds": 3.220625
+    },
+    {
+      "index": 24,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "I've got a green light now.",
+      "seconds": 1.9346666666666668
+    },
+    {
+      "index": 25,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "It's not flashing anymore.",
+      "seconds": 1.9999583333333333
+    },
+    {
+      "index": 26,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "Good, the bike's locked in place.",
+      "seconds": 2.889291666666667
+    },
+    {
+      "index": 27,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "What should I look for in the app?",
+      "seconds": 1.8932916666666666
+    },
+    {
+      "index": 28,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "Look for the words ‘Ride ended’ under your bike number.",
+      "seconds": 4.331333333333333
+    },
+    {
+      "index": 29,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "It's still showing the ride time from before.",
+      "seconds": 3.004
+    },
+    {
+      "index": 30,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "Give it a second to catch up.",
+      "seconds": 2.4106666666666667
+    },
+    {
+      "index": 31,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "There it is.",
+      "seconds": 1.3226666666666667
+    },
+    {
+      "index": 32,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "It says ‘Ride ended’ now.",
+      "seconds": 2.0526666666666666
+    },
+    {
+      "index": 33,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "Great, you're all set.",
+      "seconds": 1.99
+    },
+    {
+      "index": 34,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "Thanks for coming out to check the dock.",
+      "seconds": 2.65
+    },
+    {
+      "index": 35,
+      "speaker": "narrator",
+      "voice": "af_sarah",
+      "text": "I close the app and head back to my hotel.",
+      "seconds": 3.1893333333333334
+    }
+  ],
+  "articleSeconds": 110.74433333333333
+}
