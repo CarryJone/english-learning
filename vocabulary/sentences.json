@@ -15682,7 +15682,177 @@
       "reviewCount": 0,
       "nextReview": "2026-12-03",
       "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-03-is-this-the-airport-train",
+      "type": "sentence",
+      "zhPrompt": "你到月台後，問眼前這班車是不是去機場。",
+      "answer": "Is this the train to the airport?",
+      "sourceDate": "2026-12-03",
+      "sourceTitle": "The Front Half Goes to the Airport",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv1",
+      "hint": "Is this …?",
+      "reviewCount": 0,
+      "nextReview": "2026-12-04",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-03-which-door-with-my-suitcase",
+      "type": "sentence",
+      "zhPrompt": "你拖著大行李箱，問該用哪一扇門。",
+      "answer": "Which door should I use with my suitcase?",
+      "sourceDate": "2026-12-03",
+      "sourceTitle": "The Front Half Goes to the Airport",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv1",
+      "hint": "Which door should I …?",
+      "reviewCount": 0,
+      "nextReview": "2026-12-04",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-03-front-half-only",
+      "type": "sentence",
+      "zhPrompt": "依告示告訴同行者，只有前半段會到機場。",
+      "answer": "Only the front half goes to the airport.",
+      "sourceDate": "2026-12-03",
+      "sourceTitle": "The Front Half Goes to the Airport",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv2",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-04",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-03-splits-at-mill-junction",
+      "type": "sentence",
+      "zhPrompt": "依公告轉述，列車會在 Mill Junction 分成兩段。",
+      "answer": "The train splits at Mill Junction.",
+      "sourceDate": "2026-12-03",
+      "sourceTitle": "The Front Half Goes to the Airport",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv2",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-04",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-03-tram-door",
+      "type": "sentence",
+      "zhPrompt": "往 Hilltown 的列車這扇門故障，問應該從哪裡上車。",
+      "answer": "Where should I get on?",
+      "sourceDate": "2026-12-03",
+      "sourceTitle": "The Front Half Goes to the Airport",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv2",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-04",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-03-use-the-next-door",
+      "type": "sentence",
+      "zhPrompt": "告訴同行者要用往前的下一扇門。",
+      "answer": "Use the next door toward the front.",
+      "sourceDate": "2026-12-03",
+      "sourceTitle": "The Front Half Goes to the Airport",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv2",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-04",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-03-tour-this-afternoon",
+      "type": "sentence",
+      "zhPrompt": "在飯店櫃檯問，今天下午有沒有步行導覽。",
+      "answer": "Is there a walking tour this afternoon?",
+      "sourceDate": "2026-12-03",
+      "sourceTitle": "The Front Half Goes to the Airport",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv2",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-04",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-03-lift-to-the-platform",
+      "type": "sentence",
+      "zhPrompt": "你想避免搬行李上樓，問有沒有電梯能到月台。",
+      "answer": "Is there a lift to the platform?",
+      "sourceDate": "2026-12-03",
+      "sourceTitle": "The Front Half Goes to the Airport",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv2",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-04",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-03-get-on-the-bus",
+      "type": "sentence",
+      "zhPrompt": "在市場旁問站務員，要在哪裡搭接駁公車。",
+      "answer": "Where should I get on the shuttle bus?",
+      "sourceDate": "2026-12-03",
+      "sourceTitle": "The Front Half Goes to the Airport",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv2",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-04",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-03-front-half-of-the-boat",
+      "type": "context",
+      "zhPrompt": "上觀光船前，問能不能坐在船的前半段。",
+      "answer": "Can I sit in the front half of the boat?",
+      "sourceDate": "2026-12-03",
+      "sourceTitle": "The Front Half Goes to the Airport",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv3",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-04",
+      "lastReviewedDate": null
     }
   ],
-  "updatedAt": "2026-12-02"
+  "updatedAt": "2026-12-03"
 }

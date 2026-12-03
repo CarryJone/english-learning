@@ -5069,6 +5069,36 @@
       "reviewCount": 0,
       "nextReview": "2026-12-03",
       "lastReviewedDate": null
+    },
+    {
+      "word": "rear",
+      "partOfSpeech": "adj.",
+      "chineseMeaning": "後方的",
+      "exampleSentence": "The rear half goes to the coast.",
+      "dateAdded": "2026-12-03",
+      "reviewCount": 0,
+      "nextReview": "2026-12-04",
+      "lastReviewedDate": null
+    },
+    {
+      "word": "middle",
+      "partOfSpeech": "n.",
+      "chineseMeaning": "中間",
+      "exampleSentence": "Meet me in the middle of the platform.",
+      "dateAdded": "2026-12-03",
+      "reviewCount": 0,
+      "nextReview": "2026-12-04",
+      "lastReviewedDate": null
+    },
+    {
+      "word": "gap",
+      "partOfSpeech": "n.",
+      "chineseMeaning": "間隙；空隙",
+      "exampleSentence": "There's a small gap by the train door.",
+      "dateAdded": "2026-12-03",
+      "reviewCount": 0,
+      "nextReview": "2026-12-04",
+      "lastReviewedDate": null
     }
   ]
 }

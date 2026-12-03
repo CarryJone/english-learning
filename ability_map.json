@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-02",
+  "updatedAt": "2026-12-03",
   "weekStartsOn": "monday",
   "abilities": {
     "travelSpeaking": {
@@ -45,6 +45,26 @@
     }
   },
   "sessions": [
+    {
+      "date": "2026-12-03",
+      "day": 165,
+      "title": "The Front Half Goes to the Airport",
+      "url": "daily/2026-12-03/",
+      "primary": [
+        "publicEnglish",
+        "travelSpeaking"
+      ],
+      "secondary": [
+        "dailyResponse"
+      ],
+      "evidence": [
+        "Mission: board an airport-bound coach on a train that splits.",
+        "Input: platform sign with coach letters and the split point.",
+        "Which door should I use with my suitcase?",
+        "Do I stay on when the coaches separate?",
+        "New listening dialogue: identify the express bus bay and valid pass."
+      ]
+    },
     {
       "date": "2026-12-02",
       "day": 164,

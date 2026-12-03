@@ -1,10 +1,11 @@
 # 專案當前狀態
 > 用途：短期狀態與下一步接手資訊。
 > 注意：本檔不是開發規則；正式規則請看專案 `AGENTS.md`、`.ai/DECISIONS.md` 或指定的 `SKILL.md`。
-> 最後更新：2026-12-02
+> 最後更新：2026-12-03
 ## 目前目標
 - 維持靜態網站架構，將每日教材發展成以真實任務、可重用語塊、主動提取與 SRS 為核心的個人英文訓練系統。
 ## 目前進度
+- [x] Day 165（2026-12-03）完成 The Front Half Goes to the Airport（M1）。33 句、約 290 字、115.665 秒。16 到期字、4 Bridge、10 Context Recall、5 核心句。通讀核對前半段 A–D 去機場、D 門故障改從 C 上車及分岔時留在車上。直達公車盲聽 28.299 秒。edge 試播 403，使用 Kokoro。Step 5a 掃描 34 檔，9 處候選經音素對齊複核（正文第 14／15／17 句分句、盲聽 1 處句界與 5 處換人），皆符合語意邊界，修正 0 處。完整朗讀對應位置、98 項驗證、35 個 MP3 解碼與 375／390px 互動通過。
 - [x] Day 164（2026-12-02）完成 The Green Light at the Bike Dock（M4）。35 句、278 字、110.744 秒。14 到期字、4 Bridge、10 Context Recall、5 核心句。通讀核對故障車柱、替代車柱、穩定綠燈與 App 完成訊息，語塊轉移到停車繳費與外帶取餐。歸還語音導覽機盲聽 29.193 秒，含兩題與折疊逐字稿。edge 測試 403，使用 Kokoro。98 項驗證、37 個 MP3 解碼及 375／390px 瀏覽器互動通過。
 - [x] Day 163（2026-12-01）完成 The Date on My Museum Ticket（M3）。35 句、271 字、110.531 秒；4 到期字、4 Bridge、10 Context Recall、5 核心句。通讀核對售票櫃檯免費改期一次、三點半新場次及持新票入場；語塊轉移到水族館、餐廳與自行車租借。練習區用新觀光船對話盲聽（29.438 秒），兩題與折疊逐字稿。edge 測試 403，使用 Kokoro；98 項驗證、37 個 MP3 解碼及 375／390px 瀏覽器互動通過。
 - [x] Day 162（2026-11-30）完成 A Free Afternoon Without My Bag（M2）。32 句、269 字、106.952 秒；44 到期字、4 Bridge、10 Context Recall、5 核心句。通讀核對免費寄放對象、領取憑條與晚間櫃檯位置，語塊轉移到租車與度假村。練習區試行劇院寄物盲聽（29.127 秒），兩題與逐字稿折疊。edge 三角色 403，使用 Kokoro；98 項驗證、34 個 MP3 解碼及 375／390px 瀏覽器互動通過。
@@ -18,16 +19,15 @@
 - [x] Day 154（2026-11-16）完成 A Postcard for Dad（M2）。32 句、274 字、107.312 秒，40 到期字、4 Bridge、10 Context Recall、5 核心句。試行有動機的開頭與行動收尾，核對加寄照片、改信封及 £3 總價，唯一追問為聽漏總價，郵局 Role-play 練同語塊。edge 三聲線 403，改用 Kokoro。98 項驗證、33 個 MP3 解碼、手機排版、播放與互動通過。
 - [x] Day 153（2026-11-13）完成 Taking the Tram in the Right Direction（M1）。32 句、285 字、114.623 秒，11 到期字、4 Bridge、10 Context Recall、5 核心句。核對 Park End 行車方向、對街時鐘旁月台及第二站 Central Market 下車。edge 測試 403／逾時，使用 Kokoro。98 項驗證、33 個 MP3 解碼、手機排版、播放與互動通過。
 - [x] Day 152（2026-11-12）完成 Checking Which Park Path Is Open（M4）。29 句、275 字、106.928 秒，27 到期字、4 Bridge、10 Context Recall、5 核心句。通讀核對雨後封閉步道、橋前左轉、南門與平坦花園路。edge 三角色皆 403，使用 Kokoro。98 項驗證、30 個 MP3 解碼、手機排版、播放與互動通過。
-- [x] Day 151（2026-11-11）完成 Asking for the Hot Tea I Ordered（M3）。33 句、276 字、107.706 秒，5 到期字、4 Bridge、10 Context Recall、5 核心句。通讀確認收據為 £2 原味熱茶、同一店員重新泡茶需三分鐘、加蓋後離店。edge 三角色皆 403，使用 Kokoro。98 項驗證、34 個 MP3 解碼、手機排版與互動通過。
 - [x] `The Blue Receipt` 已於 2026-07-14 Day 76 封存；正式內容為 `mission-based`，不可自動續寫 Episode 19。
-- [x] Day 77–164 已完成八十八篇任務型教材；自然口語規則、多聲線與 Survival Lines 自 Day 117 起為常態流程。
+- [x] Day 77–165 已完成八十九篇任務型教材；自然口語規則、多聲線與 Survival Lines 自 Day 117 起為常態流程。
 - [x] 正式教材格式：角色／聲線以 `assets/voices.json` 為準（新頁依 kokoroVoice（af_sarah／af_heart／am_michael／am_fenrir）；歷史 edge 聲線保留，一篇最多 4 個且一個 role 只能代表一個人）、正文不顯示角色前綴、主音檔 1:45–2:30、每天正好 3 個新字、2–3 個目標語塊貫穿 Article / Key Phrases / Role-play / Context Recall。
 - [x] 主播放器支援 `0.75× / 1× / 1.25×`；Day 112 起可切換視覺句子重音。Mission、資訊輸入、Role-play、Context Recall、能力地圖、單字／句子 SRS 與音檔流程均已接通；未新增 Collocation SRS。
 - [x] 2026-09-10 的長期決策（自然口語三規則＋口語片語、角色聲線契約、音檔 105–150 秒、Survival Lines）已寫入 `.ai/DECISIONS.md`；細節以 SKILL 3a.1 / 3a.2 / 3h.1 為準。
 - [x] Survival Lines：`vocabulary/core-phrases.json` 34 句（34 句自 2026-10-01 全數啟用，第二批 16 句已自動加入），選句用 `scripts/pick_core_phrases.py`，音檔在 `assets/core/` 不需每天重生。
 ## 驗證狀態
 - [x] 使用者回饋句子太黏：Kokoro 停頓已改為同角色 0.15／換人 0.25／段落 0.4 秒；語速 0.8 不變，98 checks 與 33 MP3 解碼通過。
-## 目前 Blocker：無；Day 164 本機驗證通過；提交紀錄以 git log 為準。
+## 目前 Blocker：無；Day 165 本機驗證通過；提交紀錄以 git log 為準。
 ## 已知問題
 - Day 112 及更早的每日頁在 390px 下，Review Words 表格仍會造成約 13px 橫向溢位（共用 CSS 既有問題）。Day 113 起在當日頁加 `.review-table` 窄螢幕規則規避，尚未回頭修正舊頁。
 - Day 120 起把該規則的欄寬由 26/15/37/22% 調成 30/17/31/22%、縮小左右內距：19 個複習字時「詞性」欄原本會把 `adv./adj.` 拆成一字一行、長單字斷在字中間。只影響 Day 120 之後（以前一天頁面為模板）的新頁。
@@ -45,6 +45,6 @@
 - Kokoro 音檔產生器已收進 scripts/；首頁缺漏的 Day 85 仍待補。
 ## 活躍工作區
 - 本機音檔：scripts/generate_daily_kokoro.py、scripts/KOKORO.md；設定 assets/voices.json。環境 .venv-tts/、模型 .tts-cache/ 已 gitignore。新頁 audio-provider=kokoro，舊頁按 edge 驗證。
-- `daily/2026-12-02/`、`index.html`、`profile.json`、`ability_map.json`
+- `daily/2026-12-03/`、`index.html`、`profile.json`、`ability_map.json`
 - `vocabulary/learning.json`、`vocabulary/sentences.json`、`vocabulary/core-phrases.json`
 - `.ai/daily-english-learning/SKILL.md`、`assets/voices.json`、`scripts/pick_core_phrases.py`、`scripts/validate_daily.py`
