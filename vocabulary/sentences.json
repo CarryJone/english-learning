@@ -15852,7 +15852,177 @@
       "reviewCount": 0,
       "nextReview": "2026-12-04",
       "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-04-try-it-on",
+      "type": "sentence",
+      "zhPrompt": "你手上拿著外套，問店員能不能試穿。",
+      "answer": "Can I try it on?",
+      "sourceDate": "2026-12-04",
+      "sourceTitle": "A Jacket for the Rain",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv1",
+      "hint": "Can I …?",
+      "reviewCount": 0,
+      "nextReview": "2026-12-05",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-04-in-a-medium",
+      "type": "sentence",
+      "zhPrompt": "小號袖子太短，你問有沒有同款中號。",
+      "answer": "Do you have one in a medium?",
+      "sourceDate": "2026-12-04",
+      "sourceTitle": "A Jacket for the Rain",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv1",
+      "hint": "Do you have …?",
+      "reviewCount": 0,
+      "nextReview": "2026-12-05",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-04-fitting-room-at-the-back",
+      "type": "sentence",
+      "zhPrompt": "依商店告示，告訴同行者試衣間在店後方。",
+      "answer": "The fitting room's at the back.",
+      "sourceDate": "2026-12-04",
+      "sourceTitle": "A Jacket for the Rain",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv2",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-05",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-04-jackets-cost-thirty-five",
+      "type": "sentence",
+      "zhPrompt": "看完價牌，告訴朋友防雨外套要三十五英鎊。",
+      "answer": "The rain jackets are thirty-five pounds.",
+      "sourceDate": "2026-12-04",
+      "sourceTitle": "A Jacket for the Rain",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv2",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-05",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-04-try-on-the-green-sweater",
+      "type": "sentence",
+      "zhPrompt": "店員拿出綠色毛衣，你問能不能試穿這一件。",
+      "answer": "Can I try it on?",
+      "sourceDate": "2026-12-04",
+      "sourceTitle": "A Jacket for the Rain",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv2",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-05",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-04-where-is-the-room",
+      "type": "sentence",
+      "zhPrompt": "接續毛衣試穿的情境，問店員試衣間在哪裡。",
+      "answer": "Where's the fitting room?",
+      "sourceDate": "2026-12-04",
+      "sourceTitle": "A Jacket for the Rain",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv2",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-05",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-04-backpack-under-seat",
+      "type": "sentence",
+      "zhPrompt": "搭長途公車時，問背包能不能放座椅下面。",
+      "answer": "Can I put my backpack under the seat?",
+      "sourceDate": "2026-12-04",
+      "sourceTitle": "A Jacket for the Rain",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv2",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-05",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-04-show-the-slip",
+      "type": "sentence",
+      "zhPrompt": "到寄物處領東西時，問是否需要出示憑條。",
+      "answer": "Do I need to show my slip?",
+      "sourceDate": "2026-12-04",
+      "sourceTitle": "A Jacket for the Rain",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv2",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-05",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-04-try-on-a-hat",
+      "type": "sentence",
+      "zhPrompt": "在市集看中一頂帽子，拿起來問攤商能否試戴。",
+      "answer": "Can I try it on?",
+      "sourceDate": "2026-12-04",
+      "sourceTitle": "A Jacket for the Rain",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv2",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-05",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-04-helmet-in-a-medium",
+      "type": "context",
+      "zhPrompt": "在自行車租借處，問有沒有中號安全帽。",
+      "answer": "Do you have a helmet in a medium?",
+      "sourceDate": "2026-12-04",
+      "sourceTitle": "A Jacket for the Rain",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv3",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-05",
+      "lastReviewedDate": null
     }
   ],
-  "updatedAt": "2026-12-03"
+  "updatedAt": "2026-12-04"
 }

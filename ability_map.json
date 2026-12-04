@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03",
+  "updatedAt": "2026-12-04",
   "weekStartsOn": "monday",
   "abilities": {
     "travelSpeaking": {
@@ -45,6 +45,26 @@
     }
   },
   "sessions": [
+    {
+      "date": "2026-12-04",
+      "day": 166,
+      "title": "A Jacket for the Rain",
+      "url": "daily/2026-12-04/",
+      "primary": [
+        "publicEnglish",
+        "travelSpeaking"
+      ],
+      "secondary": [
+        "dailyResponse"
+      ],
+      "evidence": [
+        "Mission: buy a rain jacket that fits and has a pocket that closes.",
+        "Input: shop sign with the price and fitting room location.",
+        "Can I try it on?",
+        "Do you have one in a medium?",
+        "Listening: identify the small hat color and price."
+      ]
+    },
     {
       "date": "2026-12-03",
       "day": 165,
