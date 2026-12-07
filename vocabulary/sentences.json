@@ -16022,7 +16022,177 @@
       "reviewCount": 0,
       "nextReview": "2026-12-05",
       "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-07-take-a-look-at-the-wheel",
+      "type": "sentence",
+      "zhPrompt": "行李箱拉起來一直偏，請店員看一下輪子。",
+      "answer": "Can you take a look at this wheel?",
+      "sourceDate": "2026-12-07",
+      "sourceTitle": "A Quick Fix for My Suitcase",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv1",
+      "hint": "Can you take a look …?",
+      "reviewCount": 0,
+      "nextReview": "2026-12-08",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-07-fix-while-i-wait",
+      "type": "sentence",
+      "zhPrompt": "你趕火車，問能不能坐在店裡等修好。",
+      "answer": "Can you do it while I wait?",
+      "sourceDate": "2026-12-07",
+      "sourceTitle": "A Quick Fix for My Suitcase",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv1",
+      "hint": "Can you do it …?",
+      "reviewCount": 0,
+      "nextReview": "2026-12-08",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-07-small-fix-cost",
+      "type": "sentence",
+      "zhPrompt": "依價牌告訴朋友，簡單修理要五英鎊。",
+      "answer": "A small fix costs five pounds.",
+      "sourceDate": "2026-12-07",
+      "sourceTitle": "A Quick Fix for My Suitcase",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv2",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-08",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-07-pick-it-up-at-the-counter",
+      "type": "sentence",
+      "zhPrompt": "依告示提醒同行者，修好的東西要到櫃檯領。",
+      "answer": "Pick it up at the counter.",
+      "sourceDate": "2026-12-07",
+      "sourceTitle": "A Quick Fix for My Suitcase",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv2",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-08",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-07-pick-it-up-after-lunch",
+      "type": "sentence",
+      "zhPrompt": "眼鏡今天要修久一點，問能不能午餐後回來拿。",
+      "answer": "Can I pick it up after lunch?",
+      "sourceDate": "2026-12-07",
+      "sourceTitle": "A Quick Fix for My Suitcase",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv2",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-08",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-07-come-back-after-two",
+      "type": "sentence",
+      "zhPrompt": "店員說兩點後可以領眼鏡，回覆你兩點後會再來。",
+      "answer": "I'll come back after two.",
+      "sourceDate": "2026-12-07",
+      "sourceTitle": "A Quick Fix for My Suitcase",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv2",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-08",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-07-ticket-in-my-pocket",
+      "type": "sentence",
+      "zhPrompt": "同行者問車票在哪裡，告訴他在外套口袋。",
+      "answer": "My ticket's in my jacket pocket.",
+      "sourceDate": "2026-12-07",
+      "sourceTitle": "A Quick Fix for My Suitcase",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv2",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-08",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-07-rear-entrance",
+      "type": "sentence",
+      "zhPrompt": "在景點問工作人員，後方入口是否還開著。",
+      "answer": "Is the rear entrance still open?",
+      "sourceDate": "2026-12-07",
+      "sourceTitle": "A Quick Fix for My Suitcase",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv2",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-08",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-07-print-it-while-i-wait",
+      "type": "sentence",
+      "zhPrompt": "旅館商務中心說可以列印，你問能不能在旁邊等著拿。",
+      "answer": "Can you print it while I wait?",
+      "sourceDate": "2026-12-07",
+      "sourceTitle": "A Quick Fix for My Suitcase",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv2",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-08",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-07-pick-it-up-at-the-airport",
+      "type": "context",
+      "zhPrompt": "你預訂了網卡，問能不能在機場取貨。",
+      "answer": "Can I pick it up at the airport?",
+      "sourceDate": "2026-12-07",
+      "sourceTitle": "A Quick Fix for My Suitcase",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv3",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-08",
+      "lastReviewedDate": null
     }
   ],
-  "updatedAt": "2026-12-04"
+  "updatedAt": "2026-12-07"
 }

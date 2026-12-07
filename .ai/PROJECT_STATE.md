@@ -1,10 +1,11 @@
 # 專案當前狀態
 > 用途：短期狀態與下一步接手資訊。
 > 注意：本檔不是開發規則；正式規則請看專案 `AGENTS.md`、`.ai/DECISIONS.md` 或指定的 `SKILL.md`。
-> 最後更新：2026-12-04
+> 最後更新：2026-12-07
 ## 目前目標
 - 維持靜態網站架構，將每日教材發展成以真實任務、可重用語塊、主動提取與 SRS 為核心的個人英文訓練系統。
 ## 目前進度
+- [x] Day 167（2026-12-07）完成 A Quick Fix for My Suitcase（M3）。35 句、275 字、111.204 秒。38 到期字、4 Bridge、10 Context Recall、5 核心句。通讀核對鎖緊輪子、15 分鐘、£5 和試拉結果，語塊轉移到眼鏡維修、旅館列印與機場取貨。手錶維修盲聽 27.795 秒。edge 試播 403，使用 Kokoro。Step 5a 掃描 36 檔；初篩 12 處，改寫第 35 句消除內部停頓，同步重建全文並核對波形。重掃 11 處皆為分句、句界或換人。98 項驗證、37 個 MP3 解碼與 375／390px 互動通過。
 - [x] Day 166（2026-12-04）完成 A Jacket for the Rain（M2）。35 句、281 字、108.936 秒。19 到期字、4 Bridge、10 Context Recall、5 核心句。通讀核對藍色小號袖子過短、黑色中號同價、口袋拉鍊可關，語塊轉移到試戴帽子及租安全帽。遮陽帽盲聽 27.571 秒。edge 試播 403，使用 Kokoro。Step 5a 掃描 36 檔，10 處候選經音素對齊複核（正文第 1／14 句分句、盲聽 3 處句界與 5 處換人），修正 0 處。完整朗讀對應位置、98 項驗證、37 個 MP3 解碼與 375／390px 互動通過。
 - [x] Day 165（2026-12-03）完成 The Front Half Goes to the Airport（M1）。33 句、約 290 字、115.665 秒。16 到期字、4 Bridge、10 Context Recall、5 核心句。通讀核對前半段 A–D 去機場、D 門故障改從 C 上車及分岔時留在車上。直達公車盲聽 28.299 秒。edge 試播 403，使用 Kokoro。Step 5a 掃描 34 檔，9 處候選經音素對齊複核（正文第 14／15／17 句分句、盲聽 1 處句界與 5 處換人），皆符合語意邊界，修正 0 處。完整朗讀對應位置、98 項驗證、35 個 MP3 解碼與 375／390px 互動通過。
 - [x] Day 164（2026-12-02）完成 The Green Light at the Bike Dock（M4）。35 句、278 字、110.744 秒。14 到期字、4 Bridge、10 Context Recall、5 核心句。通讀核對故障車柱、替代車柱、穩定綠燈與 App 完成訊息，語塊轉移到停車繳費與外帶取餐。歸還語音導覽機盲聽 29.193 秒，含兩題與折疊逐字稿。edge 測試 403，使用 Kokoro。98 項驗證、37 個 MP3 解碼及 375／390px 瀏覽器互動通過。
@@ -18,16 +19,15 @@
 - [x] Day 156（2026-11-18）完成 A Blue Bird Before Lunch（M4）。33 句、276 字、108.446 秒，5 到期字、4 Bridge、10 Context Recall、5 核心句。核對博物館上午工作坊額滿、£5 隨到活動含材料、平放十分鐘後裝入信封並赴約；Role-play 改到烘焙活動。edge 三聲線 403，改用 Kokoro。98 項驗證、34 個 MP3 解碼、手機排版、播放與互動通過。
 - [x] Day 155（2026-11-17）完成 An Umbrella for the Walk to Lunch（M3）。32 句、282 字、109.305 秒，15 到期字、4 Bridge、10 Context Recall、5 核心句。核對生日赴約、傘卡住、小傘缺貨、同價換大傘與試開後赴約；Role-play 換成小風扇。edge 三聲線 403，改用 Kokoro。98 項驗證、33 個 MP3 解碼、手機排版、播放與互動通過。
 - [x] Day 154（2026-11-16）完成 A Postcard for Dad（M2）。32 句、274 字、107.312 秒，40 到期字、4 Bridge、10 Context Recall、5 核心句。試行有動機的開頭與行動收尾，核對加寄照片、改信封及 £3 總價，唯一追問為聽漏總價，郵局 Role-play 練同語塊。edge 三聲線 403，改用 Kokoro。98 項驗證、33 個 MP3 解碼、手機排版、播放與互動通過。
-- [x] Day 153（2026-11-13）完成 Taking the Tram in the Right Direction（M1）。32 句、285 字、114.623 秒，11 到期字、4 Bridge、10 Context Recall、5 核心句。核對 Park End 行車方向、對街時鐘旁月台及第二站 Central Market 下車。edge 測試 403／逾時，使用 Kokoro。98 項驗證、33 個 MP3 解碼、手機排版、播放與互動通過。
 - [x] `The Blue Receipt` 已於 2026-07-14 Day 76 封存；正式內容為 `mission-based`，不可自動續寫 Episode 19。
-- [x] Day 77–166 已完成九十篇任務型教材；自然口語規則、多聲線與 Survival Lines 自 Day 117 起為常態流程。
+- [x] Day 77–167 已完成九十一篇任務型教材；自然口語規則、多聲線與 Survival Lines 自 Day 117 起為常態流程。
 - [x] 正式教材格式：角色／聲線以 `assets/voices.json` 為準（新頁依 kokoroVoice（af_sarah／af_heart／am_michael／am_fenrir）；歷史 edge 聲線保留，一篇最多 4 個且一個 role 只能代表一個人）、正文不顯示角色前綴、主音檔 1:45–2:30、每天正好 3 個新字、2–3 個目標語塊貫穿 Article / Key Phrases / Role-play / Context Recall。
 - [x] 主播放器支援 `0.75× / 1× / 1.25×`；Day 112 起可切換視覺句子重音。Mission、資訊輸入、Role-play、Context Recall、能力地圖、單字／句子 SRS 與音檔流程均已接通；未新增 Collocation SRS。
 - [x] 2026-09-10 的長期決策（自然口語三規則＋口語片語、角色聲線契約、音檔 105–150 秒、Survival Lines）已寫入 `.ai/DECISIONS.md`；細節以 SKILL 3a.1 / 3a.2 / 3h.1 為準。
 - [x] Survival Lines：`vocabulary/core-phrases.json` 34 句（34 句自 2026-10-01 全數啟用，第二批 16 句已自動加入），選句用 `scripts/pick_core_phrases.py`，音檔在 `assets/core/` 不需每天重生。
 ## 驗證狀態
 - [x] 使用者回饋句子太黏：Kokoro 停頓已改為同角色 0.15／換人 0.25／段落 0.4 秒；語速 0.8 不變，98 checks 與 33 MP3 解碼通過。
-## 目前 Blocker：無；Day 166 本機驗證通過；提交紀錄以 git log 為準。
+## 目前 Blocker：無；Day 167 本機驗證通過；提交紀錄以 git log 為準。
 ## 已知問題
 - Day 112 及更早的每日頁在 390px 下，Review Words 表格仍會造成約 13px 橫向溢位（共用 CSS 既有問題）。Day 113 起在當日頁加 `.review-table` 窄螢幕規則規避，尚未回頭修正舊頁。
 - Day 120 起把該規則的欄寬由 26/15/37/22% 調成 30/17/31/22%、縮小左右內距：19 個複習字時「詞性」欄原本會把 `adv./adj.` 拆成一字一行、長單字斷在字中間。只影響 Day 120 之後（以前一天頁面為模板）的新頁。
@@ -45,6 +45,6 @@
 - Kokoro 音檔產生器已收進 scripts/；首頁缺漏的 Day 85 仍待補。
 ## 活躍工作區
 - 本機音檔：scripts/generate_daily_kokoro.py、scripts/KOKORO.md；設定 assets/voices.json。環境 .venv-tts/、模型 .tts-cache/ 已 gitignore。新頁 audio-provider=kokoro，舊頁按 edge 驗證。
-- `daily/2026-12-04/`、`index.html`、`profile.json`、`ability_map.json`
+- `daily/2026-12-07/`、`index.html`、`profile.json`、`ability_map.json`
 - `vocabulary/learning.json`、`vocabulary/sentences.json`、`vocabulary/core-phrases.json`
 - `.ai/daily-english-learning/SKILL.md`、`assets/voices.json`、`scripts/pick_core_phrases.py`、`scripts/validate_daily.py`

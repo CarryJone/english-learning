@@ -1,0 +1,260 @@
+{
+  "provider": "kokoro",
+  "speed": 0.8,
+  "language": "en-us",
+  "modelSHA256": "beb0d1848dee9a49da392cc3df26958d46cfa35d321edf434f52949153f0df3a",
+  "voicesSHA256": "bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d",
+  "pauses": {
+    "sameSpeaker": 0.15,
+    "speakerChange": 0.25,
+    "stageChange": 0.4
+  },
+  "sentences": [
+    {
+      "index": 1,
+      "speaker": "narrator",
+      "voice": "af_sarah",
+      "text": "I've got a train this afternoon and a heavy suitcase.",
+      "seconds": 3.6146666666666665
+    },
+    {
+      "index": 2,
+      "speaker": "narrator",
+      "voice": "af_sarah",
+      "text": "One wheel keeps moving from side to side as I walk.",
+      "seconds": 3.7013333333333334
+    },
+    {
+      "index": 3,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "Hi, can you take a look at this wheel?",
+      "seconds": 2.574666666666667
+    },
+    {
+      "index": 4,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "Sure, tip the case over so I can see it.",
+      "seconds": 3.466
+    },
+    {
+      "index": 5,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "Here you go, it's the wheel at the rear.",
+      "seconds": 2.7552916666666665
+    },
+    {
+      "index": 6,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "The screw's loose, but the wheel itself looks fine.",
+      "seconds": 4.181333333333333
+    },
+    {
+      "index": 7,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "Do you need to replace the whole wheel?",
+      "seconds": 2.362625
+    },
+    {
+      "index": 8,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "No, I can tighten the screw and check it again.",
+      "seconds": 3.648
+    },
+    {
+      "index": 9,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "Can you do it while I wait?",
+      "seconds": 1.882
+    },
+    {
+      "index": 10,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "Yes, just leave the case by the counter.",
+      "seconds": 3.416625
+    },
+    {
+      "index": 11,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "The sign says five pounds for a small fix.",
+      "seconds": 3.3426666666666667
+    },
+    {
+      "index": 12,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "That's right, it covers the work on this wheel.",
+      "seconds": 3.6693333333333333
+    },
+    {
+      "index": 13,
+      "speaker": "narrator",
+      "voice": "af_sarah",
+      "text": "I move my suitcase over to the counter.",
+      "seconds": 3.028625
+    },
+    {
+      "index": 14,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "How soon can I pick it up?",
+      "seconds": 1.9986666666666666
+    },
+    {
+      "index": 15,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "If you can leave it now, I'll have it ready in fifteen minutes.",
+      "seconds": 4.928
+    },
+    {
+      "index": 16,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "Sorry, how long did you say?",
+      "seconds": 2.224666666666667
+    },
+    {
+      "index": 17,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "Fifteen minutes.",
+      "seconds": 1.5873333333333333
+    },
+    {
+      "index": 18,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "Great, I'll still have time to catch my train.",
+      "seconds": 3.2786666666666666
+    },
+    {
+      "index": 19,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "Do you want to take anything out before I start?",
+      "seconds": 3.7973333333333334
+    },
+    {
+      "index": 20,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "Yes, I'll put my train ticket in my jacket pocket.",
+      "seconds": 3.864625
+    },
+    {
+      "index": 21,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "I'll bring the case out when it's ready.",
+      "seconds": 2.9226666666666667
+    },
+    {
+      "index": 22,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "Thanks, I'll wait right here.",
+      "seconds": 2.1052916666666666
+    },
+    {
+      "index": 23,
+      "speaker": "narrator",
+      "voice": "af_sarah",
+      "text": "The clerk brings my case back a little later.",
+      "seconds": 3.1253333333333333
+    },
+    {
+      "index": 24,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "Do you want to roll it around the shop?",
+      "seconds": 2.9013333333333335
+    },
+    {
+      "index": 25,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "Sure, I'll give it a try.",
+      "seconds": 2.03
+    },
+    {
+      "index": 26,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "That's better.",
+      "seconds": 1.344
+    },
+    {
+      "index": 27,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "Good, the wheel's holding steady.",
+      "seconds": 2.6573333333333333
+    },
+    {
+      "index": 28,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "Try rolling the case around that corner too.",
+      "seconds": 3.648
+    },
+    {
+      "index": 29,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "It turns fine without pulling to one side.",
+      "seconds": 2.97
+    },
+    {
+      "index": 30,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "Do I pay at this counter?",
+      "seconds": 1.9872916666666667
+    },
+    {
+      "index": 31,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "Yes, that'll be five pounds.",
+      "seconds": 2.4806666666666666
+    },
+    {
+      "index": 32,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "Can I tap my card here?",
+      "seconds": 2.136625
+    },
+    {
+      "index": 33,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "Of course, just wait for the beep.",
+      "seconds": 2.780666666666667
+    },
+    {
+      "index": 34,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "Thanks for getting it done so fast.",
+      "seconds": 2.584625
+    },
+    {
+      "index": 35,
+      "speaker": "narrator",
+      "voice": "af_sarah",
+      "text": "My case rolls easily all the way to the station.",
+      "seconds": 3.6573333333333333
+    }
+  ],
+  "articleSeconds": 111.203625
+}

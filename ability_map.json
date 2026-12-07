@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-04",
+  "updatedAt": "2026-12-07",
   "weekStartsOn": "monday",
   "abilities": {
     "travelSpeaking": {
@@ -45,6 +45,26 @@
     }
   },
   "sessions": [
+    {
+      "date": "2026-12-07",
+      "day": 167,
+      "title": "A Quick Fix for My Suitcase",
+      "url": "daily/2026-12-07/",
+      "primary": [
+        "publicEnglish",
+        "travelSpeaking"
+      ],
+      "secondary": [
+        "dailyResponse"
+      ],
+      "evidence": [
+        "Mission: get a loose suitcase wheel fixed before catching a train.",
+        "Input: repair sign with a small-fix price and pickup location.",
+        "Can you do it while I wait?",
+        "How soon can I pick it up?",
+        "Listening: identify the wait and price for a watch repair."
+      ]
+    },
     {
       "date": "2026-12-04",
       "day": 166,
