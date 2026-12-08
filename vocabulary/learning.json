@@ -5159,6 +5159,36 @@
       "reviewCount": 0,
       "nextReview": "2026-12-08",
       "lastReviewedDate": null
+    },
+    {
+      "word": "carry-on",
+      "partOfSpeech": "n.",
+      "chineseMeaning": "隨身行李",
+      "exampleSentence": "Can I take this bag as a carry-on?",
+      "dateAdded": "2026-12-08",
+      "reviewCount": 0,
+      "nextReview": "2026-12-09",
+      "lastReviewedDate": null
+    },
+    {
+      "word": "measure",
+      "partOfSpeech": "v.",
+      "chineseMeaning": "測量",
+      "exampleSentence": "Measure the bag with the handle down.",
+      "dateAdded": "2026-12-08",
+      "reviewCount": 0,
+      "nextReview": "2026-12-09",
+      "lastReviewedDate": null
+    },
+    {
+      "word": "include",
+      "partOfSpeech": "v.",
+      "chineseMeaning": "把……算在內；包含",
+      "exampleSentence": "Include the wheels when you measure the bag.",
+      "dateAdded": "2026-12-08",
+      "reviewCount": 0,
+      "nextReview": "2026-12-09",
+      "lastReviewedDate": null
     }
   ]
 }

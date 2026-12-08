@@ -16192,7 +16192,177 @@
       "reviewCount": 0,
       "nextReview": "2026-12-08",
       "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-08-do-the-wheels-count",
+      "type": "sentence",
+      "zhPrompt": "在航空公司櫃檯問，輪子算不算在行李尺寸上限內。",
+      "answer": "Do the wheels count toward the size limit?",
+      "sourceDate": "2026-12-08",
+      "sourceTitle": "Do the Wheels Count?",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv1",
+      "hint": "Do the wheels count …?",
+      "reviewCount": 0,
+      "nextReview": "2026-12-09",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-08-bag-fits-the-sizer",
+      "type": "sentence",
+      "zhPrompt": "你到測量框旁，想確認包包能不能放進去。",
+      "answer": "Will my bag fit inside the sizer?",
+      "sourceDate": "2026-12-08",
+      "sourceTitle": "Do the Wheels Count?",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv1",
+      "hint": "Will my bag fit …?",
+      "reviewCount": 0,
+      "nextReview": "2026-12-09",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-08-include-wheels-and-handles",
+      "type": "sentence",
+      "zhPrompt": "依航空公司說明提醒旅伴，輪子和把手都要算。",
+      "answer": "Include the wheels and handles.",
+      "sourceDate": "2026-12-08",
+      "sourceTitle": "Do the Wheels Count?",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv2",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-09",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-08-size-limit-height",
+      "type": "sentence",
+      "zhPrompt": "告訴同行者，隨身行李的高度上限是五十五公分。",
+      "answer": "The height limit is fifty-five centimeters.",
+      "sourceDate": "2026-12-08",
+      "sourceTitle": "Do the Wheels Count?",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv2",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-09",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-08-fit-inside-the-locker",
+      "type": "sentence",
+      "zhPrompt": "到寄物區問工作人員，這個行李箱放得進置物櫃嗎？",
+      "answer": "Will my suitcase fit inside the locker?",
+      "sourceDate": "2026-12-08",
+      "sourceTitle": "Do the Wheels Count?",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv2",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-09",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-08-include-wheels-for-locker",
+      "type": "sentence",
+      "zhPrompt": "問工作人員，量寄物櫃要放的行李時，輪子是否要一起算。",
+      "answer": "Do I need to include the wheels when I measure it?",
+      "sourceDate": "2026-12-08",
+      "sourceTitle": "Do the Wheels Count?",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv2",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-09",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-08-keep-jacket-on",
+      "type": "sentence",
+      "zhPrompt": "機艙裡有點冷，告訴同行者你會繼續穿著外套。",
+      "answer": "I'll keep my jacket on.",
+      "sourceDate": "2026-12-08",
+      "sourceTitle": "Do the Wheels Count?",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv2",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-09",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-08-passport-in-pocket",
+      "type": "sentence",
+      "zhPrompt": "同行者問護照放在哪裡，你說在外套口袋。",
+      "answer": "My passport's in my jacket pocket.",
+      "sourceDate": "2026-12-08",
+      "sourceTitle": "Do the Wheels Count?",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv2",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-09",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-08-fit-inside-the-overhead-rack",
+      "type": "sentence",
+      "zhPrompt": "搭長途火車時，問後背包能不能放進頭頂的行李架。",
+      "answer": "Will my backpack fit inside the overhead rack?",
+      "sourceDate": "2026-12-08",
+      "sourceTitle": "Do the Wheels Count?",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv2",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-09",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-08-include-the-box",
+      "type": "context",
+      "zhPrompt": "在郵局寄禮物，問量尺寸時包裝盒要不要一起算。",
+      "answer": "Do I need to include the box?",
+      "sourceDate": "2026-12-08",
+      "sourceTitle": "Do the Wheels Count?",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv3",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-09",
+      "lastReviewedDate": null
     }
   ],
-  "updatedAt": "2026-12-07"
+  "updatedAt": "2026-12-08"
 }

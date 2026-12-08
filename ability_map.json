@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-07",
+  "updatedAt": "2026-12-08",
   "weekStartsOn": "monday",
   "abilities": {
     "travelSpeaking": {
@@ -45,6 +45,26 @@
     }
   },
   "sessions": [
+    {
+      "date": "2026-12-08",
+      "day": 168,
+      "title": "Do the Wheels Count?",
+      "url": "daily/2026-12-08/",
+      "primary": [
+        "onlineReading",
+        "travelSpeaking"
+      ],
+      "secondary": [
+        "publicEnglish"
+      ],
+      "evidence": [
+        "Mission: check if a carry-on meets a simulated airline size limit.",
+        "Input: airline app with dimensions, wheels and handles.",
+        "Do the wheels count toward the size limit?",
+        "Will my bag fit inside the sizer?",
+        "Listening: identify the museum locker location and pickup deadline."
+      ]
+    },
     {
       "date": "2026-12-07",
       "day": 167,
