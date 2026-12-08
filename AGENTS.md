@@ -69,6 +69,7 @@
   - Review Words
 - 不可省略音檔。
 - 不可省略逐句播放結構。
+- Article 每句須提供預設收合的中文翻譯與學習提示，點句子或箭頭展開。撰寫、互動與驗收規格見 `.ai/daily-english-learning/SKILL.md` Step 4a。
 
 ## 資料來源優先順序
 
