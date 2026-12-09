@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-09",
   "weekStartsOn": "monday",
   "abilities": {
     "travelSpeaking": {
@@ -45,6 +45,26 @@
     }
   },
   "sessions": [
+    {
+      "date": "2026-12-09",
+      "day": 169,
+      "title": "Ring the Bell for Oak Lane",
+      "url": "daily/2026-12-09/",
+      "primary": [
+        "publicEnglish",
+        "travelSpeaking"
+      ],
+      "secondary": [
+        "dailyResponse"
+      ],
+      "evidence": [
+        "Mission: use a request stop to reach a garden by bus.",
+        "Input: route map with the stop and bell instructions.",
+        "Do I need to press the bell?",
+        "How will I know when to press it?",
+        "Listening: identify a relocated stop and departure interval."
+      ]
+    },
     {
       "date": "2026-12-08",
       "day": 168,

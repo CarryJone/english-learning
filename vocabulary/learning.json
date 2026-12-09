@@ -5189,6 +5189,36 @@
       "reviewCount": 0,
       "nextReview": "2026-12-09",
       "lastReviewedDate": null
+    },
+    {
+      "word": "request",
+      "partOfSpeech": "n.",
+      "chineseMeaning": "請求；要求",
+      "exampleSentence": "This is a request stop.",
+      "dateAdded": "2026-12-09",
+      "reviewCount": 0,
+      "nextReview": "2026-12-10",
+      "lastReviewedDate": null
+    },
+    {
+      "word": "lane",
+      "partOfSpeech": "n.",
+      "chineseMeaning": "小路；巷道",
+      "exampleSentence": "The garden entrance is at the end of the lane.",
+      "dateAdded": "2026-12-09",
+      "reviewCount": 0,
+      "nextReview": "2026-12-10",
+      "lastReviewedDate": null
+    },
+    {
+      "word": "stone",
+      "partOfSpeech": "n.",
+      "chineseMeaning": "石頭；石材",
+      "exampleSentence": "Look for the old stone bridge.",
+      "dateAdded": "2026-12-09",
+      "reviewCount": 0,
+      "nextReview": "2026-12-10",
+      "lastReviewedDate": null
     }
   ]
 }

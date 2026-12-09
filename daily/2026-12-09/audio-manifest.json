@@ -1,0 +1,253 @@
+{
+  "provider": "kokoro",
+  "speed": 0.8,
+  "language": "en-us",
+  "modelSHA256": "beb0d1848dee9a49da392cc3df26958d46cfa35d321edf434f52949153f0df3a",
+  "voicesSHA256": "bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d",
+  "pauses": {
+    "sameSpeaker": 0.15,
+    "speakerChange": 0.25,
+    "stageChange": 0.4
+  },
+  "sentences": [
+    {
+      "index": 1,
+      "speaker": "narrator",
+      "voice": "af_sarah",
+      "text": "I'd like to visit the garden outside town this morning.",
+      "seconds": 3.838
+    },
+    {
+      "index": 2,
+      "speaker": "narrator",
+      "voice": "af_sarah",
+      "text": "I check the route map before I get on.",
+      "seconds": 2.774
+    },
+    {
+      "index": 3,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "Hi, does this bus go to Oak Lane?",
+      "seconds": 2.842
+    },
+    {
+      "index": 4,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "Yes, that's the stop for the garden.",
+      "seconds": 2.9226666666666667
+    },
+    {
+      "index": 5,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "The map calls it a request stop.",
+      "seconds": 2.266
+    },
+    {
+      "index": 6,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "Do I need to press the bell?",
+      "seconds": 1.850625
+    },
+    {
+      "index": 7,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "That's right, we'll only stop if someone rings it.",
+      "seconds": 3.84
+    },
+    {
+      "index": 8,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "Can I pay on the bus?",
+      "seconds": 1.828
+    },
+    {
+      "index": 9,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "Sure, you can tap your card right here.",
+      "seconds": 3.1986666666666665
+    },
+    {
+      "index": 10,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "Thanks, I'll sit near the front.",
+      "seconds": 2.2872916666666665
+    },
+    {
+      "index": 11,
+      "speaker": "narrator",
+      "voice": "af_sarah",
+      "text": "I take a seat while the bus is still parked.",
+      "seconds": 3.094
+    },
+    {
+      "index": 12,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "Will the screen show the next stop?",
+      "seconds": 2.2973333333333334
+    },
+    {
+      "index": 13,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "It usually does, but the screen's out of order today.",
+      "seconds": 4.586666666666667
+    },
+    {
+      "index": 14,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "How will I know when to press it?",
+      "seconds": 2.203333333333333
+    },
+    {
+      "index": 15,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "If you're going to the garden, press it after the old stone bridge.",
+      "seconds": 5.354666666666667
+    },
+    {
+      "index": 16,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "Sorry, when should I press the bell?",
+      "seconds": 2.3726666666666665
+    },
+    {
+      "index": 17,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "Just after the stone bridge.",
+      "seconds": 2.624
+    },
+    {
+      "index": 18,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "Got it, I'll look out for the bridge.",
+      "seconds": 2.458
+    },
+    {
+      "index": 19,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "It's on a bend just past the last village.",
+      "seconds": 3.562666666666667
+    },
+    {
+      "index": 20,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "Can I ring the bell from this seat?",
+      "seconds": 2.203333333333333
+    },
+    {
+      "index": 21,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "Yes, there's a red button by the window.",
+      "seconds": 3.274
+    },
+    {
+      "index": 22,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "Once the light comes on, you can just wait.",
+      "seconds": 3.562666666666667
+    },
+    {
+      "index": 23,
+      "speaker": "narrator",
+      "voice": "af_sarah",
+      "text": "We cross the bridge, and I press the bell.",
+      "seconds": 2.9219583333333334
+    },
+    {
+      "index": 24,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "Good, the sign says ‘Stop requested’.",
+      "seconds": 2.831958333333333
+    },
+    {
+      "index": 25,
+      "speaker": "narrator",
+      "voice": "af_sarah",
+      "text": "A minute later, the bus pulls in by a shelter.",
+      "seconds": 3.2006666666666668
+    },
+    {
+      "index": 26,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "Is this Oak Lane?",
+      "seconds": 1.662625
+    },
+    {
+      "index": 27,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "Yes, you can get off here for the garden.",
+      "seconds": 3.2213333333333334
+    },
+    {
+      "index": 28,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "Which way's the entrance from here?",
+      "seconds": 2.3526666666666665
+    },
+    {
+      "index": 29,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "It's across the road, just past the little café.",
+      "seconds": 4.053333333333334
+    },
+    {
+      "index": 30,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "Is there a crossing near the shelter?",
+      "seconds": 2.362625
+    },
+    {
+      "index": 31,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "Yeah, there's one right behind us.",
+      "seconds": 2.857291666666667
+    },
+    {
+      "index": 32,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "Great, I'll cross there.",
+      "seconds": 2.028625
+    },
+    {
+      "index": 33,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "Thanks for helping me find the stop.",
+      "seconds": 2.4479583333333332
+    },
+    {
+      "index": 34,
+      "speaker": "narrator",
+      "voice": "af_sarah",
+      "text": "I get off and walk to the garden entrance.",
+      "seconds": 2.836625
+    }
+  ],
+  "articleSeconds": 106.46825
+}

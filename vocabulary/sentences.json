@@ -16362,7 +16362,177 @@
       "reviewCount": 0,
       "nextReview": "2026-12-09",
       "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-09-bus-go-to-oak-lane",
+      "type": "sentence",
+      "zhPrompt": "問司機這班公車有沒有到 Oak Lane。",
+      "answer": "Does this bus go to Oak Lane?",
+      "sourceDate": "2026-12-09",
+      "sourceTitle": "Ring the Bell for Oak Lane",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv1",
+      "hint": "Does this bus go …?",
+      "reviewCount": 0,
+      "nextReview": "2026-12-10",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-09-press-the-bell",
+      "type": "sentence",
+      "zhPrompt": "你要到招呼站下車，想確認是否需要按鈴。",
+      "answer": "Do I need to press the bell?",
+      "sourceDate": "2026-12-09",
+      "sourceTitle": "Ring the Bell for Oak Lane",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv1",
+      "hint": "Do I need to …?",
+      "reviewCount": 0,
+      "nextReview": "2026-12-10",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-09-request-stop-on-the-map",
+      "type": "sentence",
+      "zhPrompt": "依路線圖告訴同伴，Oak Lane 是招呼站。",
+      "answer": "Oak Lane is a request stop.",
+      "sourceDate": "2026-12-09",
+      "sourceTitle": "Ring the Bell for Oak Lane",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv2",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-10",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-09-no-bell-no-stop",
+      "type": "sentence",
+      "zhPrompt": "依路線圖提醒同伴，要有人按鈴司機才會停。",
+      "answer": "The bus only stops if someone rings the bell.",
+      "sourceDate": "2026-12-09",
+      "sourceTitle": "Ring the Bell for Oak Lane",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv2",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-10",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-09-ask-about-lake-road",
+      "type": "sentence",
+      "zhPrompt": "在角色扮演中，向司機確認 Lake Road 是不是招呼站。",
+      "answer": "Is Lake Road a request stop?",
+      "sourceDate": "2026-12-09",
+      "sourceTitle": "Ring the Bell for Oak Lane",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv2",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-10",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-09-before-the-post-office",
+      "type": "sentence",
+      "zhPrompt": "依照司機提示，告訴同行者我們要在經過郵局前按鈴。",
+      "answer": "Press the bell just before we pass the post office.",
+      "sourceDate": "2026-12-09",
+      "sourceTitle": "Ring the Bell for Oak Lane",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv2",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-10",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-09-suitcase-up-the-ramp",
+      "type": "sentence",
+      "zhPrompt": "問工作人員，行李箱可不可以沿這道斜坡推上去。",
+      "answer": "Can I roll my suitcase up this ramp?",
+      "sourceDate": "2026-12-09",
+      "sourceTitle": "Ring the Bell for Oak Lane",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv2",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-10",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-09-jacket-for-the-boat",
+      "type": "sentence",
+      "zhPrompt": "出發搭觀光船前，問同行者要不要帶外套。",
+      "answer": "Should I bring a jacket?",
+      "sourceDate": "2026-12-09",
+      "sourceTitle": "Ring the Bell for Oak Lane",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv2",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-10",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-09-request-stop-at-a-campsite",
+      "type": "sentence",
+      "zhPrompt": "露營地接駁車地圖上有營地站，問是不是要示意才停。",
+      "answer": "Is the campsite a request stop?",
+      "sourceDate": "2026-12-09",
+      "sourceTitle": "Ring the Bell for Oak Lane",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv2",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-10",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-09-press-the-bell-at-the-front-desk",
+      "type": "context",
+      "zhPrompt": "旅館櫃檯暫時沒人，問旁邊的人能不能按鈴找人。",
+      "answer": "Can I press the bell for help?",
+      "sourceDate": "2026-12-09",
+      "sourceTitle": "Ring the Bell for Oak Lane",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv3",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-10",
+      "lastReviewedDate": null
     }
   ],
-  "updatedAt": "2026-12-08"
+  "updatedAt": "2026-12-09"
 }
