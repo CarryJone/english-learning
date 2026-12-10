@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-09",
+  "updatedAt": "2026-12-10",
   "weekStartsOn": "monday",
   "abilities": {
     "travelSpeaking": {
@@ -45,6 +45,26 @@
     }
   },
   "sessions": [
+    {
+      "date": "2026-12-10",
+      "day": 170,
+      "title": "Is It Made with Vegetable Broth?",
+      "url": "daily/2026-12-10/",
+      "primary": [
+        "publicEnglish",
+        "travelSpeaking"
+      ],
+      "secondary": [
+        "dailyResponse"
+      ],
+      "evidence": [
+        "Mission: choose a soup made with vegetable broth.",
+        "Input: simulated café menu with a price and included bread.",
+        "Is it made with vegetable broth?",
+        "It comes with bread.",
+        "Listening: identify the side and price of a cheese roll."
+      ]
+    },
     {
       "date": "2026-12-09",
       "day": 169,

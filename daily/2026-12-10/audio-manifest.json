@@ -1,0 +1,253 @@
+{
+  "provider": "kokoro",
+  "speed": 0.8,
+  "language": "en-us",
+  "modelSHA256": "beb0d1848dee9a49da392cc3df26958d46cfa35d321edf434f52949153f0df3a",
+  "voicesSHA256": "bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d",
+  "pauses": {
+    "sameSpeaker": 0.15,
+    "speakerChange": 0.25,
+    "stageChange": 0.4
+  },
+  "sentences": [
+    {
+      "index": 1,
+      "speaker": "narrator",
+      "voice": "af_sarah",
+      "text": "My jacket's still wet after a walk through the market.",
+      "seconds": 3.7226666666666666
+    },
+    {
+      "index": 2,
+      "speaker": "narrator",
+      "voice": "af_sarah",
+      "text": "I stop at a café for something hot to eat.",
+      "seconds": 3.113958333333333
+    },
+    {
+      "index": 3,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "Hi, what's the soup of the day?",
+      "seconds": 2.3586666666666667
+    },
+    {
+      "index": 4,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "We've got carrot soup and tomato soup today.",
+      "seconds": 3.712
+    },
+    {
+      "index": 5,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "The carrot one looks good.",
+      "seconds": 1.8719583333333334
+    },
+    {
+      "index": 6,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "Is it made with vegetable broth?",
+      "seconds": 2.656
+    },
+    {
+      "index": 7,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "Actually, we make that one with chicken broth.",
+      "seconds": 3.7333333333333334
+    },
+    {
+      "index": 8,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "Ah, I'm looking for something vegetarian.",
+      "seconds": 3.4366666666666665
+    },
+    {
+      "index": 9,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "No problem, the tomato soup's made with vegetable broth.",
+      "seconds": 5.248666666666667
+    },
+    {
+      "index": 10,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "That sounds good, but is it ready now?",
+      "seconds": 2.8192916666666665
+    },
+    {
+      "index": 11,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "If you're short on time, the tomato soup's ready at the other counter.",
+      "seconds": 5.632
+    },
+    {
+      "index": 12,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "Sorry, which counter did you say?",
+      "seconds": 2.4366666666666665
+    },
+    {
+      "index": 13,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "The one at the end, by the window.",
+      "seconds": 2.9226666666666667
+    },
+    {
+      "index": 14,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "Thanks, do I order it with you first?",
+      "seconds": 2.665958333333333
+    },
+    {
+      "index": 15,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "Yes, I'll take your order right here.",
+      "seconds": 2.965333333333333
+    },
+    {
+      "index": 16,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "Is the tomato soup six pounds as well?",
+      "seconds": 3.1593333333333335
+    },
+    {
+      "index": 17,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "It is, and it comes with bread.",
+      "seconds": 2.7466666666666666
+    },
+    {
+      "index": 18,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "Great, I'll have the tomato soup then.",
+      "seconds": 2.8192916666666665
+    },
+    {
+      "index": 19,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "Sure, would you like white bread or brown?",
+      "seconds": 3.2426666666666666
+    },
+    {
+      "index": 20,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "Brown, please, and I'll eat here.",
+      "seconds": 2.5606666666666666
+    },
+    {
+      "index": 21,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "All right, I'll bring the soup over to this counter.",
+      "seconds": 3.9313333333333333
+    },
+    {
+      "index": 22,
+      "speaker": "narrator",
+      "voice": "af_sarah",
+      "text": "The clerk comes back with my soup and bread.",
+      "seconds": 3.038666666666667
+    },
+    {
+      "index": 23,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "Thanks, could I have a little butter for the bread?",
+      "seconds": 3.0452916666666665
+    },
+    {
+      "index": 24,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "Of course, it's on the tray next to your bowl.",
+      "seconds": 3.584
+    },
+    {
+      "index": 25,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "Oh, I see it now.",
+      "seconds": 1.7739583333333333
+    },
+    {
+      "index": 26,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "That's six pounds, please.",
+      "seconds": 2.2813333333333334
+    },
+    {
+      "index": 27,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "Can I tap my card here?",
+      "seconds": 2.136625
+    },
+    {
+      "index": 28,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "Yes, just hold it there till you hear the beep.",
+      "seconds": 3.468
+    },
+    {
+      "index": 29,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "Is there somewhere I can hang my jacket?",
+      "seconds": 2.9259583333333334
+    },
+    {
+      "index": 30,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "There's a hook by that table near the window.",
+      "seconds": 3.4793333333333334
+    },
+    {
+      "index": 31,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "Great, can I sit there too?",
+      "seconds": 2.2092916666666667
+    },
+    {
+      "index": 32,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "Of course, it's warmer over there anyway.",
+      "seconds": 3.52
+    },
+    {
+      "index": 33,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "Perfect, thanks for your help.",
+      "seconds": 2.1893333333333334
+    },
+    {
+      "index": 34,
+      "speaker": "narrator",
+      "voice": "af_sarah",
+      "text": "I hang up my jacket and sit down to lunch.",
+      "seconds": 3.135291666666667
+    }
+  ],
+  "articleSeconds": 112.892875
+}

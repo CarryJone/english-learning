@@ -16532,7 +16532,177 @@
       "reviewCount": 0,
       "nextReview": "2026-12-10",
       "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-10-soup-of-the-day",
+      "type": "sentence",
+      "zhPrompt": "想知道今天供應什麼例湯，開口問店員。",
+      "answer": "What's the soup of the day?",
+      "sourceDate": "2026-12-10",
+      "sourceTitle": "Is It Made with Vegetable Broth?",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv1",
+      "hint": "What’s the …?",
+      "reviewCount": 0,
+      "nextReview": "2026-12-11",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-10-made-with-vegetable-broth",
+      "type": "sentence",
+      "zhPrompt": "你吃素，確認這碗湯是否用蔬菜高湯做成。",
+      "answer": "Is it made with vegetable broth?",
+      "sourceDate": "2026-12-10",
+      "sourceTitle": "Is It Made with Vegetable Broth?",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv1",
+      "hint": "Is it made with …?",
+      "reviewCount": 0,
+      "nextReview": "2026-12-11",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-10-comes-with-bread",
+      "type": "sentence",
+      "zhPrompt": "從菜單讀到湯附麵包，告訴同行者。",
+      "answer": "It comes with bread.",
+      "sourceDate": "2026-12-10",
+      "sourceTitle": "Is It Made with Vegetable Broth?",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv2",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-11",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-10-ask-about-the-broth",
+      "type": "sentence",
+      "zhPrompt": "看到菜單的提示，提醒朋友可以問店員用的是什麼湯底。",
+      "answer": "Ask what kind of broth they use.",
+      "sourceDate": "2026-12-10",
+      "sourceTitle": "Is It Made with Vegetable Broth?",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv2",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-11",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-10-pasta-made-with-cream",
+      "type": "sentence",
+      "zhPrompt": "依角色扮演情境，問義大利麵是否使用鮮奶油。",
+      "answer": "Is this pasta made with cream?",
+      "sourceDate": "2026-12-10",
+      "sourceTitle": "Is It Made with Vegetable Broth?",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv2",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-11",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-10-side-salad",
+      "type": "sentence",
+      "zhPrompt": "店員推薦番茄口味的義大利麵，確認有沒有附小沙拉。",
+      "answer": "Does it come with a side salad?",
+      "sourceDate": "2026-12-10",
+      "sourceTitle": "Is It Made with Vegetable Broth?",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv2",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-11",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-10-hang-up-my-jacket",
+      "type": "sentence",
+      "zhPrompt": "外套濕了，問餐廳店員能不能掛在這裡。",
+      "answer": "Can I hang up my jacket here?",
+      "sourceDate": "2026-12-10",
+      "sourceTitle": "Is It Made with Vegetable Broth?",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv2",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-11",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-10-price-includes-breakfast",
+      "type": "sentence",
+      "zhPrompt": "自行確認旅館房價有沒有含早餐。",
+      "answer": "Does the room price include breakfast?",
+      "sourceDate": "2026-12-10",
+      "sourceTitle": "Is It Made with Vegetable Broth?",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv2",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-11",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-10-made-with-wool",
+      "type": "sentence",
+      "zhPrompt": "在商店看圍巾，問這條是不是羊毛做的。",
+      "answer": "Is it made with wool?",
+      "sourceDate": "2026-12-10",
+      "sourceTitle": "Is It Made with Vegetable Broth?",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv2",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-11",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-10-comes-with-a-helmet",
+      "type": "context",
+      "zhPrompt": "租腳踏車時，確認是否附安全帽。",
+      "answer": "Does it come with a helmet?",
+      "sourceDate": "2026-12-10",
+      "sourceTitle": "Is It Made with Vegetable Broth?",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv3",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-11",
+      "lastReviewedDate": null
     }
   ],
-  "updatedAt": "2026-12-09"
+  "updatedAt": "2026-12-10"
 }

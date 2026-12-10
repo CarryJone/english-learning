@@ -5219,6 +5219,36 @@
       "reviewCount": 0,
       "nextReview": "2026-12-10",
       "lastReviewedDate": null
+    },
+    {
+      "word": "vegetarian",
+      "partOfSpeech": "adj.",
+      "chineseMeaning": "素食的",
+      "exampleSentence": "I'm looking for something vegetarian.",
+      "dateAdded": "2026-12-10",
+      "reviewCount": 0,
+      "nextReview": "2026-12-11",
+      "lastReviewedDate": null
+    },
+    {
+      "word": "broth",
+      "partOfSpeech": "n.",
+      "chineseMeaning": "高湯；湯底",
+      "exampleSentence": "Is it made with vegetable broth?",
+      "dateAdded": "2026-12-10",
+      "reviewCount": 0,
+      "nextReview": "2026-12-11",
+      "lastReviewedDate": null
+    },
+    {
+      "word": "soup",
+      "partOfSpeech": "n.",
+      "chineseMeaning": "湯",
+      "exampleSentence": "What's the soup of the day?",
+      "dateAdded": "2026-12-10",
+      "reviewCount": 0,
+      "nextReview": "2026-12-11",
+      "lastReviewedDate": null
     }
   ]
 }
