@@ -16702,7 +16702,177 @@
       "reviewCount": 0,
       "nextReview": "2026-12-11",
       "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-11-looking-for-blister-plasters",
+      "type": "sentence",
+      "zhPrompt": "走路磨出水泡，到藥局說你想找水泡貼。",
+      "answer": "I'm looking for blister plasters.",
+      "sourceDate": "2026-12-11",
+      "sourceTitle": "Same Plasters, Bigger Pack",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv1",
+      "hint": "I’m looking for …",
+      "reviewCount": 0,
+      "nextReview": "2026-12-12",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-11-is-it-out-of-stock",
+      "type": "sentence",
+      "zhPrompt": "貨架上沒看到小盒，想確認是否缺貨。",
+      "answer": "Is it out of stock?",
+      "sourceDate": "2026-12-11",
+      "sourceTitle": "Same Plasters, Bigger Pack",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv1",
+      "hint": "Is it …?",
+      "reviewCount": 0,
+      "nextReview": "2026-12-12",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-11-four-plasters-three-pounds",
+      "type": "sentence",
+      "zhPrompt": "依貨架告示，告訴朋友小盒有四片，售價三英鎊。",
+      "answer": "The small pack has four plasters and costs three pounds.",
+      "sourceDate": "2026-12-11",
+      "sourceTitle": "Same Plasters, Bigger Pack",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv2",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-12",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-11-bigger-box-eight",
+      "type": "sentence",
+      "zhPrompt": "依貨架告示，說明大盒有八片。",
+      "answer": "The bigger box has eight plasters.",
+      "sourceDate": "2026-12-11",
+      "sourceTitle": "Same Plasters, Bigger Pack",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv2",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-12",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-11-same-size-tissues",
+      "type": "sentence",
+      "zhPrompt": "店員只剩大包衛生紙，想問單張紙是不是同樣大小。",
+      "answer": "Are the tissues the same size?",
+      "sourceDate": "2026-12-11",
+      "sourceTitle": "Same Plasters, Bigger Pack",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv2",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-12",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-11-take-the-bigger-one",
+      "type": "sentence",
+      "zhPrompt": "確定衛生紙尺寸一樣，告訴店員你選大包。",
+      "answer": "I'll take the bigger one.",
+      "sourceDate": "2026-12-11",
+      "sourceTitle": "Same Plasters, Bigger Pack",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv2",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-12",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-11-receipt-in-backpack",
+      "type": "sentence",
+      "zhPrompt": "告訴旅伴收據在背包裡。",
+      "answer": "The receipt's in my backpack.",
+      "sourceDate": "2026-12-11",
+      "sourceTitle": "Same Plasters, Bigger Pack",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv2",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-12",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-11-measure-the-locker",
+      "type": "sentence",
+      "zhPrompt": "請同行者量一下置物櫃的寬度。",
+      "answer": "Can you measure how wide the locker is?",
+      "sourceDate": "2026-12-11",
+      "sourceTitle": "Same Plasters, Bigger Pack",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv2",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-12",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-11-out-of-stock-adapter",
+      "type": "sentence",
+      "zhPrompt": "在車站商店找轉接頭，想問這款是不是賣完了。",
+      "answer": "Is this adapter out of stock?",
+      "sourceDate": "2026-12-11",
+      "sourceTitle": "Same Plasters, Bigger Pack",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv2",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-12",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-11-same-size-as-the-blue-one",
+      "type": "context",
+      "zhPrompt": "試戴不同顏色的帽子，想問灰色款是否跟藍色款同尺寸。",
+      "answer": "Is the grey one the same size as the blue one?",
+      "sourceDate": "2026-12-11",
+      "sourceTitle": "Same Plasters, Bigger Pack",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv3",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-12",
+      "lastReviewedDate": null
     }
   ],
-  "updatedAt": "2026-12-10"
+  "updatedAt": "2026-12-11"
 }

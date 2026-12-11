@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10",
+  "updatedAt": "2026-12-11",
   "weekStartsOn": "monday",
   "abilities": {
     "travelSpeaking": {
@@ -45,6 +45,26 @@
     }
   },
   "sessions": [
+    {
+      "date": "2026-12-11",
+      "day": 171,
+      "title": "Same Plasters, Bigger Pack",
+      "url": "daily/2026-12-11/",
+      "primary": [
+        "publicEnglish",
+        "travelSpeaking"
+      ],
+      "secondary": [
+        "dailyResponse"
+      ],
+      "evidence": [
+        "Mission: find blister plasters and confirm that a larger pack contains the same plaster size.",
+        "Input: simulated UK shelf label with pack counts and prices.",
+        "Is it out of stock?",
+        "Are the plasters the same size?",
+        "Listening: identify the location and price of travel-size toothpaste."
+      ]
+    },
     {
       "date": "2026-12-10",
       "day": 170,

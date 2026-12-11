@@ -5249,6 +5249,36 @@
       "reviewCount": 0,
       "nextReview": "2026-12-11",
       "lastReviewedDate": null
+    },
+    {
+      "word": "chemist's",
+      "partOfSpeech": "n.",
+      "chineseMeaning": "藥局；藥妝店（英式）",
+      "exampleSentence": "Is there a chemist's near the station?",
+      "dateAdded": "2026-12-11",
+      "reviewCount": 0,
+      "nextReview": "2026-12-12",
+      "lastReviewedDate": null
+    },
+    {
+      "word": "blister",
+      "partOfSpeech": "n.",
+      "chineseMeaning": "水泡",
+      "exampleSentence": "I've got a blister on my heel.",
+      "dateAdded": "2026-12-11",
+      "reviewCount": 0,
+      "nextReview": "2026-12-12",
+      "lastReviewedDate": null
+    },
+    {
+      "word": "plaster",
+      "partOfSpeech": "n.",
+      "chineseMeaning": "OK 繃；黏貼式醫用貼布（英式）",
+      "exampleSentence": "Do you have blister plasters?",
+      "dateAdded": "2026-12-11",
+      "reviewCount": 0,
+      "nextReview": "2026-12-12",
+      "lastReviewedDate": null
     }
   ]
 }
