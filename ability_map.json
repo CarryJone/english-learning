@@ -48,7 +48,7 @@
     {
       "date": "2026-12-11",
       "day": 171,
-      "title": "Same Plasters, Bigger Pack",
+      "title": "Same Size, Bigger Pack",
       "url": "daily/2026-12-11/",
       "primary": [
         "publicEnglish",
@@ -58,10 +58,10 @@
         "dailyResponse"
       ],
       "evidence": [
-        "Mission: find blister plasters and confirm that a larger pack contains the same plaster size.",
-        "Input: simulated UK shelf label with pack counts and prices.",
+        "Mission: find blister bandages and confirm that a larger pack contains the same bandage size.",
+        "Input: simulated pharmacy shelf label with pack counts and prices.",
         "Is it out of stock?",
-        "Are the plasters the same size?",
+        "Are the bandages the same size?",
         "Listening: identify the location and price of travel-size toothpaste."
       ]
     },

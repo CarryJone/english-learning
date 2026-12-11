@@ -21,15 +21,15 @@
       "index": 2,
       "speaker": "narrator",
       "voice": "af_sarah",
-      "text": "I check my backpack and then head to the chemist's.",
-      "seconds": 3.444
+      "text": "I check my backpack and then head to the pharmacy.",
+      "seconds": 3.5832916666666668
     },
     {
       "index": 3,
       "speaker": "traveler",
       "voice": "af_heart",
-      "text": "Hi, I'm looking for blister plasters.",
-      "seconds": 3.022666666666667
+      "text": "Hi, do you have bandages for blisters?",
+      "seconds": 3.0439583333333333
     },
     {
       "index": 4,
@@ -126,8 +126,8 @@
       "index": 17,
       "speaker": "traveler",
       "voice": "af_heart",
-      "text": "Are the plasters the same size as in the small box?",
-      "seconds": 3.8093333333333335
+      "text": "Are the bandages the same size as in the small box?",
+      "seconds": 4.1706666666666665
     },
     {
       "index": 18,
@@ -203,8 +203,8 @@
       "index": 28,
       "speaker": "staff",
       "voice": "am_michael",
-      "text": "Sure, you can pay right here at the till.",
-      "seconds": 3.1033333333333335
+      "text": "Sure, you can pay right here at the counter.",
+      "seconds": 3.338
     },
     {
       "index": 29,
@@ -245,9 +245,9 @@
       "index": 34,
       "speaker": "narrator",
       "voice": "af_sarah",
-      "text": "I pack the plasters and head to my walking tour.",
-      "seconds": 3.540625
+      "text": "I pack the bandages and head to my walking tour.",
+      "seconds": 3.7013333333333334
     }
   ],
-  "articleSeconds": 106.89970833333334
+  "articleSeconds": 107.817
 }

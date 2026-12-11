@@ -16706,16 +16706,16 @@
     {
       "id": "2026-12-11-looking-for-blister-plasters",
       "type": "sentence",
-      "zhPrompt": "走路磨出水泡，到藥局說你想找水泡貼。",
-      "answer": "I'm looking for blister plasters.",
+      "zhPrompt": "走路磨出水泡，到藥局問有沒有水泡貼。",
+      "answer": "Do you have bandages for blisters?",
       "sourceDate": "2026-12-11",
-      "sourceTitle": "Same Plasters, Bigger Pack",
+      "sourceTitle": "Same Size, Bigger Pack",
       "abilities": [
         "travelSpeaking",
         "dailyResponse"
       ],
       "level": "lv1",
-      "hint": "I’m looking for …",
+      "hint": "Do you have …?",
       "reviewCount": 0,
       "nextReview": "2026-12-12",
       "lastReviewedDate": null
@@ -16726,7 +16726,7 @@
       "zhPrompt": "貨架上沒看到小盒，想確認是否缺貨。",
       "answer": "Is it out of stock?",
       "sourceDate": "2026-12-11",
-      "sourceTitle": "Same Plasters, Bigger Pack",
+      "sourceTitle": "Same Size, Bigger Pack",
       "abilities": [
         "travelSpeaking",
         "dailyResponse"
@@ -16741,9 +16741,9 @@
       "id": "2026-12-11-four-plasters-three-pounds",
       "type": "sentence",
       "zhPrompt": "依貨架告示，告訴朋友小盒有四片，售價三英鎊。",
-      "answer": "The small pack has four plasters and costs three pounds.",
+      "answer": "The small pack has four bandages and costs three pounds.",
       "sourceDate": "2026-12-11",
-      "sourceTitle": "Same Plasters, Bigger Pack",
+      "sourceTitle": "Same Size, Bigger Pack",
       "abilities": [
         "travelSpeaking",
         "dailyResponse"
@@ -16758,9 +16758,9 @@
       "id": "2026-12-11-bigger-box-eight",
       "type": "sentence",
       "zhPrompt": "依貨架告示，說明大盒有八片。",
-      "answer": "The bigger box has eight plasters.",
+      "answer": "The bigger box has eight bandages.",
       "sourceDate": "2026-12-11",
-      "sourceTitle": "Same Plasters, Bigger Pack",
+      "sourceTitle": "Same Size, Bigger Pack",
       "abilities": [
         "travelSpeaking",
         "dailyResponse"
@@ -16777,7 +16777,7 @@
       "zhPrompt": "店員只剩大包衛生紙，想問單張紙是不是同樣大小。",
       "answer": "Are the tissues the same size?",
       "sourceDate": "2026-12-11",
-      "sourceTitle": "Same Plasters, Bigger Pack",
+      "sourceTitle": "Same Size, Bigger Pack",
       "abilities": [
         "travelSpeaking",
         "dailyResponse"
@@ -16794,7 +16794,7 @@
       "zhPrompt": "確定衛生紙尺寸一樣，告訴店員你選大包。",
       "answer": "I'll take the bigger one.",
       "sourceDate": "2026-12-11",
-      "sourceTitle": "Same Plasters, Bigger Pack",
+      "sourceTitle": "Same Size, Bigger Pack",
       "abilities": [
         "travelSpeaking",
         "dailyResponse"
@@ -16811,7 +16811,7 @@
       "zhPrompt": "告訴旅伴收據在背包裡。",
       "answer": "The receipt's in my backpack.",
       "sourceDate": "2026-12-11",
-      "sourceTitle": "Same Plasters, Bigger Pack",
+      "sourceTitle": "Same Size, Bigger Pack",
       "abilities": [
         "travelSpeaking",
         "dailyResponse"
@@ -16828,7 +16828,7 @@
       "zhPrompt": "請同行者量一下置物櫃的寬度。",
       "answer": "Can you measure how wide the locker is?",
       "sourceDate": "2026-12-11",
-      "sourceTitle": "Same Plasters, Bigger Pack",
+      "sourceTitle": "Same Size, Bigger Pack",
       "abilities": [
         "travelSpeaking",
         "dailyResponse"
@@ -16845,7 +16845,7 @@
       "zhPrompt": "在車站商店找轉接頭，想問這款是不是賣完了。",
       "answer": "Is this adapter out of stock?",
       "sourceDate": "2026-12-11",
-      "sourceTitle": "Same Plasters, Bigger Pack",
+      "sourceTitle": "Same Size, Bigger Pack",
       "abilities": [
         "travelSpeaking",
         "dailyResponse"
@@ -16862,7 +16862,7 @@
       "zhPrompt": "試戴不同顏色的帽子，想問灰色款是否跟藍色款同尺寸。",
       "answer": "Is the grey one the same size as the blue one?",
       "sourceDate": "2026-12-11",
-      "sourceTitle": "Same Plasters, Bigger Pack",
+      "sourceTitle": "Same Size, Bigger Pack",
       "abilities": [
         "travelSpeaking",
         "dailyResponse"
