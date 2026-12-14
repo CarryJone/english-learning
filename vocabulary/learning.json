@@ -1326,9 +1326,9 @@
       "chineseMeaning": "包裹",
       "exampleSentence": "I am here to pick up a package.",
       "dateAdded": "2026-05-18",
-      "reviewCount": 6,
-      "nextReview": "2026-12-13",
-      "lastReviewedDate": "2026-09-14"
+      "reviewCount": 7,
+      "nextReview": "2027-03-14",
+      "lastReviewedDate": "2026-12-14"
     },
     {
       "word": "code",
@@ -1336,9 +1336,9 @@
       "chineseMeaning": "代碼、取貨碼",
       "exampleSentence": "Please show the pickup code.",
       "dateAdded": "2026-05-18",
-      "reviewCount": 6,
-      "nextReview": "2026-12-13",
-      "lastReviewedDate": "2026-09-14"
+      "reviewCount": 7,
+      "nextReview": "2027-03-14",
+      "lastReviewedDate": "2026-12-14"
     },
     {
       "word": "scan",
@@ -1346,9 +1346,9 @@
       "chineseMeaning": "掃描",
       "exampleSentence": "Can you scan this code?",
       "dateAdded": "2026-05-18",
-      "reviewCount": 6,
-      "nextReview": "2026-12-13",
-      "lastReviewedDate": "2026-09-14"
+      "reviewCount": 7,
+      "nextReview": "2027-03-14",
+      "lastReviewedDate": "2026-12-14"
     },
     {
       "word": "aisle",
@@ -1356,9 +1356,9 @@
       "chineseMeaning": "走道；走道側座位",
       "exampleSentence": "I have an aisle seat near the back.",
       "dateAdded": "2026-05-19",
-      "reviewCount": 6,
-      "nextReview": "2026-12-13",
-      "lastReviewedDate": "2026-09-14"
+      "reviewCount": 7,
+      "nextReview": "2027-03-14",
+      "lastReviewedDate": "2026-12-14"
     },
     {
       "word": "window",
@@ -1366,9 +1366,9 @@
       "chineseMeaning": "窗邊；窗戶",
       "exampleSentence": "Can I change to a window seat?",
       "dateAdded": "2026-05-19",
-      "reviewCount": 6,
-      "nextReview": "2026-12-13",
-      "lastReviewedDate": "2026-09-14"
+      "reviewCount": 7,
+      "nextReview": "2027-03-14",
+      "lastReviewedDate": "2026-12-14"
     },
     {
       "word": "row",
@@ -1376,9 +1376,9 @@
       "chineseMeaning": "排；一排座位",
       "exampleSentence": "My seat is in row 21.",
       "dateAdded": "2026-05-19",
-      "reviewCount": 6,
-      "nextReview": "2026-12-13",
-      "lastReviewedDate": "2026-09-14"
+      "reviewCount": 7,
+      "nextReview": "2027-03-14",
+      "lastReviewedDate": "2026-12-14"
     },
     {
       "word": "empty",
@@ -1386,9 +1386,9 @@
       "chineseMeaning": "空的；沒人在用的",
       "exampleSentence": "This machine is empty now.",
       "dateAdded": "2026-05-20",
-      "reviewCount": 6,
-      "nextReview": "2026-12-13",
-      "lastReviewedDate": "2026-09-14"
+      "reviewCount": 7,
+      "nextReview": "2027-03-14",
+      "lastReviewedDate": "2026-12-14"
     },
     {
       "word": "load",
@@ -1396,9 +1396,9 @@
       "chineseMeaning": "一次的洗衣量；一批衣物",
       "exampleSentence": "I only have one small load today.",
       "dateAdded": "2026-05-20",
-      "reviewCount": 6,
-      "nextReview": "2026-12-13",
-      "lastReviewedDate": "2026-09-14"
+      "reviewCount": 7,
+      "nextReview": "2027-03-14",
+      "lastReviewedDate": "2026-12-14"
     },
     {
       "word": "card",
@@ -1406,9 +1406,9 @@
       "chineseMeaning": "卡片；付款卡",
       "exampleSentence": "Does this machine take a card?",
       "dateAdded": "2026-05-20",
-      "reviewCount": 6,
-      "nextReview": "2026-12-13",
-      "lastReviewedDate": "2026-09-14"
+      "reviewCount": 7,
+      "nextReview": "2027-03-14",
+      "lastReviewedDate": "2026-12-14"
     },
     {
       "word": "track",
@@ -2946,9 +2946,9 @@
       "chineseMeaning": "票券；通行證",
       "exampleSentence": "I would like a day pass, please.",
       "dateAdded": "2026-08-10",
-      "reviewCount": 5,
-      "nextReview": "2026-12-12",
-      "lastReviewedDate": "2026-10-13"
+      "reviewCount": 6,
+      "nextReview": "2027-03-14",
+      "lastReviewedDate": "2026-12-14"
     },
     {
       "word": "tap",
@@ -2956,9 +2956,9 @@
       "chineseMeaning": "輕觸；感應",
       "exampleSentence": "Please tap your card here.",
       "dateAdded": "2026-08-10",
-      "reviewCount": 5,
-      "nextReview": "2026-12-12",
-      "lastReviewedDate": "2026-10-13"
+      "reviewCount": 6,
+      "nextReview": "2027-03-14",
+      "lastReviewedDate": "2026-12-14"
     },
     {
       "word": "button",
@@ -2966,9 +2966,9 @@
       "chineseMeaning": "按鈕",
       "exampleSentence": "Press the button before your stop.",
       "dateAdded": "2026-08-10",
-      "reviewCount": 5,
-      "nextReview": "2026-12-12",
-      "lastReviewedDate": "2026-10-13"
+      "reviewCount": 6,
+      "nextReview": "2027-03-14",
+      "lastReviewedDate": "2026-12-14"
     },
     {
       "word": "pier",
@@ -2976,9 +2976,9 @@
       "chineseMeaning": "碼頭；突堤",
       "exampleSentence": "The ferry leaves from Pier Five.",
       "dateAdded": "2026-08-11",
-      "reviewCount": 5,
-      "nextReview": "2026-12-12",
-      "lastReviewedDate": "2026-10-13"
+      "reviewCount": 6,
+      "nextReview": "2027-03-14",
+      "lastReviewedDate": "2026-12-14"
     },
     {
       "word": "delayed",
@@ -2986,9 +2986,9 @@
       "chineseMeaning": "延誤的；延遲的",
       "exampleSentence": "Our train is delayed by ten minutes.",
       "dateAdded": "2026-08-11",
-      "reviewCount": 5,
-      "nextReview": "2026-12-12",
-      "lastReviewedDate": "2026-10-13"
+      "reviewCount": 6,
+      "nextReview": "2027-03-14",
+      "lastReviewedDate": "2026-12-14"
     },
     {
       "word": "deck",
@@ -2996,9 +2996,9 @@
       "chineseMeaning": "船的甲板",
       "exampleSentence": "We sit on the upper deck.",
       "dateAdded": "2026-08-11",
-      "reviewCount": 5,
-      "nextReview": "2026-12-12",
-      "lastReviewedDate": "2026-10-13"
+      "reviewCount": 6,
+      "nextReview": "2027-03-14",
+      "lastReviewedDate": "2026-12-14"
     },
     {
       "word": "buffet",
@@ -3006,9 +3006,9 @@
       "chineseMeaning": "自助餐",
       "exampleSentence": "The breakfast buffet opens at seven.",
       "dateAdded": "2026-08-12",
-      "reviewCount": 5,
-      "nextReview": "2026-12-12",
-      "lastReviewedDate": "2026-10-13"
+      "reviewCount": 6,
+      "nextReview": "2027-03-14",
+      "lastReviewedDate": "2026-12-14"
     },
     {
       "word": "contain",
@@ -3016,9 +3016,9 @@
       "chineseMeaning": "含有；包含",
       "exampleSentence": "Does this soup contain nuts?",
       "dateAdded": "2026-08-12",
-      "reviewCount": 5,
-      "nextReview": "2026-12-12",
-      "lastReviewedDate": "2026-10-13"
+      "reviewCount": 6,
+      "nextReview": "2027-03-14",
+      "lastReviewedDate": "2026-12-14"
     },
     {
       "word": "substitute",
@@ -3026,9 +3026,9 @@
       "chineseMeaning": "替代品",
       "exampleSentence": "Fruit is a good substitute for cake.",
       "dateAdded": "2026-08-12",
-      "reviewCount": 5,
-      "nextReview": "2026-12-12",
-      "lastReviewedDate": "2026-10-13"
+      "reviewCount": 6,
+      "nextReview": "2027-03-14",
+      "lastReviewedDate": "2026-12-14"
     },
     {
       "word": "sunscreen",
@@ -3036,9 +3036,9 @@
       "chineseMeaning": "防曬乳；防曬用品",
       "exampleSentence": "I put on sunscreen before going outside.",
       "dateAdded": "2026-08-13",
-      "reviewCount": 5,
-      "nextReview": "2026-12-12",
-      "lastReviewedDate": "2026-10-13"
+      "reviewCount": 6,
+      "nextReview": "2027-03-14",
+      "lastReviewedDate": "2026-12-14"
     },
     {
       "word": "sensitive",
@@ -3056,9 +3056,9 @@
       "chineseMeaning": "再次塗抹；補擦",
       "exampleSentence": "Please reapply sunscreen after swimming.",
       "dateAdded": "2026-08-13",
-      "reviewCount": 5,
-      "nextReview": "2026-12-12",
-      "lastReviewedDate": "2026-10-13"
+      "reviewCount": 6,
+      "nextReview": "2027-03-14",
+      "lastReviewedDate": "2026-12-14"
     },
     {
       "word": "noise",
@@ -3066,9 +3066,9 @@
       "chineseMeaning": "噪音；聲響",
       "exampleSentence": "The air conditioner makes a loud noise.",
       "dateAdded": "2026-08-14",
-      "reviewCount": 5,
-      "nextReview": "2026-12-12",
-      "lastReviewedDate": "2026-10-13"
+      "reviewCount": 6,
+      "nextReview": "2027-03-14",
+      "lastReviewedDate": "2026-12-14"
     },
     {
       "word": "maintenance",
@@ -3076,9 +3076,9 @@
       "chineseMeaning": "維護；維修服務",
       "exampleSentence": "Please call the maintenance desk for help.",
       "dateAdded": "2026-08-14",
-      "reviewCount": 5,
-      "nextReview": "2026-12-12",
-      "lastReviewedDate": "2026-10-13"
+      "reviewCount": 6,
+      "nextReview": "2027-03-14",
+      "lastReviewedDate": "2026-12-14"
     },
     {
       "word": "fan",
@@ -3086,9 +3086,9 @@
       "chineseMeaning": "電風扇",
       "exampleSentence": "The hotel can bring a fan to my room.",
       "dateAdded": "2026-08-14",
-      "reviewCount": 5,
-      "nextReview": "2026-12-12",
-      "lastReviewedDate": "2026-10-13"
+      "reviewCount": 6,
+      "nextReview": "2027-03-14",
+      "lastReviewedDate": "2026-12-14"
     },
     {
       "word": "carousel",
@@ -3096,9 +3096,9 @@
       "chineseMeaning": "行李轉盤",
       "exampleSentence": "My suitcase should arrive on carousel six.",
       "dateAdded": "2026-08-17",
-      "reviewCount": 5,
-      "nextReview": "2026-12-12",
-      "lastReviewedDate": "2026-10-13"
+      "reviewCount": 6,
+      "nextReview": "2027-03-14",
+      "lastReviewedDate": "2026-12-14"
     },
     {
       "word": "describe",
@@ -3106,9 +3106,9 @@
       "chineseMeaning": "描述",
       "exampleSentence": "Please describe your missing suitcase.",
       "dateAdded": "2026-08-17",
-      "reviewCount": 5,
-      "nextReview": "2026-12-12",
-      "lastReviewedDate": "2026-10-13"
+      "reviewCount": 6,
+      "nextReview": "2027-03-14",
+      "lastReviewedDate": "2026-12-14"
     },
     {
       "word": "handle",
@@ -3116,9 +3116,9 @@
       "chineseMeaning": "提把；把手",
       "exampleSentence": "My suitcase has a blue handle.",
       "dateAdded": "2026-08-17",
-      "reviewCount": 5,
-      "nextReview": "2026-12-12",
-      "lastReviewedDate": "2026-10-13"
+      "reviewCount": 6,
+      "nextReview": "2027-03-14",
+      "lastReviewedDate": "2026-12-14"
     },
     {
       "word": "liquid",
@@ -3126,9 +3126,9 @@
       "chineseMeaning": "液體",
       "exampleSentence": "All liquids must fit inside one clear bag.",
       "dateAdded": "2026-08-18",
-      "reviewCount": 5,
-      "nextReview": "2026-12-13",
-      "lastReviewedDate": "2026-10-14"
+      "reviewCount": 6,
+      "nextReview": "2027-03-14",
+      "lastReviewedDate": "2026-12-14"
     },
     {
       "word": "container",
@@ -3136,9 +3136,9 @@
       "chineseMeaning": "容器",
       "exampleSentence": "Each container has a limit of one hundred milliliters.",
       "dateAdded": "2026-08-18",
-      "reviewCount": 5,
-      "nextReview": "2026-12-13",
-      "lastReviewedDate": "2026-10-14"
+      "reviewCount": 6,
+      "nextReview": "2027-03-14",
+      "lastReviewedDate": "2026-12-14"
     },
     {
       "word": "limit",
@@ -3146,9 +3146,9 @@
       "chineseMeaning": "限制；上限",
       "exampleSentence": "The bottle is over the one-hundred-milliliter limit.",
       "dateAdded": "2026-08-18",
-      "reviewCount": 5,
-      "nextReview": "2026-12-13",
-      "lastReviewedDate": "2026-10-14"
+      "reviewCount": 6,
+      "nextReview": "2027-03-14",
+      "lastReviewedDate": "2026-12-14"
     },
     {
       "word": "meeting point",
@@ -3156,9 +3156,9 @@
       "chineseMeaning": "集合地點",
       "exampleSentence": "The fountain is our meeting point.",
       "dateAdded": "2026-08-19",
-      "reviewCount": 5,
-      "nextReview": "2026-12-13",
-      "lastReviewedDate": "2026-10-14"
+      "reviewCount": 6,
+      "nextReview": "2027-03-14",
+      "lastReviewedDate": "2026-12-14"
     },
     {
       "word": "fountain",
@@ -3166,9 +3166,9 @@
       "chineseMeaning": "噴水池",
       "exampleSentence": "We meet by the fountain outside City Hall.",
       "dateAdded": "2026-08-19",
-      "reviewCount": 5,
-      "nextReview": "2026-12-13",
-      "lastReviewedDate": "2026-10-14"
+      "reviewCount": 6,
+      "nextReview": "2027-03-14",
+      "lastReviewedDate": "2026-12-14"
     },
     {
       "word": "tour",
@@ -3176,9 +3176,9 @@
       "chineseMeaning": "導覽；旅行行程",
       "exampleSentence": "I booked a walking tour for Saturday morning.",
       "dateAdded": "2026-08-19",
-      "reviewCount": 5,
-      "nextReview": "2026-12-13",
-      "lastReviewedDate": "2026-10-14"
+      "reviewCount": 6,
+      "nextReview": "2027-03-14",
+      "lastReviewedDate": "2026-12-14"
     },
     {
       "word": "eligible",
@@ -4176,9 +4176,9 @@
       "chineseMeaning": "平坦的",
       "exampleSentence": "Is the riverside path flat?",
       "dateAdded": "2026-10-16",
-      "reviewCount": 4,
-      "nextReview": "2026-12-12",
-      "lastReviewedDate": "2026-11-12"
+      "reviewCount": 5,
+      "nextReview": "2027-02-12",
+      "lastReviewedDate": "2026-12-14"
     },
     {
       "word": "steep",
@@ -4186,9 +4186,9 @@
       "chineseMeaning": "陡峭的",
       "exampleSentence": "The hill has some steep steps.",
       "dateAdded": "2026-10-16",
-      "reviewCount": 4,
-      "nextReview": "2026-12-12",
-      "lastReviewedDate": "2026-11-12"
+      "reviewCount": 5,
+      "nextReview": "2027-02-12",
+      "lastReviewedDate": "2026-12-14"
     },
     {
       "word": "pace",
@@ -4196,9 +4196,9 @@
       "chineseMeaning": "步行或行進的速度",
       "exampleSentence": "Can I walk at my own pace?",
       "dateAdded": "2026-10-16",
-      "reviewCount": 4,
-      "nextReview": "2026-12-12",
-      "lastReviewedDate": "2026-11-12"
+      "reviewCount": 5,
+      "nextReview": "2027-02-12",
+      "lastReviewedDate": "2026-12-14"
     },
     {
       "word": "carriage",
@@ -4726,9 +4726,9 @@
       "chineseMeaning": "朝向；往",
       "exampleSentence": "Take the tram toward Park End.",
       "dateAdded": "2026-11-13",
-      "reviewCount": 1,
-      "nextReview": "2026-12-14",
-      "lastReviewedDate": "2026-12-11"
+      "reviewCount": 2,
+      "nextReview": "2026-12-21",
+      "lastReviewedDate": "2026-12-14"
     },
     {
       "word": "end",
@@ -5016,9 +5016,9 @@
       "chineseMeaning": "電子郵件",
       "exampleSentence": "Can you show me the booking email?",
       "dateAdded": "2026-12-01",
-      "reviewCount": 2,
-      "nextReview": "2026-12-14",
-      "lastReviewedDate": "2026-12-07"
+      "reviewCount": 3,
+      "nextReview": "2026-12-28",
+      "lastReviewedDate": "2026-12-14"
     },
     {
       "word": "reschedule",
@@ -5026,9 +5026,9 @@
       "chineseMeaning": "重新安排日期或時間；改期",
       "exampleSentence": "Can I reschedule my visit?",
       "dateAdded": "2026-12-01",
-      "reviewCount": 2,
-      "nextReview": "2026-12-14",
-      "lastReviewedDate": "2026-12-07"
+      "reviewCount": 3,
+      "nextReview": "2026-12-28",
+      "lastReviewedDate": "2026-12-14"
     },
     {
       "word": "afternoon",
@@ -5036,9 +5036,9 @@
       "chineseMeaning": "下午",
       "exampleSentence": "We've got time this afternoon.",
       "dateAdded": "2026-12-01",
-      "reviewCount": 2,
-      "nextReview": "2026-12-14",
-      "lastReviewedDate": "2026-12-07"
+      "reviewCount": 3,
+      "nextReview": "2026-12-28",
+      "lastReviewedDate": "2026-12-14"
     },
     {
       "word": "click",
@@ -5046,9 +5046,9 @@
       "chineseMeaning": "喀噠一聲",
       "exampleSentence": "You'll hear a click when the door shuts.",
       "dateAdded": "2026-12-02",
-      "reviewCount": 2,
-      "nextReview": "2026-12-14",
-      "lastReviewedDate": "2026-12-07"
+      "reviewCount": 3,
+      "nextReview": "2026-12-28",
+      "lastReviewedDate": "2026-12-14"
     },
     {
       "word": "steady",
@@ -5056,9 +5056,9 @@
       "chineseMeaning": "穩定的；持續不閃的",
       "exampleSentence": "Wait for a steady green light.",
       "dateAdded": "2026-12-02",
-      "reviewCount": 2,
-      "nextReview": "2026-12-14",
-      "lastReviewedDate": "2026-12-07"
+      "reviewCount": 3,
+      "nextReview": "2026-12-28",
+      "lastReviewedDate": "2026-12-14"
     },
     {
       "word": "pull",
@@ -5066,9 +5066,9 @@
       "chineseMeaning": "拉",
       "exampleSentence": "Pull the handle toward you.",
       "dateAdded": "2026-12-02",
-      "reviewCount": 2,
-      "nextReview": "2026-12-14",
-      "lastReviewedDate": "2026-12-07"
+      "reviewCount": 3,
+      "nextReview": "2026-12-28",
+      "lastReviewedDate": "2026-12-14"
     },
     {
       "word": "rear",
@@ -5076,9 +5076,9 @@
       "chineseMeaning": "後方的",
       "exampleSentence": "The rear half goes to the coast.",
       "dateAdded": "2026-12-03",
-      "reviewCount": 2,
-      "nextReview": "2026-12-14",
-      "lastReviewedDate": "2026-12-07"
+      "reviewCount": 3,
+      "nextReview": "2026-12-28",
+      "lastReviewedDate": "2026-12-14"
     },
     {
       "word": "middle",
@@ -5086,9 +5086,9 @@
       "chineseMeaning": "中間",
       "exampleSentence": "Meet me in the middle of the platform.",
       "dateAdded": "2026-12-03",
-      "reviewCount": 2,
-      "nextReview": "2026-12-14",
-      "lastReviewedDate": "2026-12-07"
+      "reviewCount": 3,
+      "nextReview": "2026-12-28",
+      "lastReviewedDate": "2026-12-14"
     },
     {
       "word": "gap",
@@ -5096,9 +5096,9 @@
       "chineseMeaning": "間隙；空隙",
       "exampleSentence": "There's a small gap by the train door.",
       "dateAdded": "2026-12-03",
-      "reviewCount": 2,
-      "nextReview": "2026-12-14",
-      "lastReviewedDate": "2026-12-07"
+      "reviewCount": 3,
+      "nextReview": "2026-12-28",
+      "lastReviewedDate": "2026-12-14"
     },
     {
       "word": "jacket",
@@ -5166,9 +5166,9 @@
       "chineseMeaning": "隨身行李",
       "exampleSentence": "Can I take this bag as a carry-on?",
       "dateAdded": "2026-12-08",
-      "reviewCount": 1,
-      "nextReview": "2026-12-12",
-      "lastReviewedDate": "2026-12-09"
+      "reviewCount": 0,
+      "nextReview": "2026-12-15",
+      "lastReviewedDate": "2026-12-14"
     },
     {
       "word": "measure",
@@ -5176,9 +5176,9 @@
       "chineseMeaning": "測量",
       "exampleSentence": "Measure the bag with the handle down.",
       "dateAdded": "2026-12-08",
-      "reviewCount": 1,
-      "nextReview": "2026-12-12",
-      "lastReviewedDate": "2026-12-09"
+      "reviewCount": 2,
+      "nextReview": "2026-12-21",
+      "lastReviewedDate": "2026-12-14"
     },
     {
       "word": "include",
@@ -5186,9 +5186,9 @@
       "chineseMeaning": "把……算在內；包含",
       "exampleSentence": "Include the wheels when you measure the bag.",
       "dateAdded": "2026-12-08",
-      "reviewCount": 1,
-      "nextReview": "2026-12-12",
-      "lastReviewedDate": "2026-12-09"
+      "reviewCount": 2,
+      "nextReview": "2026-12-21",
+      "lastReviewedDate": "2026-12-14"
     },
     {
       "word": "request",
@@ -5196,9 +5196,9 @@
       "chineseMeaning": "請求；要求",
       "exampleSentence": "This is a request stop.",
       "dateAdded": "2026-12-09",
-      "reviewCount": 1,
-      "nextReview": "2026-12-13",
-      "lastReviewedDate": "2026-12-10"
+      "reviewCount": 2,
+      "nextReview": "2026-12-21",
+      "lastReviewedDate": "2026-12-14"
     },
     {
       "word": "lane",
@@ -5206,9 +5206,9 @@
       "chineseMeaning": "小路；巷道",
       "exampleSentence": "The garden entrance is at the end of the lane.",
       "dateAdded": "2026-12-09",
-      "reviewCount": 1,
-      "nextReview": "2026-12-13",
-      "lastReviewedDate": "2026-12-10"
+      "reviewCount": 0,
+      "nextReview": "2026-12-15",
+      "lastReviewedDate": "2026-12-14"
     },
     {
       "word": "stone",
@@ -5216,9 +5216,9 @@
       "chineseMeaning": "石頭；石材",
       "exampleSentence": "Look for the old stone bridge.",
       "dateAdded": "2026-12-09",
-      "reviewCount": 1,
-      "nextReview": "2026-12-13",
-      "lastReviewedDate": "2026-12-10"
+      "reviewCount": 2,
+      "nextReview": "2026-12-21",
+      "lastReviewedDate": "2026-12-14"
     },
     {
       "word": "vegetarian",
@@ -5226,9 +5226,9 @@
       "chineseMeaning": "素食的",
       "exampleSentence": "I'm looking for something vegetarian.",
       "dateAdded": "2026-12-10",
-      "reviewCount": 1,
-      "nextReview": "2026-12-14",
-      "lastReviewedDate": "2026-12-11"
+      "reviewCount": 2,
+      "nextReview": "2026-12-21",
+      "lastReviewedDate": "2026-12-14"
     },
     {
       "word": "broth",
@@ -5236,9 +5236,9 @@
       "chineseMeaning": "高湯；湯底",
       "exampleSentence": "Is it made with vegetable broth?",
       "dateAdded": "2026-12-10",
-      "reviewCount": 1,
-      "nextReview": "2026-12-14",
-      "lastReviewedDate": "2026-12-11"
+      "reviewCount": 2,
+      "nextReview": "2026-12-21",
+      "lastReviewedDate": "2026-12-14"
     },
     {
       "word": "soup",
@@ -5246,9 +5246,9 @@
       "chineseMeaning": "湯",
       "exampleSentence": "What's the soup of the day?",
       "dateAdded": "2026-12-10",
-      "reviewCount": 1,
-      "nextReview": "2026-12-14",
-      "lastReviewedDate": "2026-12-11"
+      "reviewCount": 2,
+      "nextReview": "2026-12-21",
+      "lastReviewedDate": "2026-12-14"
     },
     {
       "word": "box",
@@ -5256,9 +5256,9 @@
       "chineseMeaning": "盒子；一盒",
       "exampleSentence": "The bigger box has eight bandages.",
       "dateAdded": "2026-12-11",
-      "reviewCount": 0,
-      "nextReview": "2026-12-12",
-      "lastReviewedDate": null
+      "reviewCount": 1,
+      "nextReview": "2026-12-17",
+      "lastReviewedDate": "2026-12-14"
     },
     {
       "word": "blister",
@@ -5266,9 +5266,9 @@
       "chineseMeaning": "水泡",
       "exampleSentence": "I've got a blister on my heel.",
       "dateAdded": "2026-12-11",
-      "reviewCount": 0,
-      "nextReview": "2026-12-12",
-      "lastReviewedDate": null
+      "reviewCount": 1,
+      "nextReview": "2026-12-17",
+      "lastReviewedDate": "2026-12-14"
     },
     {
       "word": "bandage",
@@ -5276,9 +5276,9 @@
       "chineseMeaning": "繃帶；這裡指黏貼式貼布",
       "exampleSentence": "Do you have bandages for blisters?",
       "dateAdded": "2026-12-11",
-      "reviewCount": 0,
-      "nextReview": "2026-12-12",
-      "lastReviewedDate": null
+      "reviewCount": 1,
+      "nextReview": "2026-12-17",
+      "lastReviewedDate": "2026-12-14"
     },
     {
       "word": "apron",
