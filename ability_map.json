@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-11",
+  "updatedAt": "2026-12-14",
   "weekStartsOn": "monday",
   "abilities": {
     "travelSpeaking": {
@@ -45,6 +45,26 @@
     }
   },
   "sessions": [
+    {
+      "date": "2026-12-14",
+      "day": 172,
+      "title": "What Should I Bring to the Cooking Class?",
+      "url": "daily/2026-12-14/",
+      "primary": [
+        "publicEnglish",
+        "travelSpeaking"
+      ],
+      "secondary": [
+        "dailyResponse"
+      ],
+      "evidence": [
+        "Mission: read cooking class instructions and confirm how to check in.",
+        "Input: simulated confirmation email with class time and dress requirements.",
+        "Do I need to bring my own apron?",
+        "Where do I check in?",
+        "Listening: identify where to check in and whether to bring a life jacket."
+      ]
+    },
     {
       "date": "2026-12-11",
       "day": 171,

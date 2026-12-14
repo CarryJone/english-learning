@@ -5279,6 +5279,36 @@
       "reviewCount": 0,
       "nextReview": "2026-12-12",
       "lastReviewedDate": null
+    },
+    {
+      "word": "apron",
+      "partOfSpeech": "n.",
+      "chineseMeaning": "圍裙",
+      "exampleSentence": "Do I need to bring my own apron?",
+      "dateAdded": "2026-12-14",
+      "reviewCount": 0,
+      "nextReview": "2026-12-15",
+      "lastReviewedDate": null
+    },
+    {
+      "word": "sandals",
+      "partOfSpeech": "n.",
+      "chineseMeaning": "涼鞋",
+      "exampleSentence": "I've got sandals on right now.",
+      "dateAdded": "2026-12-14",
+      "reviewCount": 0,
+      "nextReview": "2026-12-15",
+      "lastReviewedDate": null
+    },
+    {
+      "word": "provide",
+      "partOfSpeech": "v.",
+      "chineseMeaning": "提供",
+      "exampleSentence": "Do you provide aprons?",
+      "dateAdded": "2026-12-14",
+      "reviewCount": 0,
+      "nextReview": "2026-12-15",
+      "lastReviewedDate": null
     }
   ]
 }

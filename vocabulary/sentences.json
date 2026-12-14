@@ -16872,7 +16872,177 @@
       "reviewCount": 0,
       "nextReview": "2026-12-12",
       "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-14-bring-my-own-apron",
+      "type": "sentence",
+      "zhPrompt": "不確定要不要自己帶圍裙，怎麼問？",
+      "answer": "Do I need to bring my own apron?",
+      "sourceDate": "2026-12-14",
+      "sourceTitle": "What Should I Bring to the Cooking Class?",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv1",
+      "hint": "Do I need to bring …?",
+      "reviewCount": 0,
+      "nextReview": "2026-12-15",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-14-need-closed-toe-shoes",
+      "type": "sentence",
+      "zhPrompt": "告訴旅伴，確認信上說要穿包住腳趾的鞋。",
+      "answer": "The email says we need closed-toe shoes.",
+      "sourceDate": "2026-12-14",
+      "sourceTitle": "What Should I Bring to the Cooking Class?",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv1",
+      "hint": "The email says …",
+      "reviewCount": 0,
+      "nextReview": "2026-12-15",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-14-here-for-class",
+      "type": "sentence",
+      "zhPrompt": "到烹飪教室報到，說你是來上兩點那堂課的。",
+      "answer": "I'm here for the two o'clock class.",
+      "sourceDate": "2026-12-14",
+      "sourceTitle": "What Should I Bring to the Cooking Class?",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv2",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-15",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-14-phone-booking-code",
+      "type": "sentence",
+      "zhPrompt": "想確認能不能用手機出示訂位代碼。",
+      "answer": "Can I show the booking code on my phone?",
+      "sourceDate": "2026-12-14",
+      "sourceTitle": "What Should I Bring to the Cooking Class?",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv2",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-15",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-14-where-check-in",
+      "type": "sentence",
+      "zhPrompt": "到了活動場地，問去哪裡報到。",
+      "answer": "Where do I check in?",
+      "sourceDate": "2026-12-14",
+      "sourceTitle": "What Should I Bring to the Cooking Class?",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv2",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-15",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-14-get-there-early",
+      "type": "sentence",
+      "zhPrompt": "問活動工作人員需要提早一點到嗎。",
+      "answer": "Should I get there a bit early?",
+      "sourceDate": "2026-12-14",
+      "sourceTitle": "What Should I Bring to the Cooking Class?",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv2",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-15",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-14-find-confirmation-email",
+      "type": "sentence",
+      "zhPrompt": "請旅伴在手機上找一下確認信。",
+      "answer": "Can you find the confirmation email on your phone?",
+      "sourceDate": "2026-12-14",
+      "sourceTitle": "What Should I Bring to the Cooking Class?",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv2",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-15",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-14-does-price-include-lunch",
+      "type": "sentence",
+      "zhPrompt": "旅行活動頁沒寫有沒有供餐，問價格含午餐嗎。",
+      "answer": "Does the price include lunch?",
+      "sourceDate": "2026-12-14",
+      "sourceTitle": "What Should I Bring to the Cooking Class?",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv2",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-15",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-14-bring-my-own-towel",
+      "type": "sentence",
+      "zhPrompt": "要參加獨木舟體驗，問要不要自己帶毛巾。",
+      "answer": "Do I need to bring my own towel?",
+      "sourceDate": "2026-12-14",
+      "sourceTitle": "What Should I Bring to the Cooking Class?",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv2",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-15",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-14-closed-toe-shoes-sneakers",
+      "type": "context",
+      "zhPrompt": "活動要求包腳趾的鞋。你只帶了運動鞋，怎麼向工作人員確認？",
+      "answer": "The message says to wear closed-toe shoes. Are sneakers okay?",
+      "sourceDate": "2026-12-14",
+      "sourceTitle": "What Should I Bring to the Cooking Class?",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv3",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-15",
+      "lastReviewedDate": null
     }
   ],
-  "updatedAt": "2026-12-11"
+  "updatedAt": "2026-12-14"
 }

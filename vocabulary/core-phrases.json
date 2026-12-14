@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-11",
+  "updatedAt": "2026-12-14",
   "description": "核心生存句（Survival Lines）清單與 SRS 狀態。每日教材從 activateOn <= 今天的句子中挑選；排序為 SRS 到期優先、其次最久未出現。第二批 activateOn 設為 2026-10-01，屆時自動加入輪替，不需人工開啟。",
   "dailyCount": 5,
   "countdownSeconds": 5,
@@ -180,8 +180,8 @@
       "nextReview": "2026-09-25",
       "lastReviewedDate": "2026-09-23",
       "lastRating": "remembered",
-      "lastUsedOn": "2026-12-03",
-      "useCount": 9,
+      "lastUsedOn": "2026-12-14",
+      "useCount": 10,
       "lastVariant": 0
     },
     {
@@ -276,9 +276,9 @@
       "nextReview": "2026-12-14",
       "lastReviewedDate": "2026-11-30",
       "lastRating": "remembered",
-      "lastUsedOn": "2026-11-30",
-      "useCount": 9,
-      "lastVariant": 0
+      "lastUsedOn": "2026-12-14",
+      "useCount": 10,
+      "lastVariant": 1
     },
     {
       "id": "core-id-like-this-one",
@@ -339,8 +339,8 @@
       "nextReview": "2026-09-24",
       "lastReviewedDate": "2026-09-23",
       "lastRating": "hinted",
-      "lastUsedOn": "2026-12-03",
-      "useCount": 9,
+      "lastUsedOn": "2026-12-14",
+      "useCount": 10,
       "lastVariant": 0
     },
     {
@@ -691,8 +691,8 @@
       "nextReview": "2026-10-29",
       "lastReviewedDate": "2026-10-28",
       "lastRating": "remembered",
-      "lastUsedOn": "2026-12-03",
-      "useCount": 7,
+      "lastUsedOn": "2026-12-14",
+      "useCount": 8,
       "lastVariant": 0
     },
     {
@@ -754,8 +754,8 @@
       "nextReview": "2026-10-30",
       "lastReviewedDate": "2026-10-29",
       "lastRating": "hinted",
-      "lastUsedOn": "2026-12-04",
-      "useCount": 7,
+      "lastUsedOn": "2026-12-14",
+      "useCount": 8,
       "lastVariant": 0
     }
   ]
