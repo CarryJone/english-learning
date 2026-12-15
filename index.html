@@ -239,6 +239,9 @@
       .dashboard-grid { grid-template-columns: 1fr; }
       .day-item { align-items: flex-start; gap: .7rem; }
     }
+    #oxford-levels > div { display:grid; grid-template-columns: 2rem 1fr 6rem; align-items:center; gap:.5rem; margin:.5rem 0; font-size:.86rem; }
+    #oxford-levels progress { width:100%; accent-color:#16755d; }
+    #oxford-levels span { text-align:right; font-variant-numeric:tabular-nums; }
   </style>
 </head>
 <body>
@@ -297,6 +300,15 @@
 </div>
 </div>
 <div class="system-line" id="system-line">正在讀取學習狀態...</div>
+</div>
+<div class="card">
+<div class="card-title">📘 Oxford 3000 學習進度</div>
+<strong id="oxford-summary" aria-live="polite">等待學習資料…</strong>
+<div id="oxford-levels"></div>
+<div class="system-line" id="oxford-detail"></div>
+<div class="system-line" id="oxford-recent"></div>
+<details class="system-line"><summary>進度怎麼算？</summary>
+依<a href="https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/American_Oxford_3000_by_CEFR_level.pdf">牛津美式分級字表</a>，同形詞採最低級別，已對照的變化形合併。涵蓋包含 SRS 與已知清單，熟練以複習次數達 7 次計。核心新字比例從 2026-12-15 起取最近 30 篇，按每篇新增項目計算。</details>
 </div>
 <div class="card">
 <div class="card-title">🧭 今日訓練路線</div>
@@ -651,6 +663,51 @@
     }[ch]));
   }
 
+  async function loadOxford(words) {
+    const summary = document.getElementById('oxford-summary');
+    try {
+      const [index, known] = await Promise.all(['oxford3000', 'known'].map(async name => {
+        const response = await fetch('vocabulary/' + name + '.json', { cache: 'no-store' });
+        if (!response.ok) throw new Error(name);
+        return response.json();
+      }));
+      const levels = ['A1', 'A2', 'B1', 'B2'];
+      const lookup = new Map(levels.flatMap(level => index[level].map(key => [key, level])));
+      if (lookup.size !== index.headwords) throw new Error('incomplete index');
+      const encoder = new TextEncoder();
+      async function classify(word) {
+        const text = word.toLowerCase().trim().replace(/’/g, "'").replace(/\s+/g, ' ');
+        const base = Object.hasOwn(index.forms, text) ? index.forms[text] : text;
+        const hash = await crypto.subtle.digest('SHA-256', encoder.encode(base));
+        const key = Array.from(new Uint8Array(hash, 0, 12), b => b.toString(16).padStart(2, '0')).join('');
+        return lookup.get(key) ? key : null;
+      }
+      const keys = await Promise.all(words.map(w => classify(w.word)));
+      const tracked = new Set(keys.filter(Boolean));
+      const mastered = new Set(keys.filter((key, i) => key && words[i].reviewCount >= 7));
+      const covered = new Set([...tracked, ...(await Promise.all(known.words.map(classify))).filter(Boolean)]);
+      const rows = document.getElementById('oxford-levels');
+      for (const level of levels) {
+        const total = index[level].length;
+        const count = index[level].filter(key => covered.has(key)).length;
+        const row = document.createElement('div');
+        row.innerHTML = `<b>${level}</b><progress aria-label="${level}" value="${count}" max="${total}"></progress><span>${count} / ${total}</span>`;
+        rows.append(row);
+      }
+      const dates = [...new Set(words.map(w => w.dateAdded).filter(d => d >= '2026-12-15'))].sort().slice(-30);
+      const recent = keys.filter((key, i) => dates.includes(words[i].dateAdded));
+      const percent = (n, total) => (100 * n / total).toFixed(1) + '%';
+      summary.textContent = `涵蓋 ${covered.size} / ${lookup.size} 個詞頭（${percent(covered.size, lookup.size)}）`;
+      setText('oxford-detail', `核心字已加入 SRS ${tracked.size} 個，其中熟練 ${mastered.size} 個。另有 ${keys.filter(k => !k).length} 筆表外單字或片語。`);
+      if (recent.length) {
+        const hits = recent.filter(Boolean).length;
+        setText('oxford-recent', `新制最近 ${dates.length} 篇 · 核心新字 ${hits} / ${recent.length}（${percent(hits, recent.length)}）· 目標 80%`);
+      }
+    } catch (error) {
+      summary.textContent = '無法讀取字庫，請用 HTTPS 或 localhost 開啟。';
+    }
+  }
+
   async function loadDashboard() {
     const line = document.getElementById('system-line');
     try {
@@ -663,6 +720,7 @@
       const profile = await profileResp.json();
       const vocab = await vocabResp.json();
       const words = Array.isArray(vocab.words) ? vocab.words : [];
+      loadOxford(words);
       const activeWords = words.filter(w => (w.reviewCount || 0) < 7);
       const due = activeWords.filter(w => w.nextReview && w.nextReview <= ymd);
       const overdue = activeWords.filter(w => w.nextReview && w.nextReview < ymd);
@@ -691,6 +749,7 @@
       const moduleText = profile.currentModule ? ` · ${profile.currentModule}` : '';
       line.textContent = `${mode} · ${program}${moduleText} · ${due.length} 個今日到期 · ${overdue.length} 個逾期 · ${nextText}`;
     } catch (err) {
+      setText('oxford-summary', '無法讀取學習紀錄');
       line.textContent = '無法讀取即時學習狀態；若直接用檔案開啟，請改用本機 HTTP server 或 GitHub Pages。';
     }
   }

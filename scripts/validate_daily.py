@@ -17,6 +17,8 @@ from html.parser import HTMLParser
 from pathlib import Path
 from typing import Any
 
+from oxford import Oxford, START as OXFORD_START_DATE
+
 
 REQUIRED_CARD_TITLES = [
     "Ability Focus",
@@ -753,6 +755,22 @@ def validate_vocabulary(root: Path, date: str, page: ParsedDailyPage, validation
             f"vocab nextReview ok: {word}",
             f"vocab {word} nextReview {item.get('nextReview')}, expected {ymd_plus_one(date)}",
         )
+
+    if date >= OXFORD_START_DATE:
+        known = load_json(root / "vocabulary" / "known.json", validation)
+        try:
+            if not isinstance(known, dict) or not isinstance(known.get("words"), list) or not all(
+                isinstance(w, str) for w in known["words"]
+            ):
+                raise ValueError("known.json requires a words array of strings")
+            ox = Oxford(root)
+            errors = ox.check(vocab_words, words, known["words"], date)
+        except (OSError, ValueError, TypeError, KeyError) as exc:
+            validation.errors.append(f"Oxford selection check failed: {exc}")
+        else:
+            validation.check(not errors, "Oxford selection and prior headwords checked", " / ".join(errors))
+            today = sorted(w["word"].lower() for w in words if w["dateAdded"] == date)
+            validation.check(today == vocab_words, "SRS matches today's three words", f"SRS mismatch: {today}")
 
     bridge_words = sorted(set(word for word in page.bridge_words if word))
     overlap = sorted(set(vocab_words) & set(bridge_words))
