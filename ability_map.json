@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14",
+  "updatedAt": "2026-12-15",
   "weekStartsOn": "monday",
   "abilities": {
     "travelSpeaking": {
@@ -45,6 +45,26 @@
     }
   },
   "sessions": [
+    {
+      "date": "2026-12-15",
+      "day": 173,
+      "title": "Can You Drop Me Off Near the Hotel?",
+      "url": "daily/2026-12-15/",
+      "primary": [
+        "publicEnglish",
+        "travelSpeaking"
+      ],
+      "secondary": [
+        "dailyResponse"
+      ],
+      "evidence": [
+        "Mission: find the taxi pickup and confirm a drop-off point near the hotel.",
+        "Input: simulated taxi sign with north exit and card or cash payment.",
+        "Pedestrians Only",
+        "Can you drop me off close to the hotel?",
+        "Listening: identify a shuttle drop-off point and the direction to walk."
+      ]
+    },
     {
       "date": "2026-12-14",
       "day": 172,

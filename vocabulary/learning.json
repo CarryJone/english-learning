@@ -5309,6 +5309,36 @@
       "reviewCount": 0,
       "nextReview": "2026-12-15",
       "lastReviewedDate": null
+    },
+    {
+      "word": "pedestrian",
+      "partOfSpeech": "n.",
+      "chineseMeaning": "行人；步行的人",
+      "exampleSentence": "This street is for pedestrians only.",
+      "dateAdded": "2026-12-15",
+      "reviewCount": 0,
+      "nextReview": "2026-12-16",
+      "lastReviewedDate": null
+    },
+    {
+      "word": "blocked",
+      "partOfSpeech": "adj.",
+      "chineseMeaning": "封住的；道路不能通行的",
+      "exampleSentence": "The main road is blocked today.",
+      "dateAdded": "2026-12-15",
+      "reviewCount": 0,
+      "nextReview": "2026-12-16",
+      "lastReviewedDate": null
+    },
+    {
+      "word": "side entrance",
+      "partOfSpeech": "n.",
+      "chineseMeaning": "側門；側邊入口",
+      "exampleSentence": "There's a side entrance next to the café.",
+      "dateAdded": "2026-12-15",
+      "reviewCount": 0,
+      "nextReview": "2026-12-16",
+      "lastReviewedDate": null
     }
   ]
 }

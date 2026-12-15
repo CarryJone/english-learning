@@ -17042,7 +17042,177 @@
       "reviewCount": 0,
       "nextReview": "2026-12-15",
       "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-15-take-me-to-this-hotel",
+      "type": "sentence",
+      "zhPrompt": "上計程車後，把手機拿給司機看，請他載你到這間飯店。",
+      "answer": "Can you take me to this hotel?",
+      "sourceDate": "2026-12-15",
+      "sourceTitle": "Can You Drop Me Off Near the Hotel?",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv1",
+      "hint": "Can you take me to …?",
+      "reviewCount": 0,
+      "nextReview": "2026-12-16",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-15-drop-me-off-close",
+      "type": "sentence",
+      "zhPrompt": "飯店正門前不能停車，請司機在飯店附近讓你下車。",
+      "answer": "Can you drop me off close to the hotel?",
+      "sourceDate": "2026-12-15",
+      "sourceTitle": "Can You Drop Me Off Near the Hotel?",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv1",
+      "hint": "Can you drop me off …?",
+      "reviewCount": 0,
+      "nextReview": "2026-12-16",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-15-pedestrians-only",
+      "type": "sentence",
+      "zhPrompt": "看見街口的標示，告訴旅伴上面寫著「僅供行人通行」。",
+      "answer": "The sign says Pedestrians Only.",
+      "sourceDate": "2026-12-15",
+      "sourceTitle": "Can You Drop Me Off Near the Hotel?",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv2",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-16",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-15-which-entrance-did-you-say",
+      "type": "sentence",
+      "zhPrompt": "沒聽清楚是飯店哪個入口，請對方再說一次。",
+      "answer": "Sorry, which entrance did you say?",
+      "sourceDate": "2026-12-15",
+      "sourceTitle": "Can You Drop Me Off Near the Hotel?",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv2",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-16",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-15-card-at-the-end",
+      "type": "sentence",
+      "zhPrompt": "想確認到目的地再刷卡可不可以。",
+      "answer": "Can I pay by card at the end?",
+      "sourceDate": "2026-12-15",
+      "sourceTitle": "Can You Drop Me Off Near the Hotel?",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv2",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-16",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-15-receipt-for-the-ride",
+      "type": "sentence",
+      "zhPrompt": "下車前向司機要這趟車程的收據。",
+      "answer": "Can I get a receipt for the ride?",
+      "sourceDate": "2026-12-15",
+      "sourceTitle": "Can You Drop Me Off Near the Hotel?",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv2",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-16",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-15-train-carry-on",
+      "type": "sentence",
+      "zhPrompt": "跟旅伴說，你的隨身行李在火車座位下。",
+      "answer": "My carry-on is under the seat.",
+      "sourceDate": "2026-12-15",
+      "sourceTitle": "Can You Drop Me Off Near the Hotel?",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv2",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-16",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-15-market-street-blocked",
+      "type": "sentence",
+      "zhPrompt": "向旅伴解釋，市場街今天因為市集封起來了。",
+      "answer": "The street's blocked for the market today.",
+      "sourceDate": "2026-12-15",
+      "sourceTitle": "Can You Drop Me Off Near the Hotel?",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv2",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-16",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-15-museum-pedestrians-only",
+      "type": "sentence",
+      "zhPrompt": "博物館前的路封起來了，想知道今天是否只開放行人通行。",
+      "answer": "Is it pedestrians only today?",
+      "sourceDate": "2026-12-15",
+      "sourceTitle": "Can You Drop Me Off Near the Hotel?",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv2",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-16",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-15-drop-me-off-ticket-office",
+      "type": "context",
+      "zhPrompt": "司機說可以停博物館旁邊那條街，請他在售票處旁讓你下車。",
+      "answer": "Can you drop me off by the ticket office?",
+      "sourceDate": "2026-12-15",
+      "sourceTitle": "Can You Drop Me Off Near the Hotel?",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv3",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-16",
+      "lastReviewedDate": null
     }
   ],
-  "updatedAt": "2026-12-14"
+  "updatedAt": "2026-12-15"
 }
