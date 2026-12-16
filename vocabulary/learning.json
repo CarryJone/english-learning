@@ -5339,6 +5339,36 @@
       "reviewCount": 0,
       "nextReview": "2026-12-16",
       "lastReviewedDate": null
+    },
+    {
+      "word": "last",
+      "partOfSpeech": "adj.",
+      "chineseMeaning": "最後的；末班的",
+      "exampleSentence": "What time is the last ferry?",
+      "dateAdded": "2026-12-16",
+      "reviewCount": 0,
+      "nextReview": "2026-12-17",
+      "lastReviewedDate": null
+    },
+    {
+      "word": "catch",
+      "partOfSpeech": "v.",
+      "chineseMeaning": "趕上；搭上",
+      "exampleSentence": "Can I still catch the train?",
+      "dateAdded": "2026-12-16",
+      "reviewCount": 0,
+      "nextReview": "2026-12-17",
+      "lastReviewedDate": null
+    },
+    {
+      "word": "leave",
+      "partOfSpeech": "v.",
+      "chineseMeaning": "出發；離開",
+      "exampleSentence": "What time does the boat leave?",
+      "dateAdded": "2026-12-16",
+      "reviewCount": 0,
+      "nextReview": "2026-12-17",
+      "lastReviewedDate": null
     }
   ]
 }

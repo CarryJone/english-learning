@@ -1,0 +1,239 @@
+{
+  "provider": "kokoro",
+  "speed": 0.8,
+  "language": "en-us",
+  "modelSHA256": "beb0d1848dee9a49da392cc3df26958d46cfa35d321edf434f52949153f0df3a",
+  "voicesSHA256": "bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d",
+  "pauses": {
+    "sameSpeaker": 0.15,
+    "speakerChange": 0.25,
+    "stageChange": 0.4
+  },
+  "sentences": [
+    {
+      "index": 1,
+      "speaker": "narrator",
+      "voice": "af_sarah",
+      "text": "I'm on an island for the day.",
+      "seconds": 2.07
+    },
+    {
+      "index": 2,
+      "speaker": "narrator",
+      "voice": "af_sarah",
+      "text": "My hotel's across the water, back in town.",
+      "seconds": 3.3373333333333335
+    },
+    {
+      "index": 3,
+      "speaker": "narrator",
+      "voice": "af_sarah",
+      "text": "I open the ferry website at the ticket window.",
+      "seconds": 3.3813333333333335
+    },
+    {
+      "index": 4,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "Hi, I'm looking at the times on your website.",
+      "seconds": 3.172
+    },
+    {
+      "index": 5,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "Sure, where are you headed this evening?",
+      "seconds": 2.9013333333333335
+    },
+    {
+      "index": 6,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "Can I still catch the last ferry to town?",
+      "seconds": 3.044
+    },
+    {
+      "index": 7,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "Yeah, you've got time if you go straight there.",
+      "seconds": 3.4346666666666668
+    },
+    {
+      "index": 8,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "Does it leave at six or six fifteen?",
+      "seconds": 2.6513333333333335
+    },
+    {
+      "index": 9,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "We leave at six fifteen.",
+      "seconds": 2.3893333333333335
+    },
+    {
+      "index": 10,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "Oh, so what does “boarding closes” mean here?",
+      "seconds": 3.1519583333333334
+    },
+    {
+      "index": 11,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "That's when we stop letting people on the boat.",
+      "seconds": 3.498666666666667
+    },
+    {
+      "index": 12,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "So I've got to be on board before six.",
+      "seconds": 2.8192916666666665
+    },
+    {
+      "index": 13,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "That's right, and it's ten to six now.",
+      "seconds": 3.136
+    },
+    {
+      "index": 14,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "Okay, one ticket back to town, please.",
+      "seconds": 3.316
+    },
+    {
+      "index": 15,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "Have you got your ticket from this morning?",
+      "seconds": 3.1573333333333333
+    },
+    {
+      "index": 16,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "Yeah, I've got it right here on my phone.",
+      "seconds": 2.8633333333333333
+    },
+    {
+      "index": 17,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "Oh, that's a round trip, so you're all set.",
+      "seconds": 3.136
+    },
+    {
+      "index": 18,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "Great, do I just scan this at the gate?",
+      "seconds": 2.618625
+    },
+    {
+      "index": 19,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "Yep, just keep that code on your screen.",
+      "seconds": 3.1146666666666665
+    },
+    {
+      "index": 20,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "Thanks, I'll head down to gate two now.",
+      "seconds": 2.735333333333333
+    },
+    {
+      "index": 21,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "Hang on, we're using gate four tonight because they're fixing the usual ramp.",
+      "seconds": 6.1866666666666665
+    },
+    {
+      "index": 22,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "Sorry, which gate did you say?",
+      "seconds": 2.3413333333333335
+    },
+    {
+      "index": 23,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "Gate four, by the clock.",
+      "seconds": 2.304
+    },
+    {
+      "index": 24,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "Is that the big clock across the street?",
+      "seconds": 2.8946666666666667
+    },
+    {
+      "index": 25,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "Yeah, take the path on your left just past it.",
+      "seconds": 3.562666666666667
+    },
+    {
+      "index": 26,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "How long does it take to walk there?",
+      "seconds": 2.4153333333333333
+    },
+    {
+      "index": 27,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "About three minutes from here on foot.",
+      "seconds": 2.986666666666667
+    },
+    {
+      "index": 28,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "Thanks for stopping me before I went the wrong way!",
+      "seconds": 3.533333333333333
+    },
+    {
+      "index": 29,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "No problem, you've still got a few minutes.",
+      "seconds": 3.5073333333333334
+    },
+    {
+      "index": 30,
+      "speaker": "narrator",
+      "voice": "af_sarah",
+      "text": "I cross the street and turn left just past the clock.",
+      "seconds": 3.9032916666666666
+    },
+    {
+      "index": 31,
+      "speaker": "narrator",
+      "voice": "af_sarah",
+      "text": "I scan my ticket and walk up the ramp.",
+      "seconds": 2.8792916666666666
+    },
+    {
+      "index": 32,
+      "speaker": "narrator",
+      "voice": "af_sarah",
+      "text": "It's five fifty-five, and I'm on the last ferry back.",
+      "seconds": 3.7866666666666666
+    }
+  ],
+  "articleSeconds": 107.72979166666667
+}

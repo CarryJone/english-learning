@@ -17212,7 +17212,177 @@
       "reviewCount": 0,
       "nextReview": "2026-12-16",
       "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-16-last-ferry-town",
+      "type": "sentence",
+      "zhPrompt": "趕到售票口，問還趕得上回鎮上的末班船嗎？",
+      "answer": "Can I still catch the last ferry to town?",
+      "sourceDate": "2026-12-16",
+      "sourceTitle": "Can I Still Catch the Last Ferry?",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv1",
+      "hint": "Can I still catch …?",
+      "reviewCount": 0,
+      "nextReview": "2026-12-17",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-16-boat-leave",
+      "type": "sentence",
+      "zhPrompt": "想確認渡輪幾點出發。",
+      "answer": "What time does the ferry leave?",
+      "sourceDate": "2026-12-16",
+      "sourceTitle": "Can I Still Catch the Last Ferry?",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv1",
+      "hint": "What time does …?",
+      "reviewCount": 0,
+      "nextReview": "2026-12-17",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-16-boarding-six",
+      "type": "sentence",
+      "zhPrompt": "告訴旅伴，六點就停止登船了。",
+      "answer": "Boarding closes at six.",
+      "sourceDate": "2026-12-16",
+      "sourceTitle": "Can I Still Catch the Last Ferry?",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv2",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-17",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-16-ferry-six-fifteen",
+      "type": "sentence",
+      "zhPrompt": "依網頁告訴朋友，船六點十五分開。",
+      "answer": "The ferry leaves at six fifteen.",
+      "sourceDate": "2026-12-16",
+      "sourceTitle": "Can I Still Catch the Last Ferry?",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv2",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-17",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-16-which-gate-ferry",
+      "type": "sentence",
+      "zhPrompt": "沒聽清楚，請售票員再說一次幾號登船口。",
+      "answer": "Sorry, which gate did you say?",
+      "sourceDate": "2026-12-16",
+      "sourceTitle": "Can I Still Catch the Last Ferry?",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv2",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-17",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-16-clock-street",
+      "type": "sentence",
+      "zhPrompt": "問大鐘是不是在街對面。",
+      "answer": "Is the clock across the street?",
+      "sourceDate": "2026-12-16",
+      "sourceTitle": "Can I Still Catch the Last Ferry?",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv2",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-17",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-16-ramp-open",
+      "type": "sentence",
+      "zhPrompt": "推著行李，想問斜坡道現在能不能走。",
+      "answer": "Is the ramp open now?",
+      "sourceDate": "2026-12-16",
+      "sourceTitle": "Can I Still Catch the Last Ferry?",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv2",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-17",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-16-changed-gate-rome",
+      "type": "sentence",
+      "zhPrompt": "羅馬班機換登機門了，向旅伴轉告改到五號門。",
+      "answer": "We've moved to gate five.",
+      "sourceDate": "2026-12-16",
+      "sourceTitle": "Can I Still Catch the Last Ferry?",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv2",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-17",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-16-flight-rome",
+      "type": "context",
+      "zhPrompt": "到了機場，問還能不能趕上往羅馬的飛機。",
+      "answer": "Can I still catch the flight to Rome?",
+      "sourceDate": "2026-12-16",
+      "sourceTitle": "Can I Still Catch the Last Ferry?",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv3",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-17",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-16-boarding-ten",
+      "type": "context",
+      "zhPrompt": "提醒旅伴十分鐘後停止登機，要直接去登機門。",
+      "answer": "Boarding closes in ten minutes. Let’s go straight to the gate.",
+      "sourceDate": "2026-12-16",
+      "sourceTitle": "Can I Still Catch the Last Ferry?",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv3",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-17",
+      "lastReviewedDate": null
     }
   ],
-  "updatedAt": "2026-12-15"
+  "updatedAt": "2026-12-16"
 }

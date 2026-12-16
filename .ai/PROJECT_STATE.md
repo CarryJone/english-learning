@@ -1,10 +1,11 @@
 # 專案當前狀態
 > 用途：短期狀態與下一步接手資訊。
 > 注意：本檔不是開發規則；正式規則請看專案 `AGENTS.md`、`.ai/DECISIONS.md` 或指定的 `SKILL.md`。
-> 最後更新：2026-12-15
+> 最後更新：2026-12-16
 ## 目前目標
 - 維持靜態網站架構，將每日教材發展成以真實任務、可重用語塊、主動提取與 SRS 為核心的個人英文訓練系統。
 ## 目前進度
+- [x] Day 174（2026-12-16）Can I Still Catch the Last Ferry?（M1）。32 句、268 字、107.730 秒，last／catch／leave、15 到期字、4 Bridge、10 Context Recall、5 核心句。調整開頭與結尾旁白，核對末班船登船截止、出發時間、回程票和更換登船口後的動線。機場巴士盲聽 26.433 秒。Edge 四角色 403，使用 Kokoro。Step 5a 掃描 33 檔，10 處皆為分句、句界或換人。100 項驗證、34 MP3 解碼、逐句與全文對齊、手機及鍵盤操作通過。
 - [x] Day 173（2026-12-15）完成 Can You Drop Me Off Near the Hotel?（M1）。32 句、264 字、106.846 秒；5 到期字、4 Bridge、10 Context Recall、5 核心句。核對車站北出口、付款方式、行人專用街及替代下車點，語塊轉移到博物館。水族館接駁盲聽 27.851 秒。Edge 四聲線 403，使用 Kokoro。修正第 17 句重音標色影響讀稿，重生成逐句及全文；Step 5a 重掃 33 檔，9 處皆為分句、句界或換人。改用 Oxford 3000 索引（scripts/oxford.py）及首頁進度，新字 street、drop、spot；保留已同步的 5 筆複習結果。100 項驗證、34 個 MP3 解碼、逐句與全文波形對齊、手機與鍵盤互動通過。
 - [x] Day 172（2026-12-14）完成 What Should I Bring to the Cooking Class?（M4）。32 句、267 字、106.564 秒；57 到期字、4 Bridge、10 Context Recall、5 核心句。核對鞋頭規定、抵達時間、圍裙及手機出示訂位代碼，語塊轉移到獨木舟活動。遊船報到盲聽 27.954 秒。Edge 四聲線 403，使用 Kokoro。Step 5a 掃描 33 檔，10 處候選均為分句、句界或換人。98 項驗證、34 個 MP3 解碼、逐句與全文波形對齊、手機與鍵盤互動通過。
 - [x] Day 171（2026-12-11）更新為 Same Size, Bigger Pack（M3）。34 句、270 字、107.817 秒。正文用 pharmacy、bandages for blisters、counter，盲聽用 bus、checkout counter（27.236 秒）。逐句提示補充 chemist’s 與 blister plasters 的英式用法。核對小盒缺貨、大盒同尺寸 8 片 £5。保留當日 15 題複習及既有 SRS。沿用 Kokoro，重生成正文第 2／3／17／28／34 句、全文與盲聽。Step 5a 掃描 35 檔，11 處均為語意或換人邊界。98 項驗證、36 個 MP3 解碼及手機、鍵盤互動通過。
@@ -18,16 +19,15 @@
 - [x] Day 163（2026-12-01）完成 The Date on My Museum Ticket（M3）。35 句、271 字、110.531 秒；4 到期字、4 Bridge、10 Context Recall、5 核心句。通讀核對售票櫃檯免費改期一次、三點半新場次及持新票入場；語塊轉移到水族館、餐廳與自行車租借。練習區用新觀光船對話盲聽（29.438 秒），兩題與折疊逐字稿。edge 測試 403，使用 Kokoro；98 項驗證、37 個 MP3 解碼及 375／390px 瀏覽器互動通過。
 - [x] Day 162（2026-11-30）完成 A Free Afternoon Without My Bag（M2）。32 句、269 字、106.952 秒；44 到期字、4 Bridge、10 Context Recall、5 核心句。通讀核對免費寄放對象、領取憑條與晚間櫃檯位置，語塊轉移到租車與度假村。練習區試行劇院寄物盲聽（29.127 秒），兩題與逐字稿折疊。edge 三角色 403，使用 Kokoro；98 項驗證、34 個 MP3 解碼及 375／390px 瀏覽器互動通過。
 - [x] Day 161（2026-11-27）完成 The Other Way Up to the Station（M1）。31 句、279 字、107.118 秒，9 到期字、4 Bridge、10 Context Recall、5 核心句。通讀核對手扶梯故障、穿過通道後右轉、搭電梯至 2 樓及走到閘門；語塊轉移到博物館與旅館。今日頁加「先做 10 分鐘」讀／聽／說入口。edge 三聲線 403，改用 Kokoro；98 項驗證、32 個 MP3 解碼與 375／390px 瀏覽器互動通過。
-- [x] Day 160（2026-11-26）完成 The Penguin Guide That Works Offline（M4）。31 句、286 字、115.322 秒，35 到期字、4 Bridge、10 Context Recall、5 核心句。通讀核對入口下載、試播第 4 站、保存逐字稿及地下展區離線收聽；語塊轉移到城市步行導覽、訂房及搭機。edge 三聲線 403，改用 Kokoro。98 項驗證、32 個 MP3 解碼及 375／390px 瀏覽器互動通過。
 - [x] `The Blue Receipt` 已於 2026-07-14 Day 76 封存；正式內容為 `mission-based`，不可自動續寫 Episode 19。
-- [x] Day 77–173 已完成九十七篇任務型教材；自然口語規則、多聲線與 Survival Lines 自 Day 117 起為常態流程。
+- [x] Day 77–174 已完成九十八篇任務型教材；自然口語規則、多聲線與 Survival Lines 自 Day 117 起為常態流程。
 - [x] 正式教材格式：角色／聲線以 `assets/voices.json` 為準（新頁依 kokoroVoice（af_sarah／af_heart／am_michael／am_fenrir）；歷史 edge 聲線保留，一篇最多 4 個且一個 role 只能代表一個人）、正文不顯示角色前綴、主音檔 1:45–2:30、每天正好 3 個新字、2–3 個目標語塊貫穿 Article / Key Phrases / Role-play / Context Recall。
 - [x] 主播放器支援 `0.75× / 1× / 1.25×`；Day 112 起可切換視覺句子重音。Mission、資訊輸入、Role-play、Context Recall、能力地圖、單字／句子 SRS 與音檔流程均已接通；未新增 Collocation SRS。
 - [x] 2026-09-10 的長期決策（自然口語三規則＋口語片語、角色聲線契約、音檔 105–150 秒、Survival Lines）已寫入 `.ai/DECISIONS.md`；細節以 SKILL 3a.1 / 3a.2 / 3h.1 為準。
 - [x] Survival Lines：`vocabulary/core-phrases.json` 34 句（34 句自 2026-10-01 全數啟用，第二批 16 句已自動加入），選句用 `scripts/pick_core_phrases.py`，音檔在 `assets/core/` 不需每天重生。
 ## 驗證狀態
 - [x] 使用者回饋句子太黏：Kokoro 停頓已改為同角色 0.15／換人 0.25／段落 0.4 秒；語速 0.8 不變，98 checks 與 33 MP3 解碼通過。
-## 目前 Blocker：無；Day 173 本機驗證通過；提交紀錄以 git log 為準。
+## 目前 Blocker：無；Day 174 本機驗證通過；提交紀錄以 git log 為準。
 ## 已知問題
 - Day 112 及更早的每日頁在 390px 下，Review Words 表格仍會造成約 13px 橫向溢位（共用 CSS 既有問題）。Day 113 起在當日頁加 `.review-table` 窄螢幕規則規避，尚未回頭修正舊頁。
 - Day 120 起把該規則的欄寬由 26/15/37/22% 調成 30/17/31/22%、縮小左右內距：19 個複習字時「詞性」欄原本會把 `adv./adj.` 拆成一字一行、長單字斷在字中間。只影響 Day 120 之後（以前一天頁面為模板）的新頁。
@@ -45,6 +45,6 @@
 - Kokoro 音檔產生器已收進 scripts/；首頁缺漏的 Day 85 仍待補。
 ## 活躍工作區
 - 本機音檔：scripts/generate_daily_kokoro.py、scripts/KOKORO.md；設定 assets/voices.json。環境 .venv-tts/、模型 .tts-cache/ 已 gitignore。新頁 audio-provider=kokoro，舊頁按 edge 驗證。
-- `daily/2026-12-15/`、`index.html`、`profile.json`、`ability_map.json`
+- `daily/2026-12-16/`、`index.html`、`profile.json`、`ability_map.json`
 - `vocabulary/learning.json`、`vocabulary/sentences.json`、`vocabulary/core-phrases.json`
 - `.ai/daily-english-learning/SKILL.md`、`assets/voices.json`、`scripts/pick_core_phrases.py`、`scripts/validate_daily.py`
