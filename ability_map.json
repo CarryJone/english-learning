@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16",
+  "updatedAt": "2026-12-17",
   "weekStartsOn": "monday",
   "abilities": {
     "travelSpeaking": {
@@ -45,6 +45,26 @@
     }
   },
   "sessions": [
+    {
+      "date": "2026-12-17",
+      "day": 175,
+      "title": "Can I Move to a Quieter Room?",
+      "url": "daily/2026-12-17/",
+      "primary": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "secondary": [
+        "onlineReading"
+      ],
+      "evidence": [
+        "Mission: request a quiet room away from the elevator, confirm the floor, cost and key handoff.",
+        "Input: hotel app, live music at the bar from 8 to 11 PM.",
+        "Can I move to a quieter room tonight?",
+        "The fifth floor, facing the garden.",
+        "Is there an extra charge?"
+      ]
+    },
     {
       "date": "2026-12-16",
       "day": 174,

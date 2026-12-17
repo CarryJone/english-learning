@@ -1,0 +1,239 @@
+{
+  "provider": "kokoro",
+  "speed": 0.8,
+  "language": "en-us",
+  "modelSHA256": "beb0d1848dee9a49da392cc3df26958d46cfa35d321edf434f52949153f0df3a",
+  "voicesSHA256": "bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d",
+  "pauses": {
+    "sameSpeaker": 0.15,
+    "speakerChange": 0.25,
+    "stageChange": 0.4
+  },
+  "sentences": [
+    {
+      "index": 1,
+      "speaker": "narrator",
+      "voice": "af_sarah",
+      "text": "I've got an early train to catch tomorrow.",
+      "seconds": 2.932
+    },
+    {
+      "index": 2,
+      "speaker": "narrator",
+      "voice": "af_sarah",
+      "text": "I'm ready for bed, but I can hear a band downstairs.",
+      "seconds": 3.7426666666666666
+    },
+    {
+      "index": 3,
+      "speaker": "narrator",
+      "voice": "af_sarah",
+      "text": "I check the hotel app and call the front desk.",
+      "seconds": 3.2106666666666666
+    },
+    {
+      "index": 4,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "Good evening, how can I help you tonight?",
+      "seconds": 3.121958333333333
+    },
+    {
+      "index": 5,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "Hi, I'm in room three twelve, right above the bar.",
+      "seconds": 3.8619583333333334
+    },
+    {
+      "index": 6,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "It's pretty noisy up here, even with the windows closed.",
+      "seconds": 4.110666666666667
+    },
+    {
+      "index": 7,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "Oh, I'm sorry about that.",
+      "seconds": 2.4393333333333334
+    },
+    {
+      "index": 8,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "The app says there's live music tonight.",
+      "seconds": 2.746625
+    },
+    {
+      "index": 9,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "Does the band really play until eleven?",
+      "seconds": 2.779333333333333
+    },
+    {
+      "index": 10,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "Yeah, they've still got another two hours to go.",
+      "seconds": 3.925333333333333
+    },
+    {
+      "index": 11,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "I need to leave at six in the morning.",
+      "seconds": 2.4479583333333332
+    },
+    {
+      "index": 12,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "Can I move to a quieter room tonight?",
+      "seconds": 2.6399583333333334
+    },
+    {
+      "index": 13,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "Of course, let me see what we've got.",
+      "seconds": 2.88
+    },
+    {
+      "index": 14,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "There's a room on the same floor near the elevator.",
+      "seconds": 3.925333333333333
+    },
+    {
+      "index": 15,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "I'm a light sleeper, so I'd rather be farther away.",
+      "seconds": 3.704
+    },
+    {
+      "index": 16,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "Have you got anything on the garden side?",
+      "seconds": 2.758
+    },
+    {
+      "index": 17,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "Let me check the higher floors for you.",
+      "seconds": 3.008
+    },
+    {
+      "index": 18,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "I've got a quiet room on the fifth floor with two single beds.",
+      "seconds": 4.693333333333333
+    },
+    {
+      "index": 19,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "Sorry, which floor did you say?",
+      "seconds": 2.2659583333333333
+    },
+    {
+      "index": 20,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "The fifth floor, facing the garden.",
+      "seconds": 3.136
+    },
+    {
+      "index": 21,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "Two beds are fine, but is there an extra charge?",
+      "seconds": 3.6613333333333333
+    },
+    {
+      "index": 22,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "No, the price stays the same.",
+      "seconds": 2.695333333333333
+    },
+    {
+      "index": 23,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "Great, I'll take the room on the garden side.",
+      "seconds": 3.236
+    },
+    {
+      "index": 24,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "Should I bring my bags down to the lobby?",
+      "seconds": 2.7039583333333335
+    },
+    {
+      "index": 25,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "No need, I'll bring the new key up to you.",
+      "seconds": 3.4346666666666668
+    },
+    {
+      "index": 26,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "Thanks, I'll pack up and wait here.",
+      "seconds": 2.384
+    },
+    {
+      "index": 27,
+      "speaker": "narrator",
+      "voice": "af_sarah",
+      "text": "I put my old key in my jacket pocket.",
+      "seconds": 2.8579583333333334
+    },
+    {
+      "index": 28,
+      "speaker": "narrator",
+      "voice": "af_sarah",
+      "text": "A few minutes later, there's a knock at my door.",
+      "seconds": 3.264666666666667
+    },
+    {
+      "index": 29,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "Here's your new key for room five sixteen.",
+      "seconds": 3.4346666666666668
+    },
+    {
+      "index": 30,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "Thanks, here's my old one.",
+      "seconds": 2.0499583333333335
+    },
+    {
+      "index": 31,
+      "speaker": "narrator",
+      "voice": "af_sarah",
+      "text": "I take my bags upstairs and open the door.",
+      "seconds": 3.220625
+    },
+    {
+      "index": 32,
+      "speaker": "narrator",
+      "voice": "af_sarah",
+      "text": "It's quiet enough to sleep, even with the window open.",
+      "seconds": 3.9346666666666668
+    }
+  ],
+  "articleSeconds": 108.15691666666666
+}

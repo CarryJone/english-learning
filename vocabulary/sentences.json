@@ -17382,7 +17382,177 @@
       "reviewCount": 0,
       "nextReview": "2026-12-17",
       "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-17-noisy-up-here",
+      "type": "sentence",
+      "zhPrompt": "打電話給櫃檯，說你房間這邊滿吵的。",
+      "answer": "It's pretty noisy up here.",
+      "sourceDate": "2026-12-17",
+      "sourceTitle": "Can I Move to a Quieter Room?",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv1",
+      "hint": "It's pretty …",
+      "reviewCount": 0,
+      "nextReview": "2026-12-18",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-17-move-quieter",
+      "type": "sentence",
+      "zhPrompt": "請櫃檯幫你換到安靜一點的房間。",
+      "answer": "Can I move to a quieter room?",
+      "sourceDate": "2026-12-17",
+      "sourceTitle": "Can I Move to a Quieter Room?",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv1",
+      "hint": "Can I move to …?",
+      "reviewCount": 0,
+      "nextReview": "2026-12-18",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-17-live-music-bar",
+      "type": "sentence",
+      "zhPrompt": "依公告告訴旅伴，今晚酒吧有現場演奏。",
+      "answer": "There's live music at the bar tonight.",
+      "sourceDate": "2026-12-17",
+      "sourceTitle": "Can I Move to a Quieter Room?",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv2",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-18",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-17-band-until-eleven",
+      "type": "sentence",
+      "zhPrompt": "告訴旅伴，樂團會一直演到晚上十一點。",
+      "answer": "The band plays until eleven tonight.",
+      "sourceDate": "2026-12-17",
+      "sourceTitle": "Can I Move to a Quieter Room?",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv2",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-18",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-17-which-floor",
+      "type": "sentence",
+      "zhPrompt": "只漏聽樓層，請對方再說一次。",
+      "answer": "Sorry, which floor did you say?",
+      "sourceDate": "2026-12-17",
+      "sourceTitle": "Can I Move to a Quieter Room?",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv2",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-18",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-17-catch-early-train",
+      "type": "sentence",
+      "zhPrompt": "向櫃檯解釋明天要趕早班火車。",
+      "answer": "I've got an early train to catch tomorrow.",
+      "sourceDate": "2026-12-17",
+      "sourceTitle": "Can I Move to a Quieter Room?",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv2",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-18",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-17-leave-six-am",
+      "type": "sentence",
+      "zhPrompt": "告訴旅伴明早六點得離開。",
+      "answer": "I need to leave at six in the morning.",
+      "sourceDate": "2026-12-17",
+      "sourceTitle": "Can I Move to a Quieter Room?",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv2",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-18",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-17-quiet-table",
+      "type": "sentence",
+      "zhPrompt": "餐廳靠近舞台太吵，想換到安靜的桌位。",
+      "answer": "Can I move to a quiet table?",
+      "sourceDate": "2026-12-17",
+      "sourceTitle": "Can I Move to a Quieter Room?",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv2",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-18",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-17-inside-table",
+      "type": "context",
+      "zhPrompt": "店員提議坐戶外，你想留在室內，問後面有沒有位子。",
+      "answer": "I'd rather stay inside. Is there a table at the back?",
+      "sourceDate": "2026-12-17",
+      "sourceTitle": "Can I Move to a Quieter Room?",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv3",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-18",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-17-table-charge",
+      "type": "context",
+      "zhPrompt": "店員找到另一桌。換過去之前，先問那桌要不要加價。",
+      "answer": "Is there an extra charge for that table?",
+      "sourceDate": "2026-12-17",
+      "sourceTitle": "Can I Move to a Quieter Room?",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv3",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-18",
+      "lastReviewedDate": null
     }
   ],
-  "updatedAt": "2026-12-16"
+  "updatedAt": "2026-12-17"
 }
