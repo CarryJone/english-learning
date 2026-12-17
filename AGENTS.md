@@ -113,6 +113,7 @@
 - 若 edge 完整生成途中失敗，整篇完整與逐句音檔統一改用 Kokoro，不混用不相符的聲線宣告；頁面 audio-provider／voice-map 必須反映實際產出。角色與聲線唯一來源仍是 voices.json：edge 用 roles.voice，Kokoro 用 roles.kokoroVoice。角色唯一性與最多四聲線規則不變。
 - 使用 Kokoro 備援時，執行 `.venv-tts/bin/python scripts/generate_daily_kokoro.py [日期]`；設定步驟見 `scripts/KOKORO.md`。頁面必須有 `audio-provider=kokoro` 與匹配的 `voice-map`。edge 的 `RATE=-10%` 不直接等同 Kokoro speed；本機依實際時長採 `speed=0.8`，以 JSON 為準。
 - 2026-10-13 使用者要求加長句間停頓：Kokoro 同角色 0.15／換人 0.25／段落切換 0.4 秒，設定在 providers.kokoro.pauses；逐句音檔不加額外停頓。
+- 自 2026-12-03 起，正式教材音檔發布前須依 `.ai/daily-english-learning/SKILL.md` Step 5a 掃描與複核句內停頓，修正被切開的語塊並驗證最終音檔。
 - 舊每日頁與共用核心句音檔維持原聲線，不批次重生。無 provider meta 的歷史頁按 edge 驗證。
 
 - 音檔生成使用 `edge_tts` 時，若失敗，優先檢查：
@@ -130,6 +131,7 @@
 - 不因本機 Git 在 sandbox 內失敗就直接改用 GitHub 整合 API。需要改用整合時，先確認其具備目標 repository 與操作的寫入能力；`403 Resource not accessible by integration` 表示該整合操作被拒絕，不能據此推論本機 SSH 也無法推送。使用者同意操作與 GitHub 整合憑證權限是兩個獨立條件。
 - 若平台不提供提升權限、核准被拒絕或重試仍失敗，明確回報失敗的命令、管道、錯誤與已嘗試步驟，不反覆重試、不宣稱上傳成功，也不要求使用者無依據地擴大 GitHub 權限。
 - 推送前先確認遠端是否有新提交，妥善整合並保留 SRS 與使用者變更；不得以 force push 覆蓋。推送成功後，以 `git ls-remote origin refs/heads/<實際分支>` 與本機 `git rev-parse HEAD` 核對提交；無法核對時應說明驗證限制，不能只依本機追蹤分支宣稱遠端一致。
+- 每日教材推送到 `main` 後，須依正式產出流程的 Step 7d 確認 GitHub Pages 部署成功，並實際檢查當天的公開頁面與音檔，通過後才能回報「已上線」。
 - 本節是工作流程規範，不會自行解除 sandbox、網路或整合權限限制；不同 session 仍須依其實際可用能力執行。
 
 ## 補充
