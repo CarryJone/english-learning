@@ -17552,7 +17552,177 @@
       "reviewCount": 0,
       "nextReview": "2026-12-18",
       "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-21-check-cafe-bill",
+      "type": "sentence",
+      "zhPrompt": "付款前，請店員幫你核對帳單。",
+      "answer": "Could you check my bill?",
+      "sourceDate": "2026-12-21",
+      "sourceTitle": "Why Is the Cake on Here Twice?",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv1",
+      "hint": "Could you check …?",
+      "reviewCount": 0,
+      "nextReview": "2026-12-22",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-21-cake-on-here",
+      "type": "sentence",
+      "zhPrompt": "指著螢幕問，蛋糕怎麼列了兩次？",
+      "answer": "Why is the cake on here twice?",
+      "sourceDate": "2026-12-21",
+      "sourceTitle": "Why Is the Cake on Here Twice?",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv1",
+      "hint": "Why is the cake …?",
+      "reviewCount": 0,
+      "nextReview": "2026-12-22",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-21-lunch-drink",
+      "type": "sentence",
+      "zhPrompt": "依菜單告訴朋友，特餐附一杯茶或咖啡。",
+      "answer": "The lunch special comes with tea or coffee.",
+      "sourceDate": "2026-12-21",
+      "sourceTitle": "Why Is the Cake on Here Twice?",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv2",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-22",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-21-extra-cake",
+      "type": "sentence",
+      "zhPrompt": "告訴旅伴，蛋糕要另外付三美元。",
+      "answer": "The cake's three dollars extra.",
+      "sourceDate": "2026-12-21",
+      "sourceTitle": "Why Is the Cake on Here Twice?",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv2",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-22",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-21-fix-before-paying",
+      "type": "sentence",
+      "zhPrompt": "請店員在你付款前修正錯誤。",
+      "answer": "Can you fix this before I pay?",
+      "sourceDate": "2026-12-21",
+      "sourceTitle": "Why Is the Cake on Here Twice?",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv2",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-22",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-21-soup-roll",
+      "type": "sentence",
+      "zhPrompt": "點餐時說你要番茄湯和一個小餐包。",
+      "answer": "I'll have the tomato soup and a roll.",
+      "sourceDate": "2026-12-21",
+      "sourceTitle": "Why Is the Cake on Here Twice?",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv2",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-22",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-21-quiet-call",
+      "type": "sentence",
+      "zhPrompt": "想打電話，問附近有沒有安靜的地方。",
+      "answer": "Is there a quiet spot nearby?",
+      "sourceDate": "2026-12-21",
+      "sourceTitle": "Why Is the Cake on Here Twice?",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv2",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-22",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-21-breakfast-in-room-rate",
+      "type": "sentence",
+      "zhPrompt": "退房時向櫃檯確認，你訂的房間含早餐。",
+      "answer": "My room comes with breakfast, right?",
+      "sourceDate": "2026-12-21",
+      "sourceTitle": "Why Is the Cake on Here Twice?",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv2",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-22",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-21-parking-twice",
+      "type": "context",
+      "zhPrompt": "你只停了一晚，卻看到兩筆停車費。向櫃檯說明。",
+      "answer": "I only parked here for one night, but the parking fee is on here twice.",
+      "sourceDate": "2026-12-21",
+      "sourceTitle": "Why Is the Cake on Here Twice?",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv3",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-22",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-21-remove-extra-parking",
+      "type": "context",
+      "zhPrompt": "櫃檯確認多收停車費，請他扣掉再問總額。",
+      "answer": "Could you take it off the bill? How much is it now?",
+      "sourceDate": "2026-12-21",
+      "sourceTitle": "Why Is the Cake on Here Twice?",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv3",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-22",
+      "lastReviewedDate": null
     }
   ],
-  "updatedAt": "2026-12-17"
+  "updatedAt": "2026-12-21"
 }

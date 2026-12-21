@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17",
+  "updatedAt": "2026-12-21",
   "weekStartsOn": "monday",
   "abilities": {
     "travelSpeaking": {
@@ -45,6 +45,26 @@
     }
   },
   "sessions": [
+    {
+      "date": "2026-12-21",
+      "day": 176,
+      "title": "Why Is the Cake on Here Twice?",
+      "url": "daily/2026-12-21/",
+      "primary": [
+        "publicEnglish",
+        "travelSpeaking"
+      ],
+      "secondary": [
+        "dailyResponse"
+      ],
+      "evidence": [
+        "Mission: spot and remove a duplicate charge before paying.",
+        "Input: café menu and bill, $9 lunch plus one $3 slice, corrected total $12.",
+        "It comes with a small tea or coffee.",
+        "Why is the cake on here twice?",
+        "Could you take it off the bill, please?"
+      ]
+    },
     {
       "date": "2026-12-17",
       "day": 175,

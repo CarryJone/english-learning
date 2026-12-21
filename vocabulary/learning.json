@@ -5399,6 +5399,36 @@
       "reviewCount": 0,
       "nextReview": "2026-12-18",
       "lastReviewedDate": null
+    },
+    {
+      "word": "check",
+      "partOfSpeech": "v.",
+      "chineseMeaning": "查看；核對",
+      "exampleSentence": "Could you check the bill for me?",
+      "dateAdded": "2026-12-21",
+      "reviewCount": 0,
+      "nextReview": "2026-12-22",
+      "lastReviewedDate": null
+    },
+    {
+      "word": "twice",
+      "partOfSpeech": "adv.",
+      "chineseMeaning": "兩次",
+      "exampleSentence": "The cake is on my bill twice.",
+      "dateAdded": "2026-12-21",
+      "reviewCount": 0,
+      "nextReview": "2026-12-22",
+      "lastReviewedDate": null
+    },
+    {
+      "word": "fix",
+      "partOfSpeech": "v.",
+      "chineseMeaning": "修正；解決",
+      "exampleSentence": "Can you fix this before I pay?",
+      "dateAdded": "2026-12-21",
+      "reviewCount": 0,
+      "nextReview": "2026-12-22",
+      "lastReviewedDate": null
     }
   ]
 }

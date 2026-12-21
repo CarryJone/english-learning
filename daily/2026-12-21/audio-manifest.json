@@ -1,0 +1,239 @@
+{
+  "provider": "kokoro",
+  "speed": 0.8,
+  "language": "en-us",
+  "modelSHA256": "beb0d1848dee9a49da392cc3df26958d46cfa35d321edf434f52949153f0df3a",
+  "voicesSHA256": "bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d",
+  "pauses": {
+    "sameSpeaker": 0.15,
+    "speakerChange": 0.25,
+    "stageChange": 0.4
+  },
+  "sentences": [
+    {
+      "index": 1,
+      "speaker": "narrator",
+      "voice": "af_sarah",
+      "text": "I'm at the museum café for a quick lunch.",
+      "seconds": 2.8906666666666667
+    },
+    {
+      "index": 2,
+      "speaker": "narrator",
+      "voice": "af_sarah",
+      "text": "My museum tour starts at one, so I check the lunch menu.",
+      "seconds": 4.212
+    },
+    {
+      "index": 3,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "Hi, how long does the lunch special take?",
+      "seconds": 2.97
+    },
+    {
+      "index": 4,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "About five minutes if you go with the soup.",
+      "seconds": 3.328
+    },
+    {
+      "index": 5,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "Great, I'll have the tomato soup and a roll.",
+      "seconds": 3.2459583333333333
+    },
+    {
+      "index": 6,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "Does that come with a drink too?",
+      "seconds": 2.1906666666666665
+    },
+    {
+      "index": 7,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "Yep, it comes with a small tea or coffee.",
+      "seconds": 3.3986666666666667
+    },
+    {
+      "index": 8,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "Tea, please, and I'd like a slice of lemon cake.",
+      "seconds": 3.796625
+    },
+    {
+      "index": 9,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "Sure, the cake's three dollars extra.",
+      "seconds": 3.088
+    },
+    {
+      "index": 10,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "That's fine, just one slice for me, thanks.",
+      "seconds": 3.108
+    },
+    {
+      "index": 11,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "Go ahead and grab a seat by the window.",
+      "seconds": 3.2746666666666666
+    },
+    {
+      "index": 12,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "I'll bring everything over when it's ready.",
+      "seconds": 3.477333333333333
+    },
+    {
+      "index": 13,
+      "speaker": "narrator",
+      "voice": "af_sarah",
+      "text": "After lunch, I go back to the counter to pay.",
+      "seconds": 3.465333333333333
+    },
+    {
+      "index": 14,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "How was the soup?",
+      "seconds": 1.6853333333333333
+    },
+    {
+      "index": 15,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "It was great, especially with the warm roll.",
+      "seconds": 3.2346666666666666
+    },
+    {
+      "index": 16,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "Glad you liked it, and that's fifteen dollars altogether.",
+      "seconds": 4.8
+    },
+    {
+      "index": 17,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "Sorry, could I see the bill before I pay?",
+      "seconds": 2.9599583333333332
+    },
+    {
+      "index": 18,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "Of course, it's right here on the screen.",
+      "seconds": 3.1133333333333333
+    },
+    {
+      "index": 19,
+      "speaker": "narrator",
+      "voice": "af_sarah",
+      "text": "I see two lines for lemon cake under the lunch special.",
+      "seconds": 3.7539583333333333
+    },
+    {
+      "index": 20,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "Why is the cake on here twice?",
+      "seconds": 2.392625
+    },
+    {
+      "index": 21,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "I only had one slice with my tea.",
+      "seconds": 2.8506666666666667
+    },
+    {
+      "index": 22,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "Oh, let me check your order for you.",
+      "seconds": 2.896
+    },
+    {
+      "index": 23,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "You're right, I put it in twice by mistake.",
+      "seconds": 3.584
+    },
+    {
+      "index": 24,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "Could you take it off the bill, please?",
+      "seconds": 2.4226666666666667
+    },
+    {
+      "index": 25,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "Sure, I'll fix that for you right now.",
+      "seconds": 3.029333333333333
+    },
+    {
+      "index": 26,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "That brings your total to twelve dollars for lunch and the cake.",
+      "seconds": 4.714666666666667
+    },
+    {
+      "index": 27,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "Sorry, how much did you say?",
+      "seconds": 2.199333333333333
+    },
+    {
+      "index": 28,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "Twelve dollars in total.",
+      "seconds": 2.432
+    },
+    {
+      "index": 29,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "Thanks, can I tap my card here?",
+      "seconds": 2.5646666666666667
+    },
+    {
+      "index": 30,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "Yep, just hold it over the little green light.",
+      "seconds": 3.714
+    },
+    {
+      "index": 31,
+      "speaker": "narrator",
+      "voice": "af_sarah",
+      "text": "I pay and check the total on my receipt.",
+      "seconds": 2.9546666666666668
+    },
+    {
+      "index": 32,
+      "speaker": "narrator",
+      "voice": "af_sarah",
+      "text": "It's twelve dollars, and I'm just in time for my tour.",
+      "seconds": 3.8819583333333334
+    }
+  ],
+  "articleSeconds": 109.12975
+}
