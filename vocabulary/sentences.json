@@ -17722,7 +17722,177 @@
       "reviewCount": 0,
       "nextReview": "2026-12-22",
       "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-22-camera-bench",
+      "type": "sentence",
+      "zhPrompt": "告訴站員，你想你把相機忘在長椅上了。",
+      "answer": "I think I left my camera on a bench.",
+      "sourceDate": "2026-12-22",
+      "sourceTitle": "Does This Camera Belong to You?",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv1",
+      "hint": "I think I left …",
+      "reviewCount": 0,
+      "nextReview": "2026-12-23",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-22-pickup-here",
+      "type": "sentence",
+      "zhPrompt": "相機找到了，問能否直接在這裡領回。",
+      "answer": "Can I pick it up here?",
+      "sourceDate": "2026-12-22",
+      "sourceTitle": "Does This Camera Belong to You?",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv1",
+      "hint": "Can I … here?",
+      "reviewCount": 0,
+      "nextReview": "2026-12-23",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-22-east-exit",
+      "type": "sentence",
+      "zhPrompt": "根據網頁，告訴旅伴失物招領處在東出口旁。",
+      "answer": "The lost and found is by the east exit.",
+      "sourceDate": "2026-12-22",
+      "sourceTitle": "Does This Camera Belong to You?",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv2",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-23",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-22-bring-id",
+      "type": "sentence",
+      "zhPrompt": "提醒旅伴，領失物要帶有照片的身分證件。",
+      "answer": "Bring photo ID to pick it up.",
+      "sourceDate": "2026-12-22",
+      "sourceTitle": "Does This Camera Belong to You?",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv2",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-23",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-22-show-camera",
+      "type": "sentence",
+      "zhPrompt": "你有相機的照片，主動說可以用手機給對方看。",
+      "answer": "I can show you a picture on my phone.",
+      "sourceDate": "2026-12-22",
+      "sourceTitle": "Does This Camera Belong to You?",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv2",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-23",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-22-check-records",
+      "type": "sentence",
+      "zhPrompt": "請站員幫你查一下失物紀錄。",
+      "answer": "Could you check your records for me?",
+      "sourceDate": "2026-12-22",
+      "sourceTitle": "Does This Camera Belong to You?",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv2",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-23",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-22-backpack-twice",
+      "type": "sentence",
+      "zhPrompt": "告訴朋友，背包你已經檢查過兩次了。",
+      "answer": "I've already checked my backpack twice.",
+      "sourceDate": "2026-12-22",
+      "sourceTitle": "Does This Camera Belong to You?",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv2",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-23",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-22-scarf-color",
+      "type": "sentence",
+      "zhPrompt": "在博物館換你當館員，問對方圍巾是什麼顏色。",
+      "answer": "What color is your scarf?",
+      "sourceDate": "2026-12-22",
+      "sourceTitle": "Does This Camera Belong to You?",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv2",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-23",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-22-scarf-owner",
+      "type": "context",
+      "zhPrompt": "有人來認領圍巾，你拿起一條問是不是對方的。",
+      "answer": "Does this scarf belong to you?",
+      "sourceDate": "2026-12-22",
+      "sourceTitle": "Does This Camera Belong to You?",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv3",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-23",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-22-museum-passport",
+      "type": "context",
+      "zhPrompt": "你認出自己的圍巾。館員要看證件，問能不能用護照。",
+      "answer": "Yes, that's mine. Will my passport do?",
+      "sourceDate": "2026-12-22",
+      "sourceTitle": "Does This Camera Belong to You?",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv3",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-23",
+      "lastReviewedDate": null
     }
   ],
-  "updatedAt": "2026-12-21"
+  "updatedAt": "2026-12-22"
 }

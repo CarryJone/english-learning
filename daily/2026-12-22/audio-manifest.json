@@ -1,0 +1,253 @@
+{
+  "provider": "kokoro",
+  "speed": 0.8,
+  "language": "en-us",
+  "modelSHA256": "beb0d1848dee9a49da392cc3df26958d46cfa35d321edf434f52949153f0df3a",
+  "voicesSHA256": "bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d",
+  "pauses": {
+    "sameSpeaker": 0.15,
+    "speakerChange": 0.25,
+    "stageChange": 0.4
+  },
+  "sentences": [
+    {
+      "index": 1,
+      "speaker": "narrator",
+      "voice": "af_sarah",
+      "text": "I'm back at the station to look for my camera.",
+      "seconds": 3.2632916666666665
+    },
+    {
+      "index": 2,
+      "speaker": "narrator",
+      "voice": "af_sarah",
+      "text": "I've already checked my backpack twice.",
+      "seconds": 2.708625
+    },
+    {
+      "index": 3,
+      "speaker": "narrator",
+      "voice": "af_sarah",
+      "text": "The station website shows me where the lost and found is.",
+      "seconds": 3.7853333333333334
+    },
+    {
+      "index": 4,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "Hi, how can I help you today?",
+      "seconds": 2.738
+    },
+    {
+      "index": 5,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "Hi, I think I left my camera on a bench this morning.",
+      "seconds": 3.992625
+    },
+    {
+      "index": 6,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "Sure, I can check our records for you.",
+      "seconds": 3.072
+    },
+    {
+      "index": 7,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "Do you remember which platform you were on?",
+      "seconds": 3.3706666666666667
+    },
+    {
+      "index": 8,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "Platform three, on the bench near the coffee stand.",
+      "seconds": 3.714
+    },
+    {
+      "index": 9,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "And what color is the camera?",
+      "seconds": 2.368
+    },
+    {
+      "index": 10,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "It's black with a brown leather strap.",
+      "seconds": 2.456625
+    },
+    {
+      "index": 11,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "We've got two black cameras here from this morning.",
+      "seconds": 3.7333333333333334
+    },
+    {
+      "index": 12,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "Is there anything special about yours?",
+      "seconds": 3.3066666666666666
+    },
+    {
+      "index": 13,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "There's a small blue star on the bottom.",
+      "seconds": 2.66
+    },
+    {
+      "index": 14,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "I can show you a picture on my phone.",
+      "seconds": 2.6086666666666667
+    },
+    {
+      "index": 15,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "That'd help, thanks.",
+      "seconds": 1.9146666666666667
+    },
+    {
+      "index": 16,
+      "speaker": "narrator",
+      "voice": "af_sarah",
+      "text": "I find a photo of the camera and zoom in.",
+      "seconds": 2.8792916666666666
+    },
+    {
+      "index": 17,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "See the little star next to the battery cover?",
+      "seconds": 2.876
+    },
+    {
+      "index": 18,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "Yeah, I see it now.",
+      "seconds": 1.8773333333333333
+    },
+    {
+      "index": 19,
+      "speaker": "narrator",
+      "voice": "af_sarah",
+      "text": "I watch him turn one of the cameras over.",
+      "seconds": 3.028625
+    },
+    {
+      "index": 20,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "Does this camera belong to you?",
+      "seconds": 2.624
+    },
+    {
+      "index": 21,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "Yes, that's mine, right down to the little star!",
+      "seconds": 3.5079583333333333
+    },
+    {
+      "index": 22,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "Can I pick it up here?",
+      "seconds": 1.7626666666666666
+    },
+    {
+      "index": 23,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "Sure, I'll just need to see some photo ID first.",
+      "seconds": 4.373333333333333
+    },
+    {
+      "index": 24,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "Will my passport do?",
+      "seconds": 1.880625
+    },
+    {
+      "index": 25,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "Yep, that's fine.",
+      "seconds": 1.7793333333333334
+    },
+    {
+      "index": 26,
+      "speaker": "narrator",
+      "voice": "af_sarah",
+      "text": "I hand him my passport and he gives me a form.",
+      "seconds": 3.445333333333333
+    },
+    {
+      "index": 27,
+      "speaker": "narrator",
+      "voice": "af_sarah",
+      "text": "A train pulls in just as he starts giving me directions.",
+      "seconds": 3.977333333333333
+    },
+    {
+      "index": 28,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "Just sign under your name at the bottom of the form, please.",
+      "seconds": 4.556
+    },
+    {
+      "index": 29,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "Sorry, where do I sign?",
+      "seconds": 2.021333333333333
+    },
+    {
+      "index": 30,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "Right under your name.",
+      "seconds": 1.984
+    },
+    {
+      "index": 31,
+      "speaker": "narrator",
+      "voice": "af_sarah",
+      "text": "I sign the form and get my passport back.",
+      "seconds": 3.232
+    },
+    {
+      "index": 32,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "Here's your camera, and have a great trip!",
+      "seconds": 3.2426666666666666
+    },
+    {
+      "index": 33,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "Thanks so much for helping me find it!",
+      "seconds": 2.5986666666666665
+    },
+    {
+      "index": 34,
+      "speaker": "narrator",
+      "voice": "af_sarah",
+      "text": "This time, I put it straight into my backpack.",
+      "seconds": 3.284625
+    }
+  ],
+  "articleSeconds": 108.923625
+}

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-21",
+  "updatedAt": "2026-12-22",
   "weekStartsOn": "monday",
   "abilities": {
     "travelSpeaking": {
@@ -45,6 +45,26 @@
     }
   },
   "sessions": [
+    {
+      "date": "2026-12-22",
+      "day": 177,
+      "title": "Does This Camera Belong to You?",
+      "url": "daily/2026-12-22/",
+      "primary": [
+        "onlineReading",
+        "travelSpeaking"
+      ],
+      "secondary": [
+        "dailyResponse"
+      ],
+      "evidence": [
+        "Mission: identify and reclaim a camera using a distinctive mark and a photo.",
+        "Input: station lost and found by the East Exit, bring photo ID and describe the item.",
+        "Can I pick it up here?",
+        "Will my passport do?",
+        "Right under your name."
+      ]
+    },
     {
       "date": "2026-12-21",
       "day": 176,
