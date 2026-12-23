@@ -5459,6 +5459,36 @@
       "reviewCount": 0,
       "nextReview": "2026-12-23",
       "lastReviewedDate": null
+    },
+    {
+      "word": "choose",
+      "partOfSpeech": "v.",
+      "chineseMeaning": "選擇",
+      "exampleSentence": "Can I choose a different time?",
+      "dateAdded": "2026-12-23",
+      "reviewCount": 0,
+      "nextReview": "2026-12-24",
+      "lastReviewedDate": null
+    },
+    {
+      "word": "online",
+      "partOfSpeech": "adv.",
+      "chineseMeaning": "在網路上",
+      "exampleSentence": "Do I have to book online?",
+      "dateAdded": "2026-12-23",
+      "reviewCount": 0,
+      "nextReview": "2026-12-24",
+      "lastReviewedDate": null
+    },
+    {
+      "word": "enter",
+      "partOfSpeech": "v.",
+      "chineseMeaning": "進入",
+      "exampleSentence": "Can I enter the greenhouse now?",
+      "dateAdded": "2026-12-23",
+      "reviewCount": 0,
+      "nextReview": "2026-12-24",
+      "lastReviewedDate": null
     }
   ]
 }

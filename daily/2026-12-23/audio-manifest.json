@@ -1,0 +1,246 @@
+{
+  "provider": "kokoro",
+  "speed": 0.8,
+  "language": "en-us",
+  "modelSHA256": "beb0d1848dee9a49da392cc3df26958d46cfa35d321edf434f52949153f0df3a",
+  "voicesSHA256": "bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d",
+  "pauses": {
+    "sameSpeaker": 0.15,
+    "speakerChange": 0.25,
+    "stageChange": 0.4
+  },
+  "sentences": [
+    {
+      "index": 1,
+      "speaker": "narrator",
+      "voice": "af_sarah",
+      "text": "I'm outside the greenhouse with my garden ticket.",
+      "seconds": 3.476625
+    },
+    {
+      "index": 2,
+      "speaker": "narrator",
+      "voice": "af_sarah",
+      "text": "I've come to see the giant water lilies inside the greenhouse.",
+      "seconds": 4.307333333333333
+    },
+    {
+      "index": 3,
+      "speaker": "narrator",
+      "voice": "af_sarah",
+      "text": "The website says I need a second ticket.",
+      "seconds": 2.838
+    },
+    {
+      "index": 4,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "Hi, does my garden ticket cover the greenhouse too?",
+      "seconds": 3.864625
+    },
+    {
+      "index": 5,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "It gets you into the garden, but not the greenhouse.",
+      "seconds": 4.326666666666667
+    },
+    {
+      "index": 6,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "Oh, do I have to pay extra for that?",
+      "seconds": 2.756666666666667
+    },
+    {
+      "index": 7,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "No, it's free, but you'll need a timed ticket.",
+      "seconds": 3.477333333333333
+    },
+    {
+      "index": 8,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "Can I book it online while I'm here?",
+      "seconds": 2.3953333333333333
+    },
+    {
+      "index": 9,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "Sure, just tap the link under the picture of the flowers.",
+      "seconds": 4.309333333333333
+    },
+    {
+      "index": 10,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "Okay, it says I need to choose a time.",
+      "seconds": 2.9472916666666666
+    },
+    {
+      "index": 11,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "I'd like to go in at two, but that button's gray.",
+      "seconds": 3.480625
+    },
+    {
+      "index": 12,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "That one's full, so check the color key below.",
+      "seconds": 3.7973333333333334
+    },
+    {
+      "index": 13,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "Green means available, so I'll pick two thirty.",
+      "seconds": 3.544625
+    },
+    {
+      "index": 14,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "Do I tap that and then hit confirm?",
+      "seconds": 2.714
+    },
+    {
+      "index": 15,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "That's right, and your ticket should pop up right away.",
+      "seconds": 4.181333333333333
+    },
+    {
+      "index": 16,
+      "speaker": "narrator",
+      "voice": "af_sarah",
+      "text": "A ticket with a square code appears on my screen.",
+      "seconds": 3.5393333333333334
+    },
+    {
+      "index": 17,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "Great, do I need to print this out?",
+      "seconds": 2.3512916666666666
+    },
+    {
+      "index": 18,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "No, just show the code on your phone.",
+      "seconds": 2.965333333333333
+    },
+    {
+      "index": 19,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "It's only two ten now.",
+      "seconds": 2.0313333333333334
+    },
+    {
+      "index": 20,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "Can I enter the greenhouse now or should I wait?",
+      "seconds": 3.4366666666666665
+    },
+    {
+      "index": 21,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "We can let you in ten minutes early if there's no line.",
+      "seconds": 4.373333333333333
+    },
+    {
+      "index": 22,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "Sorry, how early did you say?",
+      "seconds": 2.3213333333333335
+    },
+    {
+      "index": 23,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "Ten minutes early, if nobody's waiting.",
+      "seconds": 3.541333333333333
+    },
+    {
+      "index": 24,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "So the earliest I can get in is two twenty?",
+      "seconds": 2.9512916666666666
+    },
+    {
+      "index": 25,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "Exactly, but keep your ticket handy.",
+      "seconds": 3.122
+    },
+    {
+      "index": 26,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "Where can I wait nearby?",
+      "seconds": 1.8693333333333333
+    },
+    {
+      "index": 27,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "There's a bench just outside the greenhouse.",
+      "seconds": 3.562666666666667
+    },
+    {
+      "index": 28,
+      "speaker": "narrator",
+      "voice": "af_sarah",
+      "text": "I sit down and set an alarm for two twenty.",
+      "seconds": 3.3173333333333335
+    },
+    {
+      "index": 29,
+      "speaker": "narrator",
+      "voice": "af_sarah",
+      "text": "At two twenty, there's a line at the door.",
+      "seconds": 2.9133333333333336
+    },
+    {
+      "index": 30,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "Should I join the line now?",
+      "seconds": 1.9473333333333334
+    },
+    {
+      "index": 31,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "Yes, we'll start scanning your tickets at two thirty.",
+      "seconds": 3.868625
+    },
+    {
+      "index": 32,
+      "speaker": "narrator",
+      "voice": "af_sarah",
+      "text": "I wait my turn and show my code at two thirty.",
+      "seconds": 3.3586666666666667
+    },
+    {
+      "index": 33,
+      "speaker": "narrator",
+      "voice": "af_sarah",
+      "text": "Inside, I spot a giant water lily right away.",
+      "seconds": 3.6573333333333333
+    }
+  ],
+  "articleSeconds": 115.295
+}

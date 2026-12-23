@@ -17892,7 +17892,177 @@
       "reviewCount": 0,
       "nextReview": "2026-12-23",
       "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-23-online-here",
+      "type": "sentence",
+      "zhPrompt": "你已經到現場，問現在能不能上網預約。",
+      "answer": "Can I book it online while I'm here?",
+      "sourceDate": "2026-12-23",
+      "sourceTitle": "Can I Enter the Greenhouse Now?",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv1",
+      "hint": "Can I book …?",
+      "reviewCount": 0,
+      "nextReview": "2026-12-24",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-23-enter-greenhouse",
+      "type": "sentence",
+      "zhPrompt": "想確認現在能不能進溫室。",
+      "answer": "Can I enter the greenhouse now?",
+      "sourceDate": "2026-12-23",
+      "sourceTitle": "Can I Enter the Greenhouse Now?",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv1",
+      "hint": "Can I enter …?",
+      "reviewCount": 0,
+      "nextReview": "2026-12-24",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-23-timed-ticket",
+      "type": "sentence",
+      "zhPrompt": "依照網站告訴旅伴，進溫室需要指定時段的票。",
+      "answer": "You need a timed ticket for the greenhouse.",
+      "sourceDate": "2026-12-23",
+      "sourceTitle": "Can I Enter the Greenhouse Now?",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv2",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-24",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-23-green-button",
+      "type": "sentence",
+      "zhPrompt": "跟朋友解釋按鈕是什麼顏色，代表什麼意思。",
+      "answer": "The button is green, so the time is available.",
+      "sourceDate": "2026-12-23",
+      "sourceTitle": "Can I Enter the Greenhouse Now?",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv2",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-24",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-23-color-key",
+      "type": "sentence",
+      "zhPrompt": "請朋友查看下方的顏色圖例。",
+      "answer": "Check the color key below.",
+      "sourceDate": "2026-12-23",
+      "sourceTitle": "Can I Enter the Greenhouse Now?",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv2",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-24",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-23-show-code-phone",
+      "type": "sentence",
+      "zhPrompt": "提醒旅伴只要出示手機上的條碼。",
+      "answer": "Just show the code on your phone.",
+      "sourceDate": "2026-12-23",
+      "sourceTitle": "Can I Enter the Greenhouse Now?",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv2",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-24",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-23-early-ten",
+      "type": "sentence",
+      "zhPrompt": "告訴朋友，沒人排隊時可以提早十分鐘進去。",
+      "answer": "We can go in ten minutes early if there's no line.",
+      "sourceDate": "2026-12-23",
+      "sourceTitle": "Can I Enter the Greenhouse Now?",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv2",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-24",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-23-museum-online",
+      "type": "sentence",
+      "zhPrompt": "美術館特展另需一張票，問能否上網預約。",
+      "answer": "Can I book it online?",
+      "sourceDate": "2026-12-23",
+      "sourceTitle": "Can I Enter the Greenhouse Now?",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv2",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-24",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-23-choose-later",
+      "type": "context",
+      "zhPrompt": "美術館三點的時段滿了，問能不能改選三點半。",
+      "answer": "Can I choose three thirty instead?",
+      "sourceDate": "2026-12-23",
+      "sourceTitle": "Can I Enter the Greenhouse Now?",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv3",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-24",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-23-special-exhibition",
+      "type": "context",
+      "zhPrompt": "你是館員，告訴訪客特展需要指定時段的票，不能提早入場。",
+      "answer": "You need a timed ticket. You can't enter early.",
+      "sourceDate": "2026-12-23",
+      "sourceTitle": "Can I Enter the Greenhouse Now?",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv3",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-24",
+      "lastReviewedDate": null
     }
   ],
-  "updatedAt": "2026-12-22"
+  "updatedAt": "2026-12-23"
 }
