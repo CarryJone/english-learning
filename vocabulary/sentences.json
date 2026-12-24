@@ -18062,7 +18062,177 @@
       "reviewCount": 0,
       "nextReview": "2026-12-24",
       "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-24-right-car-bayview",
+      "type": "sentence",
+      "zhPrompt": "上車後，問這節車廂是不是開往海灣鎮。",
+      "answer": "Am I in the right car for Bayview?",
+      "sourceDate": "2026-12-24",
+      "sourceTitle": "Am I in the Right Car?",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv1",
+      "hint": "Am I in …?",
+      "reviewCount": 0,
+      "nextReview": "2026-12-25",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-24-walk-through-train",
+      "type": "sentence",
+      "zhPrompt": "想從車內走到前面，問能否穿過車廂。",
+      "answer": "Can I walk through the train?",
+      "sourceDate": "2026-12-24",
+      "sourceTitle": "Am I in the Right Car?",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv1",
+      "hint": "Can I walk …?",
+      "reviewCount": 0,
+      "nextReview": "2026-12-25",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-24-split-mill-road",
+      "type": "sentence",
+      "zhPrompt": "依公告告訴旅伴，火車會在磨坊路站分開行駛。",
+      "answer": "The train will split up at Mill Road.",
+      "sourceDate": "2026-12-24",
+      "sourceTitle": "Am I in the Right Car?",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv2",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-25",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-24-back-hill-park",
+      "type": "sentence",
+      "zhPrompt": "告訴旅伴，後面三節是開往山丘公園站的。",
+      "answer": "The three cars at the back go to Hill Park.",
+      "sourceDate": "2026-12-24",
+      "sourceTitle": "Am I in the Right Car?",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv2",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-25",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-24-quiet-car-front",
+      "type": "sentence",
+      "zhPrompt": "你想休息，問前面有沒有安靜車廂。",
+      "answer": "Is there a quiet car up front?",
+      "sourceDate": "2026-12-24",
+      "sourceTitle": "Am I in the Right Car?",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv2",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-25",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-24-choose-empty-seat",
+      "type": "sentence",
+      "zhPrompt": "想知道能不能任選空位。",
+      "answer": "Can I choose any empty seat?",
+      "sourceDate": "2026-12-24",
+      "sourceTitle": "Am I in the Right Car?",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv2",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-25",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-24-move-which-car",
+      "type": "sentence",
+      "zhPrompt": "沒聽清楚，問自己應該換到幾號車廂。",
+      "answer": "Sorry, which car should I move to?",
+      "sourceDate": "2026-12-24",
+      "sourceTitle": "Am I in the Right Car?",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv2",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-25",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-24-lake-city-continue",
+      "type": "sentence",
+      "zhPrompt": "換搭另一班車，問哪幾節會繼續開往湖城。",
+      "answer": "Which cars continue to Lake City?",
+      "sourceDate": "2026-12-24",
+      "sourceTitle": "Am I in the Right Car?",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv2",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-25",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-24-lake-city-split",
+      "type": "context",
+      "zhPrompt": "要去湖城，問現在車廂對不對，這班車會不會分開。",
+      "answer": "Am I in the right car for Lake City? Does this train split up?",
+      "sourceDate": "2026-12-24",
+      "sourceTitle": "Am I in the Right Car?",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv3",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-25",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-24-lake-city-move",
+      "type": "context",
+      "zhPrompt": "換你當列車長，請旅客移到後段的五號或六號車廂。",
+      "answer": "Please move to car five or six at the back.",
+      "sourceDate": "2026-12-24",
+      "sourceTitle": "Am I in the Right Car?",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv3",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-25",
+      "lastReviewedDate": null
     }
   ],
-  "updatedAt": "2026-12-23"
+  "updatedAt": "2026-12-24"
 }

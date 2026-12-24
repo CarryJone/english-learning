@@ -1,0 +1,239 @@
+{
+  "provider": "kokoro",
+  "speed": 0.8,
+  "language": "en-us",
+  "modelSHA256": "beb0d1848dee9a49da392cc3df26958d46cfa35d321edf434f52949153f0df3a",
+  "voicesSHA256": "bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d",
+  "pauses": {
+    "sameSpeaker": 0.15,
+    "speakerChange": 0.25,
+    "stageChange": 0.4
+  },
+  "sentences": [
+    {
+      "index": 1,
+      "speaker": "narrator",
+      "voice": "af_sarah",
+      "text": "I'm taking the train to Bayview to meet my sister.",
+      "seconds": 3.7226666666666666
+    },
+    {
+      "index": 2,
+      "speaker": "narrator",
+      "voice": "af_sarah",
+      "text": "I find a seat by the window in car five.",
+      "seconds": 3.028625
+    },
+    {
+      "index": 3,
+      "speaker": "narrator",
+      "voice": "af_sarah",
+      "text": "Then I spot two different destinations on the screen.",
+      "seconds": 3.6033333333333335
+    },
+    {
+      "index": 4,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "Excuse me, am I in the right car for Bayview?",
+      "seconds": 3.4379583333333334
+    },
+    {
+      "index": 5,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "You've got the right train, but you're in the wrong part.",
+      "seconds": 3.776
+    },
+    {
+      "index": 6,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "Oh, I thought all the cars went to Bayview.",
+      "seconds": 3.139291666666667
+    },
+    {
+      "index": 7,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "We split up at Mill Road.",
+      "seconds": 2.3253333333333335
+    },
+    {
+      "index": 8,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "The cars at the back go to Hill Park.",
+      "seconds": 3.1786666666666665
+    },
+    {
+      "index": 9,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "And which ones continue to Bayview?",
+      "seconds": 2.522
+    },
+    {
+      "index": 10,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "The front three, so you'll need to move.",
+      "seconds": 3.0239583333333333
+    },
+    {
+      "index": 11,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "Can I walk through the train to get there?",
+      "seconds": 2.5332916666666665
+    },
+    {
+      "index": 12,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "Normally you can, but the door between the two sections won't open.",
+      "seconds": 5.578
+    },
+    {
+      "index": 13,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "So I need to get off here?",
+      "seconds": 1.8079583333333333
+    },
+    {
+      "index": 14,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "Yes, take your bags and walk along the platform.",
+      "seconds": 4.075333333333333
+    },
+    {
+      "index": 15,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "How much time have I got before we leave?",
+      "seconds": 2.8192916666666665
+    },
+    {
+      "index": 16,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "We've still got eight minutes, so there's no rush.",
+      "seconds": 3.6053333333333333
+    },
+    {
+      "index": 17,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "Is there a quiet car up front?",
+      "seconds": 2.3
+    },
+    {
+      "index": 18,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "Yes, you'll find the quiet car right by the clock on the platform.",
+      "seconds": 5.355333333333333
+    },
+    {
+      "index": 19,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "Sorry, what should I look for?",
+      "seconds": 2.212
+    },
+    {
+      "index": 20,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "The big clock above car two.",
+      "seconds": 2.6626666666666665
+    },
+    {
+      "index": 21,
+      "speaker": "narrator",
+      "voice": "af_sarah",
+      "text": "I grab my bag and step back onto the platform.",
+      "seconds": 3.7539583333333333
+    },
+    {
+      "index": 22,
+      "speaker": "narrator",
+      "voice": "af_sarah",
+      "text": "The conductor walks with me along the platform.",
+      "seconds": 3.177958333333333
+    },
+    {
+      "index": 23,
+      "speaker": "narrator",
+      "voice": "af_sarah",
+      "text": "The clock's just ahead, but there's a line at that door.",
+      "seconds": 3.647291666666667
+    },
+    {
+      "index": 24,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "Could I get on through the next door instead?",
+      "seconds": 2.715333333333333
+    },
+    {
+      "index": 25,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "Sure, both doors lead into the same car.",
+      "seconds": 3.6826666666666665
+    },
+    {
+      "index": 26,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "Can I choose any empty seat in there?",
+      "seconds": 2.65
+    },
+    {
+      "index": 27,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "Yes, there's no need to book a seat on this train.",
+      "seconds": 3.7453333333333334
+    },
+    {
+      "index": 28,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "Great, thanks for pointing me in the right direction.",
+      "seconds": 3.480625
+    },
+    {
+      "index": 29,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "No problem, enjoy the ride!",
+      "seconds": 2.965333333333333
+    },
+    {
+      "index": 30,
+      "speaker": "narrator",
+      "voice": "af_sarah",
+      "text": "I get on and find a seat in car two.",
+      "seconds": 2.7826666666666666
+    },
+    {
+      "index": 31,
+      "speaker": "narrator",
+      "voice": "af_sarah",
+      "text": "The sign above my seat says Bayview.",
+      "seconds": 2.7613333333333334
+    },
+    {
+      "index": 32,
+      "speaker": "narrator",
+      "voice": "af_sarah",
+      "text": "After Mill Road, my half of the train continues to Bayview.",
+      "seconds": 4.554666666666667
+    }
+  ],
+  "articleSeconds": 111.97420833333334
+}

@@ -5489,6 +5489,36 @@
       "reviewCount": 0,
       "nextReview": "2026-12-24",
       "lastReviewedDate": null
+    },
+    {
+      "word": "car",
+      "partOfSpeech": "n.",
+      "chineseMeaning": "火車車廂（美式）",
+      "exampleSentence": "Am I in the right car for Bayview?",
+      "dateAdded": "2026-12-24",
+      "reviewCount": 0,
+      "nextReview": "2026-12-25",
+      "lastReviewedDate": null
+    },
+    {
+      "word": "back",
+      "partOfSpeech": "n.",
+      "chineseMeaning": "後方；尾端",
+      "exampleSentence": "The last two cars are at the back of the train.",
+      "dateAdded": "2026-12-24",
+      "reviewCount": 0,
+      "nextReview": "2026-12-25",
+      "lastReviewedDate": null
+    },
+    {
+      "word": "continue",
+      "partOfSpeech": "v.",
+      "chineseMeaning": "繼續前往",
+      "exampleSentence": "Which cars continue to Bayview?",
+      "dateAdded": "2026-12-24",
+      "reviewCount": 0,
+      "nextReview": "2026-12-25",
+      "lastReviewedDate": null
     }
   ]
 }

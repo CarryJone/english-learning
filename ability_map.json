@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-23",
+  "updatedAt": "2026-12-24",
   "weekStartsOn": "monday",
   "abilities": {
     "travelSpeaking": {
@@ -45,6 +45,26 @@
     }
   },
   "sessions": [
+    {
+      "date": "2026-12-24",
+      "day": 179,
+      "title": "Am I in the Right Car?",
+      "url": "daily/2026-12-24/",
+      "primary": [
+        "travelSpeaking",
+        "publicEnglish"
+      ],
+      "secondary": [
+        "dailyResponse"
+      ],
+      "evidence": [
+        "Mission: move from car five to a car for Bayview before departure.",
+        "Input: the train splits at Mill Road. Cars 1–3 continue to Bayview, cars 4–6 to Hill Park.",
+        "Am I in the right car for Bayview?",
+        "Can I walk through the train to get there?",
+        "The big clock above car two."
+      ]
+    },
     {
       "date": "2026-12-23",
       "day": 178,
