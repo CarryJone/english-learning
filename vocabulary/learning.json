@@ -4146,9 +4146,9 @@
       "chineseMeaning": "有故障的；不能正常運作的",
       "exampleSentence": "This iron is faulty, so I need another one.",
       "dateAdded": "2026-10-15",
-      "reviewCount": 1,
-      "nextReview": "2026-12-24",
-      "lastReviewedDate": "2026-12-21"
+      "reviewCount": 0,
+      "nextReview": "2026-12-25",
+      "lastReviewedDate": "2026-12-24"
     },
     {
       "word": "cord",
@@ -4946,9 +4946,9 @@
       "chineseMeaning": "逐字稿",
       "exampleSentence": "You can read the transcript under the play button.",
       "dateAdded": "2026-11-26",
-      "reviewCount": 3,
-      "nextReview": "2026-12-24",
-      "lastReviewedDate": "2026-12-10"
+      "reviewCount": 4,
+      "nextReview": "2027-01-23",
+      "lastReviewedDate": "2026-12-24"
     },
     {
       "word": "level",
@@ -4956,9 +4956,9 @@
       "chineseMeaning": "樓層；高度",
       "exampleSentence": "The trains are on the upper level.",
       "dateAdded": "2026-11-27",
-      "reviewCount": 3,
-      "nextReview": "2026-12-24",
-      "lastReviewedDate": "2026-12-10"
+      "reviewCount": 4,
+      "nextReview": "2027-01-23",
+      "lastReviewedDate": "2026-12-24"
     },
     {
       "word": "lift",
@@ -4966,9 +4966,9 @@
       "chineseMeaning": "電梯（英式）",
       "exampleSentence": "I'll take the lift to the station.",
       "dateAdded": "2026-11-27",
-      "reviewCount": 3,
-      "nextReview": "2026-12-24",
-      "lastReviewedDate": "2026-12-10"
+      "reviewCount": 4,
+      "nextReview": "2027-01-23",
+      "lastReviewedDate": "2026-12-24"
     },
     {
       "word": "tunnel",
@@ -4976,9 +4976,9 @@
       "chineseMeaning": "隧道；地下通道",
       "exampleSentence": "Go through the tunnel and turn right.",
       "dateAdded": "2026-11-27",
-      "reviewCount": 3,
-      "nextReview": "2026-12-24",
-      "lastReviewedDate": "2026-12-10"
+      "reviewCount": 4,
+      "nextReview": "2027-01-23",
+      "lastReviewedDate": "2026-12-24"
     },
     {
       "word": "backpack",
@@ -5256,9 +5256,9 @@
       "chineseMeaning": "盒子；一盒",
       "exampleSentence": "The bigger box has eight bandages.",
       "dateAdded": "2026-12-11",
-      "reviewCount": 2,
-      "nextReview": "2026-12-24",
-      "lastReviewedDate": "2026-12-17"
+      "reviewCount": 3,
+      "nextReview": "2027-01-07",
+      "lastReviewedDate": "2026-12-24"
     },
     {
       "word": "blister",
@@ -5266,9 +5266,9 @@
       "chineseMeaning": "水泡",
       "exampleSentence": "I've got a blister on my heel.",
       "dateAdded": "2026-12-11",
-      "reviewCount": 2,
-      "nextReview": "2026-12-24",
-      "lastReviewedDate": "2026-12-17"
+      "reviewCount": 3,
+      "nextReview": "2027-01-07",
+      "lastReviewedDate": "2026-12-24"
     },
     {
       "word": "bandage",
@@ -5276,9 +5276,9 @@
       "chineseMeaning": "繃帶；這裡指黏貼式貼布",
       "exampleSentence": "Do you have bandages for blisters?",
       "dateAdded": "2026-12-11",
-      "reviewCount": 2,
-      "nextReview": "2026-12-24",
-      "lastReviewedDate": "2026-12-17"
+      "reviewCount": 3,
+      "nextReview": "2027-01-07",
+      "lastReviewedDate": "2026-12-24"
     },
     {
       "word": "apron",
@@ -5376,9 +5376,9 @@
       "chineseMeaning": "安靜的",
       "exampleSentence": "Is the room quiet at night?",
       "dateAdded": "2026-12-17",
-      "reviewCount": 1,
-      "nextReview": "2026-12-24",
-      "lastReviewedDate": "2026-12-21"
+      "reviewCount": 2,
+      "nextReview": "2026-12-31",
+      "lastReviewedDate": "2026-12-24"
     },
     {
       "word": "noisy",
@@ -5386,9 +5386,9 @@
       "chineseMeaning": "吵雜的",
       "exampleSentence": "It’s too noisy to sleep here.",
       "dateAdded": "2026-12-17",
-      "reviewCount": 1,
-      "nextReview": "2026-12-24",
-      "lastReviewedDate": "2026-12-21"
+      "reviewCount": 2,
+      "nextReview": "2026-12-31",
+      "lastReviewedDate": "2026-12-24"
     },
     {
       "word": "move",
@@ -5396,9 +5396,9 @@
       "chineseMeaning": "移動；換到另一處",
       "exampleSentence": "Can I move to a room away from the elevator?",
       "dateAdded": "2026-12-17",
-      "reviewCount": 1,
-      "nextReview": "2026-12-24",
-      "lastReviewedDate": "2026-12-21"
+      "reviewCount": 2,
+      "nextReview": "2026-12-31",
+      "lastReviewedDate": "2026-12-24"
     },
     {
       "word": "check",
@@ -5466,9 +5466,9 @@
       "chineseMeaning": "選擇",
       "exampleSentence": "Can I choose a different time?",
       "dateAdded": "2026-12-23",
-      "reviewCount": 0,
-      "nextReview": "2026-12-24",
-      "lastReviewedDate": null
+      "reviewCount": 1,
+      "nextReview": "2026-12-27",
+      "lastReviewedDate": "2026-12-24"
     },
     {
       "word": "online",
@@ -5476,9 +5476,9 @@
       "chineseMeaning": "在網路上",
       "exampleSentence": "Do I have to book online?",
       "dateAdded": "2026-12-23",
-      "reviewCount": 0,
-      "nextReview": "2026-12-24",
-      "lastReviewedDate": null
+      "reviewCount": 1,
+      "nextReview": "2026-12-27",
+      "lastReviewedDate": "2026-12-24"
     },
     {
       "word": "enter",
@@ -5486,9 +5486,9 @@
       "chineseMeaning": "進入",
       "exampleSentence": "Can I enter the greenhouse now?",
       "dateAdded": "2026-12-23",
-      "reviewCount": 0,
-      "nextReview": "2026-12-24",
-      "lastReviewedDate": null
+      "reviewCount": 1,
+      "nextReview": "2026-12-27",
+      "lastReviewedDate": "2026-12-24"
     },
     {
       "word": "car",
