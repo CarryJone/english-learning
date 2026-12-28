@@ -17,6 +17,7 @@ from html.parser import HTMLParser
 from pathlib import Path
 from typing import Any
 
+from generate_matrix_audio import combinations
 from oxford import Oxford, START as OXFORD_START_DATE
 
 
@@ -361,7 +362,7 @@ def validate_matrix(root: Path, date: str, page: ParsedDailyPage, validation: Va
     validation.check(len(ids) == len(set(ids)) == 2 and all(ids),
                      "two different focus patterns", "expected two different data-patterns")
     validation.check(page.matrix_mounts == 1 and page.matrix_css and
-                     "../../assets/matrix.js" in page.script_srcs and
+                     any(src.split("?", 1)[0] == "../../assets/matrix.js" for src in page.script_srcs) and
                      all((root / "assets" / f"matrix.{ext}").is_file() for ext in ("js", "css")),
                      "matrix resources linked", "missing matrix resources or mount")
     errors = []
@@ -395,6 +396,14 @@ def validate_matrix(root: Path, date: str, page: ParsedDailyPage, validation: Va
                     or any(len(c)>2 and f"{{{i}}}" not in item["zh"] for i,c in enumerate(cols))
                     or re.search(r"[{}]", re.sub(r"\{[0-3]\}", "", item["zh"]))):
                 raise ValueError(f"invalid matrix or translation: {pid}")
+            if pid in ids:
+                folder = root / "assets/matrix" / pid
+                manifest = load_json(folder / "manifest.json", validation) or {}
+                expected = dict(combinations(item))
+                validation.check(manifest.get("files") == expected and
+                                 all((folder / f).is_file() and (folder / f).stat().st_size > 0
+                                     for f in expected),
+                                 f"matrix recordings match {pid}", f"missing or stale matrix audio: {pid}")
         validation.check(set(ids) <= seen, "patterns registered", f"unknown patterns: {set(ids)-seen}")
     except (KeyError, IndexError, TypeError, ValueError) as exc:
         validation.errors.append(f"invalid patterns.json: {exc}")

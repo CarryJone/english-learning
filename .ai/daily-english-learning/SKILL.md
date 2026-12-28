@@ -426,8 +426,9 @@ python3 scripts/pick_core_phrases.py [日期] --commit   # 標記 lastUsedOn / u
 ```
 
 4. 新句型在 patterns.json 的 items 追加 id、title、firstSeen、end（標點）、zh（例如「我可以試穿{3}的{1}嗎？」）、columns。四欄各為 `[功能標籤, [英文, 中文], …]`，欄位索引從 0 起。至少兩欄各四種不同選項，其餘可固定一種或提供四種。每個可換欄都要在 zh 使用對應索引。逐一核對主動詞一致、代名詞位置、搭配、數量、語序和情境，所有組合中英文都要自然。共用句型保留原矩陣，跨情境變化放在當天例句與對話。
-5. 新項目的 nextReview 設為當天，reviewCount 為 0，lastReviewedDate 和 lastRating 為 null。產出不代評、不重設舊資料。瀏覽器按實際日期載入全部到期句型，獨立於當日精選、單字與 Context Recall。倒數五秒後才顯示參考答案，當日到期首評生效。沿用 SentenceSrs，自己說出來按 1、3、7、14、30、60、90 天遞增，需要提示保級、想不起來歸零，後兩者隔日再練。先存本機，使用者按同步後以遠端最新版套用並寫回，失敗保留待同步評分。裝置朗讀使用瀏覽器英文語音，原文仍用正式 MP3。
-6. Step 7 驗收時跑每日驗證，另以手機測試換格、中英連動、五秒遮答、三種評分、重整保留、到期與同日防重複。同步測試用模擬 API，禁止寫入虛構進度。提交時包含新增句型資料，發布後檢查頁面、共用 JS、CSS 與 JSON 均可載入。
+5. 新項目的 nextReview 設為當天，reviewCount 為 0，lastReviewedDate 和 lastRating 為 null。產出不代評、不重設舊資料。瀏覽器按實際日期載入全部到期句型，獨立於當日精選、單字與 Context Recall。倒數五秒後才顯示參考答案，當日到期首評生效。沿用 SentenceSrs，自己說出來按 1、3、7、14、30、60、90 天遞增，需要提示保級、想不起來歸零，後兩者隔日再練。先存本機，使用者按同步後以遠端最新版套用並寫回，失敗保留待同步評分。矩陣與五秒挑戰一律播放整句 MP3，不依賴裝置語音。
+6. 新增或修改矩陣時，依正式語音順序執行 `.venv-tts/bin/python scripts/generate_matrix_audio.py 句型ID …`，Edge 失敗改加 `--provider kokoro`。聲線取自 voices.json 的 traveler。共用檔案存於 `assets/matrix/<id>/`，四位檔名依欄位從 1 起算，manifest.json 記錄每句原文。逐組核對文字、解碼與 Step 5a 停頓，瀏覽器實測播放時間前進、換格停播與五秒挑戰，連同 MP3 和 manifest 一起提交。舊句型未改免重生。
+7. Step 7 驗收時跑每日驗證，另以手機測試換格、中英連動、五秒遮答、三種評分、重整保留、到期與同日防重複。同步測試用模擬 API，禁止寫入虛構進度。提交時包含新增句型資料，發布後檢查頁面、共用 JS、CSS 與 JSON 均可載入。
 
 ### Step 4：產生 index.html
 

@@ -1,0 +1,22 @@
+{
+  "provider": "kokoro",
+  "voice": "af_heart",
+  "files": {
+    "1111.mp3": "Can I try them on in a size eight?",
+    "1112.mp3": "Can I try them on in a size nine?",
+    "1113.mp3": "Can I try them on in a size seven?",
+    "1114.mp3": "Can I try them on in a size six?",
+    "1211.mp3": "Can I try these shoes on in a size eight?",
+    "1212.mp3": "Can I try these shoes on in a size nine?",
+    "1213.mp3": "Can I try these shoes on in a size seven?",
+    "1214.mp3": "Can I try these shoes on in a size six?",
+    "1311.mp3": "Can I try these boots on in a size eight?",
+    "1312.mp3": "Can I try these boots on in a size nine?",
+    "1313.mp3": "Can I try these boots on in a size seven?",
+    "1314.mp3": "Can I try these boots on in a size six?",
+    "1411.mp3": "Can I try these sandals on in a size eight?",
+    "1412.mp3": "Can I try these sandals on in a size nine?",
+    "1413.mp3": "Can I try these sandals on in a size seven?",
+    "1414.mp3": "Can I try these sandals on in a size six?"
+  }
+}

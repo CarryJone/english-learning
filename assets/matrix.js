@@ -24,30 +24,42 @@
   function combine(pattern, picks) {
     const parts = pattern.columns.map((col, i) => col[picks[i]]);
     return {
+      audio: '../../assets/matrix/' + pattern.id + '/' + picks.join('') + '.mp3',
       en: parts.map(p => p[0]).join(' ') + pattern.end,
       zh: pattern.zh.replace(/\{(\d+)\}/g, (_, i) => parts[i][1])
     };
+  }
+  let playing = null;
+  function stopAudio() {
+    if (!playing) return;
+    const {audio, control} = playing;
+    playing = null;
+    audio.pause();
+    control.textContent = '聽英文';
   }
   function showAnswer(parent, pair) {
     const box = el(parent, 'div', '', 'mx-answer');
     el(box, 'b', pair.en).lang = 'en';
     el(box, 'span', pair.zh);
-    if ('speechSynthesis' in window) {
-      button(el(box, 'div', '', 'mx-buttons'), '聽英文', () => {
-        document.querySelectorAll('audio').forEach(audio => audio.pause());
-        window.stopSentencePlayback?.();
-        speechSynthesis.cancel();
-        const voice = new SpeechSynthesisUtterance(pair.en);
-        voice.lang = 'en-US';
-        voice.rate = 0.85;
-        voice.onerror = event => {
-          if (box.isConnected && !['canceled','interrupted'].includes(event.error)) {
-            el(box,'small','裝置無法朗讀，請確認已安裝英文語音。');
-          }
-        };
-        speechSynthesis.speak(voice);
+    const row = el(box, 'div', '', 'mx-buttons');
+    const control = button(row, '聽英文', () => {
+      const toggleOff = playing?.control === control;
+      stopAudio();
+      if (toggleOff) return;
+      document.querySelectorAll('audio').forEach(audio => audio.pause());
+      window.stopSentencePlayback?.();
+      const audio = new Audio(pair.audio);
+      playing = {audio, control};
+      control.textContent = '停止播放';
+      audio.onended = () => {
+        if (playing?.audio === audio) stopAudio();
+      };
+      audio.play().catch(() => {
+        if (playing?.audio !== audio) return;
+        stopAudio();
+        control.textContent = '播放失敗，點此重試';
       });
-    }
+    });
   }
   function matrix(parent, pattern) {
     const grid = el(parent,'div','','mx-columns');
@@ -55,6 +67,7 @@
     result.setAttribute('aria-live','polite');
     const picks = pattern.columns.map(() => 1);
     function update() {
+      stopAudio();
       result.replaceChildren();
       showAnswer(result, combine(pattern,picks));
     }
@@ -134,7 +147,7 @@
     }
   }
   function challenge(item,day) {
-    window.speechSynthesis?.cancel();
+    stopAudio();
     const pair = combine(item,item.columns.map(c => 1+Math.floor(Math.random()*(c.length-1))));
     root.replaceChildren();
     const heading = el(root,'h3','看中文說英文');
@@ -224,6 +237,10 @@
       button(root,'重新載入',start);
     }
   }
-  document.addEventListener('play', () => window.speechSynthesis?.cancel(), true);
+  document.addEventListener('play', stopAudio, true);
+  document.addEventListener('click', event => {
+    if (event.target.closest('.sent-btn, #core-drill button')) stopAudio();
+  }, true);
+  window.addEventListener('pagehide', stopAudio);
   start();
 })();
