@@ -5,7 +5,7 @@
 ## 目前目標
 - 維持靜態網站架構，將每日教材發展成以真實任務、可重用語塊、主動提取與 SRS 為核心的個人英文訓練系統。
 ## 目前進度
-- [x] Day 180（2026-12-28）Do These Come in a Wider Fit?（M2）。32 句、267 字、67 個提示、106.702 秒，pair／try／comfortable、76 到期字、4 Bridge、10 Context Recall、5 核心句。核對鞋寬、折扣與換貨條件，外套調貨盲聽 25.863 秒。Edge 四角色 403，使用 Kokoro。Step 5a 掃描 33 檔，13 處為語意停頓、句界或換人。100 項驗證、34 MP3 解碼、逐句與全文對齊、手機及鍵盤操作通過。
+- [x] Day 180（2026-12-28）Do These Come in a Wider Fit?（M2）。32 句、267 字、67 個提示、106.702 秒，pair／try／comfortable、76 到期字、4 Bridge、10 Context Recall、5 核心句。核對鞋寬、折扣與換貨條件，外套調貨盲聽 25.863 秒。Edge 四角色 403，使用 Kokoro。Step 5a 掃描 33 檔，13 處為語意停頓、句界或換人。104 項驗證、34 MP3 解碼、逐句與全文對齊、手機及鍵盤操作通過。
 - [x] Day 179（2026-12-24）Am I in the Right Car?（M1）。32 句、282 字、67 個提示、111.974 秒，car／back／continue、14 到期字、4 Bridge、10 Context Recall、5 核心句。複習 Day 165 分段行駛，核對已坐錯車廂時改走月台、安靜車廂地標與換門。公車轉乘盲聽 27.853 秒。Edge 四角色 403，使用 Kokoro。Step 5a 掃描 33 檔，13 處為語意停頓、句界或換人。100 項驗證、34 MP3 解碼、逐句與全文對齊、手機及鍵盤操作通過。
 - [x] Day 178（2026-12-23）Can I Enter the Greenhouse Now?（M4）。33 句、285 字、71 個提示、115.295 秒，choose／online／enter、3 到期字、4 Bridge、10 Context Recall、5 核心句。核對免費預約、時段圖例與提早入場條件，補齊第 1、5 句提示。城堡盲聽 28.081 秒。Edge 四角色 403，使用 Kokoro。Step 5a 掃描 34 檔，13 處為語意停頓、句界或換人。100 項驗證、35 MP3 解碼、逐句與全文對齊、手機及鍵盤操作通過。
 - [x] Day 177（2026-12-22）Does This Camera Belong to You?（M3）。34 句、267 字、67 個提示、108.924 秒，color／show／belong、6 到期字、4 Bridge、10 Context Recall、5 核心句。核對車站網頁、相機特徵、證件與簽名位置；飯店找傘盲聽 25.916 秒。Edge 四角色 403，使用 Kokoro。Step 5a 掃描 35 檔，11 處為分句、句界或換人。100 項驗證、36 MP3 解碼、逐句與全文對齊、手機及鍵盤操作通過。
@@ -27,7 +27,7 @@
 - [x] Survival Lines：`vocabulary/core-phrases.json` 34 句（34 句自 2026-10-01 全數啟用，第二批 16 句已自動加入），選句用 `scripts/pick_core_phrases.py`，音檔在 `assets/core/` 不需每天重生。
 ## 驗證狀態
 - [x] 使用者回饋句子太黏：Kokoro 停頓已改為同角色 0.15／換人 0.25／段落 0.4 秒；語速 0.8 不變，98 checks 與 33 MP3 解碼通過。
-## 目前 Blocker：無；Day 180 本機驗證通過；提交紀錄以 git log 為準。
+## 目前 Blocker：無。Day 180 已加入 32 句拆解、2 組矩陣、句型 SRS。手機及模擬 API 衝突重試、跨日排程通過。
 ## 已知問題
 - Day 112 及更早的每日頁在 390px 下，Review Words 表格仍會造成約 13px 橫向溢位（共用 CSS 既有問題）。Day 113 起在當日頁加 `.review-table` 窄螢幕規則規避，尚未回頭修正舊頁。
 - Day 120 起把該規則的欄寬由 26/15/37/22% 調成 30/17/31/22%、縮小左右內距：19 個複習字時「詞性」欄原本會把 `adv./adj.` 拆成一字一行、長單字斷在字中間。只影響 Day 120 之後（以前一天頁面為模板）的新頁。
@@ -46,5 +46,5 @@
 ## 活躍工作區
 - 本機音檔：scripts/generate_daily_kokoro.py、scripts/KOKORO.md；設定 assets/voices.json。環境 .venv-tts/、模型 .tts-cache/ 已 gitignore。新頁 audio-provider=kokoro，舊頁按 edge 驗證。
 - `daily/2026-12-28/`、`index.html`、`profile.json`、`ability_map.json`
-- `vocabulary/learning.json`、`vocabulary/sentences.json`、`vocabulary/core-phrases.json`
+- `vocabulary/learning.json`、`vocabulary/sentences.json`、`vocabulary/core-phrases.json`、`vocabulary/patterns.json`
 - `.ai/daily-english-learning/SKILL.md`、`assets/voices.json`、`scripts/pick_core_phrases.py`、`scripts/validate_daily.py`

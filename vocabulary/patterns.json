@@ -1,0 +1,134 @@
+{
+  "items": [
+    {
+      "end": "?",
+      "firstSeen": "2026-12-28",
+      "reviewCount": 0,
+      "lastReviewedDate": null,
+      "lastRating": null,
+      "nextReview": "2026-12-28",
+      "id": "try-on-size",
+      "title": "試穿指定尺寸",
+      "zh": "我可以試穿{3}的{1}嗎？",
+      "columns": [
+        [
+          "請求＋動作",
+          [
+            "Can I try",
+            "我能試穿"
+          ]
+        ],
+        [
+          "受詞",
+          [
+            "them",
+            "這雙鞋"
+          ],
+          [
+            "these shoes",
+            "這款鞋"
+          ],
+          [
+            "these boots",
+            "這款靴子"
+          ],
+          [
+            "these sandals",
+            "這款涼鞋"
+          ]
+        ],
+        [
+          "動詞搭配",
+          [
+            "on",
+            "與 try 連用"
+          ]
+        ],
+        [
+          "尺寸",
+          [
+            "in a size eight",
+            "八號"
+          ],
+          [
+            "in a size nine",
+            "九號"
+          ],
+          [
+            "in a size seven",
+            "七號"
+          ],
+          [
+            "in a size six",
+            "六號"
+          ]
+        ]
+      ]
+    },
+    {
+      "end": "?",
+      "firstSeen": "2026-12-28",
+      "reviewCount": 0,
+      "lastReviewedDate": null,
+      "lastRating": null,
+      "nextReview": "2026-12-28",
+      "id": "come-in-option",
+      "title": "詢問款式或顏色",
+      "zh": "{1}有{3}的嗎？",
+      "columns": [
+        [
+          "助動詞",
+          [
+            "Do",
+            "疑問句"
+          ]
+        ],
+        [
+          "主詞",
+          [
+            "these",
+            "這款"
+          ],
+          [
+            "these shoes",
+            "這款鞋"
+          ],
+          [
+            "these boots",
+            "這款靴子"
+          ],
+          [
+            "these sandals",
+            "這款涼鞋"
+          ]
+        ],
+        [
+          "動詞搭配",
+          [
+            "come in",
+            "有…款式"
+          ]
+        ],
+        [
+          "款式",
+          [
+            "a wider fit",
+            "寬版"
+          ],
+          [
+            "black",
+            "黑色"
+          ],
+          [
+            "brown",
+            "棕色"
+          ],
+          [
+            "a smaller size",
+            "小一點的尺寸"
+          ]
+        ]
+      ]
+    }
+  ]
+}

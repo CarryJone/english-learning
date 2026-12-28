@@ -105,6 +105,10 @@ ALLOWED_ABILITIES = {
 
 @dataclass
 class ParsedDailyPage:
+    analyses: dict[str, dict[str, list[str]]] = field(default_factory=dict)
+    pattern_ids: list[str] = field(default_factory=list)
+    matrix_css: bool = False
+    matrix_mounts: int = 0
     title_text: str = ""
     card_titles: list[str] = field(default_factory=list)
     sentence_indices: list[int] = field(default_factory=list)
@@ -126,6 +130,7 @@ class DailyHTMLParser(HTMLParser):
     def __init__(self) -> None:
         super().__init__(convert_charrefs=True)
         self.page = ParsedDailyPage()
+        self.note_id = ""
         self._stack: list[dict[str, Any]] = []
 
     @staticmethod
@@ -172,7 +177,23 @@ class DailyHTMLParser(HTMLParser):
         if "roleplay-turn" in classes:
             self.page.roleplay_turns += 1
 
-        if "card-title" in classes:
+        if attrs.get("id") == "matrix":
+            self.page.pattern_ids.extend(attrs.get("data-patterns", "").split(","))
+        if attrs.get("id") == "mx-practice":
+            self.page.matrix_mounts += 1
+        if tag == "link" and attrs.get("href") == "../../assets/matrix.css":
+            self.page.matrix_css = True
+        if "sentence-note" in classes:
+            self.note_id = attrs.get("id", "")
+        if "mx-analysis" in classes:
+            self.page.analyses[self.note_id] = {}
+        if "mx-part" in classes:
+            capture = "mx-part"
+        elif self._stack and self._stack[-1]["capture"] == "mx-part" and tag in ("b", "small"):
+            capture = "parts" if tag == "b" else "labels"
+        elif classes & {"mx-rule", "mx-example"}:
+            capture = next(iter(classes & {"mx-rule", "mx-example"}))
+        elif "card-title" in classes:
             capture = "card-title"
         elif "bridge-word" in classes:
             capture = "bridge-word"
@@ -189,7 +210,9 @@ class DailyHTMLParser(HTMLParser):
 
         node = self._stack.pop()
         text = " ".join("".join(node["text"]).split())
-        if node["capture"] == "card-title" and text:
+        if node["capture"] in ("parts", "labels", "mx-rule", "mx-example") and text:
+            self.page.analyses.get(self.note_id, {}).setdefault(node["capture"], []).append(text)
+        elif node["capture"] == "card-title" and text:
             self.page.card_titles.append(text)
         elif node["capture"] == "bridge-word" and text:
             self.page.bridge_words.append(text.strip().lower())
@@ -329,6 +352,52 @@ def validate_required_sections(page: ParsedDailyPage, date: str, validation: Val
             f"section present: {required}",
             f"missing required section/card title: {required}",
         )
+
+
+def validate_matrix(root: Path, date: str, page: ParsedDailyPage, validation: Validation) -> None:
+    if date < "2026-12-28":
+        return
+    ids = page.pattern_ids
+    validation.check(len(ids) == len(set(ids)) == 2 and all(ids),
+                     "two different focus patterns", "expected two different data-patterns")
+    validation.check(page.matrix_mounts == 1 and page.matrix_css and
+                     "../../assets/matrix.js" in page.script_srcs and
+                     all((root / "assets" / f"matrix.{ext}").is_file() for ext in ("js", "css")),
+                     "matrix resources linked", "missing matrix resources or mount")
+    errors = []
+    for i, text in enumerate(page.sentence_texts, 1):
+        note = page.analyses.get(f"sentence-note-{i}", {})
+        if (" ".join(note.get("parts", [])) != text.removeprefix("🔊").strip()
+                or not note.get("mx-rule") or not note.get("mx-example")
+                or len(note.get("parts", [])) != len(note.get("labels", []))):
+            errors.append(i)
+    validation.check(not errors and len(page.analyses) == len(page.sentence_texts),
+                     "all breakdowns match Article", f"invalid sentence breakdowns: {errors}")
+    data = load_json(root / "vocabulary/patterns.json", validation)
+    if not data:
+        validation.errors.append("empty pattern store")
+        return
+    seen = set()
+    try:
+        for item in data["items"]:
+            pid = item["id"]
+            cols = item["columns"]
+            if (not pid or pid in seen or not item["title"] or item["end"] not in ("?", ".", "!")
+                    or not isinstance(item["reviewCount"], int) or item["reviewCount"] < 0
+                    or item["lastRating"] not in (None, "remembered", "hinted", "forgot")
+                    or not re.fullmatch(r"\d{4}-\d{2}-\d{2}", item["nextReview"])
+                    or not item["firstSeen"] or "lastReviewedDate" not in item):
+                raise ValueError(f"invalid or duplicate pattern: {pid}")
+            seen.add(pid)
+            if (len(cols) != 4 or sum(len(c) == 5 for c in cols) < 2
+                    or any(len(c) not in (2, 5) or not c[0] or len({v[0] for v in c[1:]}) != len(c)-1
+                           or any(len(v) != 2 or not all(v) for v in c[1:]) for c in cols)
+                    or any(len(c)>2 and f"{{{i}}}" not in item["zh"] for i,c in enumerate(cols))
+                    or re.search(r"[{}]", re.sub(r"\{[0-3]\}", "", item["zh"]))):
+                raise ValueError(f"invalid matrix or translation: {pid}")
+        validation.check(set(ids) <= seen, "patterns registered", f"unknown patterns: {set(ids)-seen}")
+    except (KeyError, IndexError, TypeError, ValueError) as exc:
+        validation.errors.append(f"invalid patterns.json: {exc}")
 
 
 def validate_scripts(root: Path, page: ParsedDailyPage, validation: Validation) -> None:
@@ -838,6 +907,7 @@ def main() -> int:
     page = parse_daily_page(html_path)
     validate_required_sections(page, args.date, validation)
     validate_scripts(root, page, validation)
+    validate_matrix(root, args.date, page, validation)
     validate_audio(day_dir, args.date, page, validation)
     validate_natural_speech(args.date, page, validation)
     validate_voice_map(root, args.date, page, validation)

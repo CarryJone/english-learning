@@ -46,6 +46,8 @@
   - 不是隨意設計的簡化版頁面
 - 若真的只要 demo / 草稿，必須是使用者明確指定。
 
+- 自 2026-12-28 起依 SKILL 3l，每個 Article 收合面板保留原提示並補完整句型拆解、公式及中英替換例句。每日於 Survival Lines 與 Role-play 之間放 Sentence Matrix，精選正好 2 個句型，四欄至少兩欄可換，各四選一。規劃前同步 `vocabulary/patterns.json`，沿用穩定 id，保留句型 SRS 進度。用 `assets/matrix.js`、`assets/matrix.css` 和現有 SentenceSrs，驗證互動與每日資料再發布。
+
 ## 正式產物最低要求
 
 - 每次 Article 完稿後，必須先通讀整篇，確認因果合理、場景與人物連貫、對話接得上、英文自然通順，再生成音檔。依 `.ai/daily-english-learning/SKILL.md` 的「文章合理性與通順審查」逐項檢查，修正後再讀一次。

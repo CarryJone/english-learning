@@ -403,6 +403,32 @@ python3 scripts/pick_core_phrases.py [日期] --commit   # 標記 lastUsedOn / u
 
 ---
 
+#### 3l. 句型拆解與 Sentence Matrix（自 2026-12-28 起）
+
+1. 規劃前同步 `vocabulary/patterns.json`。精選正好兩個旅客能說出口的高頻句型，連結當天目標語塊、Article 和 Role-play，Context Recall 至少一次跨情境。兩個是練習數量，已收錄的結構沿用穩定 id 與進度。優先用已知字、複習字與今日詞，不為矩陣增加新字負擔。
+2. Step 4a 的每個隱藏面板在原翻譯、完整學習提示後，加入下方拆解。按原句順序逐一標出主詞、動詞、受詞、補語、修飾成分等實際作用。縮寫可合併標示，複句涵蓋前後子句，固定語整組說明。每個片段用一個 `.mx-part`，英文以空格串回後須等於原句。附一條可套用公式與至少一個自然的中英替換例句。拆解不放入 `.sent` 或音檔。
+
+```html
+<span class="mx-analysis"><strong>句型拆解</strong>
+  <span class="mx-parts"><span class="mx-part"><small>主詞</small><b lang="en">I</b></span><span class="mx-part"><small>動詞</small><b lang="en">agree.</b></span></span>
+  <span class="mx-rule">主詞 + agree</span><span class="mx-example">換句說說看　We agree. 我們同意。</span>
+</span>
+```
+
+3. 以 Day 180 為範本，在 head 引入 `../../assets/matrix.css`，在 `sentence-srs.js` 和面板之後載入 `../../assets/matrix.js`。在 Survival Lines 與 Role-play 之間放下列區塊，替換兩個 id，Article 提示加上 #matrix 連結。
+
+```html
+<section class="card" id="matrix" data-patterns="try-on-size,come-in-option">
+  <div class="card-title">句型矩陣 · Sentence Matrix</div>
+  <p>先換一格，跟著唸一次。再看中文，試著在 5 秒內說出英文。</p>
+  <div id="mx-practice">載入句型中…</div>
+</section>
+```
+
+4. 新句型在 patterns.json 的 items 追加 id、title、firstSeen、end（標點）、zh（例如「我可以試穿{3}的{1}嗎？」）、columns。四欄各為 `[功能標籤, [英文, 中文], …]`，欄位索引從 0 起。至少兩欄各四種不同選項，其餘可固定一種或提供四種。每個可換欄都要在 zh 使用對應索引。逐一核對主動詞一致、代名詞位置、搭配、數量、語序和情境，所有組合中英文都要自然。共用句型保留原矩陣，跨情境變化放在當天例句與對話。
+5. 新項目的 nextReview 設為當天，reviewCount 為 0，lastReviewedDate 和 lastRating 為 null。產出不代評、不重設舊資料。瀏覽器按實際日期載入全部到期句型，獨立於當日精選、單字與 Context Recall。倒數五秒後才顯示參考答案，當日到期首評生效。沿用 SentenceSrs，自己說出來按 1、3、7、14、30、60、90 天遞增，需要提示保級、想不起來歸零，後兩者隔日再練。先存本機，使用者按同步後以遠端最新版套用並寫回，失敗保留待同步評分。裝置朗讀使用瀏覽器英文語音，原文仍用正式 MP3。
+6. Step 7 驗收時跑每日驗證，另以手機測試換格、中英連動、五秒遮答、三種評分、重整保留、到期與同日防重複。同步測試用模擬 API，禁止寫入虛構進度。提交時包含新增句型資料，發布後檢查頁面、共用 JS、CSS 與 JSON 均可載入。
+
 ### Step 4：產生 index.html
 
 將所有內容填入以下模板，寫入 `./daily/$TODAY/index.html`。
