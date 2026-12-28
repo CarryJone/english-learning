@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24",
+  "updatedAt": "2026-12-28",
   "weekStartsOn": "monday",
   "abilities": {
     "travelSpeaking": {
@@ -45,6 +45,26 @@
     }
   },
   "sessions": [
+    {
+      "date": "2026-12-28",
+      "day": 180,
+      "title": "Do These Come in a Wider Fit?",
+      "url": "daily/2026-12-28/",
+      "primary": [
+        "travelSpeaking",
+        "publicEnglish"
+      ],
+      "secondary": [
+        "dailyResponse"
+      ],
+      "evidence": [
+        "Mission: choose comfortable walking shoes and confirm exchange conditions.",
+        "Input: 20% off $50, exchange within seven days with receipt, indoor try-on only.",
+        "Can I try them on in a size eight?",
+        "Do these come in a wider fit?",
+        "Seven days, and bring your receipt."
+      ]
+    },
     {
       "date": "2026-12-24",
       "day": 179,

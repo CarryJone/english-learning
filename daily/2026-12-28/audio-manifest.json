@@ -1,0 +1,239 @@
+{
+  "provider": "kokoro",
+  "speed": 0.8,
+  "language": "en-us",
+  "modelSHA256": "beb0d1848dee9a49da392cc3df26958d46cfa35d321edf434f52949153f0df3a",
+  "voicesSHA256": "bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d",
+  "pauses": {
+    "sameSpeaker": 0.15,
+    "speakerChange": 0.25,
+    "stageChange": 0.4
+  },
+  "sentences": [
+    {
+      "index": 1,
+      "speaker": "narrator",
+      "voice": "af_sarah",
+      "text": "I've got a walking tour of the old town tomorrow.",
+      "seconds": 3.3272916666666665
+    },
+    {
+      "index": 2,
+      "speaker": "narrator",
+      "voice": "af_sarah",
+      "text": "My sandals keep rubbing against my heels.",
+      "seconds": 3.156625
+    },
+    {
+      "index": 3,
+      "speaker": "narrator",
+      "voice": "af_sarah",
+      "text": "I stop at a shoe store near my hotel.",
+      "seconds": 2.7512916666666665
+    },
+    {
+      "index": 4,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "Hi, I'm looking for a pair of walking shoes.",
+      "seconds": 3.243333333333333
+    },
+    {
+      "index": 5,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "Sure, have you got a color in mind?",
+      "seconds": 2.8973333333333335
+    },
+    {
+      "index": 6,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "I like those blue ones in the window.",
+      "seconds": 2.574666666666667
+    },
+    {
+      "index": 7,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "Can I try them on in a size eight?",
+      "seconds": 2.4793333333333334
+    },
+    {
+      "index": 8,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "Of course, have a seat and I'll get them for you.",
+      "seconds": 3.720666666666667
+    },
+    {
+      "index": 9,
+      "speaker": "narrator",
+      "voice": "af_sarah",
+      "text": "I put them on and walk around the store.",
+      "seconds": 2.71
+    },
+    {
+      "index": 10,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "How do they feel when you walk?",
+      "seconds": 2.4106666666666667
+    },
+    {
+      "index": 11,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "The length's fine, but they're tight across my toes.",
+      "seconds": 3.7853333333333334
+    },
+    {
+      "index": 12,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "Do these come in a wider fit?",
+      "seconds": 2.1806666666666668
+    },
+    {
+      "index": 13,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "Let me check the width for you.",
+      "seconds": 2.3253333333333335
+    },
+    {
+      "index": 14,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "We've got a wide eight, but only in gray.",
+      "seconds": 3.328
+    },
+    {
+      "index": 15,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "That's okay, I'd rather have shoes that fit.",
+      "seconds": 3.181958333333333
+    },
+    {
+      "index": 16,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "Here you go, give these a try.",
+      "seconds": 2.7733333333333334
+    },
+    {
+      "index": 17,
+      "speaker": "narrator",
+      "voice": "af_sarah",
+      "text": "I walk over to the mirror in the gray pair.",
+      "seconds": 2.976
+    },
+    {
+      "index": 18,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "These are much more comfortable than the blue ones.",
+      "seconds": 3.1406666666666667
+    },
+    {
+      "index": 19,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "My toes have room to move now.",
+      "seconds": 2.4793333333333334
+    },
+    {
+      "index": 20,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "Does the discount apply to the gray ones too?",
+      "seconds": 3.2133333333333334
+    },
+    {
+      "index": 21,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "Yes, both colors are on sale today.",
+      "seconds": 3.284666666666667
+    },
+    {
+      "index": 22,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "How much are they after the discount?",
+      "seconds": 2.426625
+    },
+    {
+      "index": 23,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "They're forty dollars, down from fifty.",
+      "seconds": 3.456
+    },
+    {
+      "index": 24,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "What if they feel tight again at the hotel?",
+      "seconds": 2.8093333333333335
+    },
+    {
+      "index": 25,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "You can exchange them within seven days if you only wear them indoors.",
+      "seconds": 6.058666666666666
+    },
+    {
+      "index": 26,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "Sorry, how many days did you say?",
+      "seconds": 2.5119583333333333
+    },
+    {
+      "index": 27,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "Seven days, and bring your receipt.",
+      "seconds": 2.8846666666666665
+    },
+    {
+      "index": 28,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "So once I wear them outside, I can't exchange them?",
+      "seconds": 3.832
+    },
+    {
+      "index": 29,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "That's right, so try them indoors first.",
+      "seconds": 3.3993333333333333
+    },
+    {
+      "index": 30,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "Okay, I'll take the gray pair, please.",
+      "seconds": 3.0399583333333333
+    },
+    {
+      "index": 31,
+      "speaker": "narrator",
+      "voice": "af_sarah",
+      "text": "Back at the hotel, I try them on again.",
+      "seconds": 2.997333333333333
+    },
+    {
+      "index": 32,
+      "speaker": "narrator",
+      "voice": "af_sarah",
+      "text": "They still feel comfortable, so I'm all set for tomorrow.",
+      "seconds": 3.9459583333333335
+    }
+  ],
+  "articleSeconds": 106.70166666666667
+}

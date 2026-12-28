@@ -18232,7 +18232,177 @@
       "reviewCount": 0,
       "nextReview": "2026-12-25",
       "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-28-try-size-eight",
+      "type": "sentence",
+      "zhPrompt": "指著藍鞋，問能不能試穿八號。",
+      "answer": "Can I try them on in a size eight?",
+      "sourceDate": "2026-12-28",
+      "sourceTitle": "Do These Come in a Wider Fit?",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv1",
+      "hint": "Can I try …?",
+      "reviewCount": 0,
+      "nextReview": "2026-12-29",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-28-wider-fit",
+      "type": "sentence",
+      "zhPrompt": "鞋子長度夠，但腳趾很擠。問同款有沒有寬版。",
+      "answer": "Do these come in a wider fit?",
+      "sourceDate": "2026-12-28",
+      "sourceTitle": "Do These Come in a Wider Fit?",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv1",
+      "hint": "Do these come in …?",
+      "reviewCount": 0,
+      "nextReview": "2026-12-29",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-28-pair-walking",
+      "type": "sentence",
+      "zhPrompt": "告訴店員你想找一雙適合走路的鞋。",
+      "answer": "I'm looking for a pair of walking shoes.",
+      "sourceDate": "2026-12-28",
+      "sourceTitle": "Do These Come in a Wider Fit?",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv2",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-29",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-28-comfortable-gray",
+      "type": "sentence",
+      "zhPrompt": "比較兩雙鞋，告訴店員灰色那雙舒服多了。",
+      "answer": "The gray ones are much more comfortable.",
+      "sourceDate": "2026-12-28",
+      "sourceTitle": "Do These Come in a Wider Fit?",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv2",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-29",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-28-discount-walking",
+      "type": "sentence",
+      "zhPrompt": "依告示告訴旅伴，所有健走鞋都打八折。",
+      "answer": "All walking shoes are twenty percent off.",
+      "sourceDate": "2026-12-28",
+      "sourceTitle": "Do These Come in a Wider Fit?",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv2",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-29",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-28-exchange-receipt",
+      "type": "sentence",
+      "zhPrompt": "提醒旅伴七天內拿收據回來換貨。",
+      "answer": "Bring your receipt and exchange them within seven days.",
+      "sourceDate": "2026-12-28",
+      "sourceTitle": "Do These Come in a Wider Fit?",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv2",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-29",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-28-check-width",
+      "type": "sentence",
+      "zhPrompt": "請店員幫你查一下這雙鞋的寬度。",
+      "answer": "Could you check the width for me?",
+      "sourceDate": "2026-12-28",
+      "sourceTitle": "Do These Come in a Wider Fit?",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv2",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-29",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-28-pants-fitting",
+      "type": "sentence",
+      "zhPrompt": "換到戶外用品店，指著健行褲問能不能試穿。",
+      "answer": "Can I try them on?",
+      "sourceDate": "2026-12-28",
+      "sourceTitle": "Do These Come in a Wider Fit?",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv2",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-29",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-28-shorter-pants",
+      "type": "context",
+      "zhPrompt": "褲子穿起來舒服但有點長，問有沒有短一點的版本。",
+      "answer": "They're comfortable, but do they come in a shorter length?",
+      "sourceDate": "2026-12-28",
+      "sourceTitle": "Do These Come in a Wider Fit?",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv3",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-29",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-28-pants-tags",
+      "type": "context",
+      "zhPrompt": "問店員保留吊牌是否就能在七天內換褲子。",
+      "answer": "Can I exchange them within seven days if I keep the tags on?",
+      "sourceDate": "2026-12-28",
+      "sourceTitle": "Do These Come in a Wider Fit?",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv3",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-29",
+      "lastReviewedDate": null
     }
   ],
-  "updatedAt": "2026-12-24"
+  "updatedAt": "2026-12-28"
 }

@@ -5519,6 +5519,36 @@
       "reviewCount": 0,
       "nextReview": "2026-12-25",
       "lastReviewedDate": null
+    },
+    {
+      "word": "pair",
+      "partOfSpeech": "n.",
+      "chineseMeaning": "一雙；一對",
+      "exampleSentence": "I need a pair of walking shoes.",
+      "dateAdded": "2026-12-28",
+      "reviewCount": 0,
+      "nextReview": "2026-12-29",
+      "lastReviewedDate": null
+    },
+    {
+      "word": "try",
+      "partOfSpeech": "v.",
+      "chineseMeaning": "嘗試；試穿（try on）",
+      "exampleSentence": "Can I try these on?",
+      "dateAdded": "2026-12-28",
+      "reviewCount": 0,
+      "nextReview": "2026-12-29",
+      "lastReviewedDate": null
+    },
+    {
+      "word": "comfortable",
+      "partOfSpeech": "adj.",
+      "chineseMeaning": "舒服的；舒適的",
+      "exampleSentence": "These shoes are comfortable enough for a long walk.",
+      "dateAdded": "2026-12-28",
+      "reviewCount": 0,
+      "nextReview": "2026-12-29",
+      "lastReviewedDate": null
     }
   ]
 }
