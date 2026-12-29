@@ -129,6 +129,136 @@
           ]
         ]
       ]
+    },
+    {
+      "end": "?",
+      "firstSeen": "2026-12-29",
+      "reviewCount": 0,
+      "lastReviewedDate": null,
+      "lastRating": null,
+      "nextReview": "2026-12-29",
+      "id": "get-to-go",
+      "title": "請店家準備外帶餐點",
+      "zh": "我可以{3}外帶{1}嗎？",
+      "columns": [
+        [
+          "請求",
+          [
+            "Can I get",
+            "我可以拿"
+          ]
+        ],
+        [
+          "餐點",
+          [
+            "breakfast",
+            "早餐"
+          ],
+          [
+            "a sandwich",
+            "一份三明治"
+          ],
+          [
+            "a coffee",
+            "一杯咖啡"
+          ],
+          [
+            "two bagels",
+            "兩個貝果"
+          ]
+        ],
+        [
+          "外帶",
+          [
+            "to go",
+            "帶走"
+          ]
+        ],
+        [
+          "時間",
+          [
+            "tomorrow morning",
+            "明天早上"
+          ],
+          [
+            "now",
+            "現在"
+          ],
+          [
+            "at seven",
+            "七點"
+          ],
+          [
+            "before six",
+            "六點前"
+          ]
+        ]
+      ]
+    },
+    {
+      "end": "?",
+      "firstSeen": "2026-12-29",
+      "reviewCount": 0,
+      "lastReviewedDate": null,
+      "lastRating": null,
+      "nextReview": "2026-12-29",
+      "id": "pick-up-time",
+      "title": "確認取件時間",
+      "zh": "我可以{3}來拿{1}嗎？",
+      "columns": [
+        [
+          "請求＋動詞",
+          [
+            "Can I pick",
+            "我可以取"
+          ]
+        ],
+        [
+          "受詞",
+          [
+            "it",
+            "它"
+          ],
+          [
+            "my order",
+            "我訂的東西"
+          ],
+          [
+            "the box",
+            "那個盒子"
+          ],
+          [
+            "my breakfast",
+            "我的早餐"
+          ]
+        ],
+        [
+          "動詞搭配",
+          [
+            "up",
+            "與 pick 連用"
+          ]
+        ],
+        [
+          "時間",
+          [
+            "at five thirty",
+            "五點半"
+          ],
+          [
+            "at six",
+            "六點"
+          ],
+          [
+            "before seven",
+            "七點前"
+          ],
+          [
+            "tomorrow morning",
+            "明天早上"
+          ]
+        ]
+      ]
     }
   ]
 }

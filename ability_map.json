@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28",
+  "updatedAt": "2026-12-29",
   "weekStartsOn": "monday",
   "abilities": {
     "travelSpeaking": {
@@ -45,6 +45,26 @@
     }
   },
   "sessions": [
+    {
+      "date": "2026-12-29",
+      "day": 181,
+      "title": "Can I Get Breakfast to Go?",
+      "url": "daily/2026-12-29/",
+      "primary": [
+        "travelSpeaking",
+        "publicEnglish"
+      ],
+      "secondary": [
+        "dailyResponse"
+      ],
+      "evidence": [
+        "Mission: arrange a breakfast box before an early flight.",
+        "Input: order by 8 p.m. the night before, front desk pickup from 5 a.m.",
+        "Can I get breakfast to go?",
+        "Can I pick it up at five thirty?",
+        "Eight tonight, before the kitchen closes."
+      ]
+    },
     {
       "date": "2026-12-28",
       "day": 180,

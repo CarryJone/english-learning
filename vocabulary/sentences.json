@@ -18402,7 +18402,177 @@
       "reviewCount": 0,
       "nextReview": "2026-12-29",
       "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-29-breakfast-go",
+      "type": "sentence",
+      "zhPrompt": "明早趕飛機，問能不能外帶早餐。",
+      "answer": "Can I get breakfast to go?",
+      "sourceDate": "2026-12-29",
+      "sourceTitle": "Can I Get Breakfast to Go?",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv1",
+      "hint": "Can I get …?",
+      "reviewCount": 0,
+      "nextReview": "2026-12-30",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-29-get-box",
+      "type": "sentence",
+      "zhPrompt": "想在五點半領早餐盒，怎麼問？",
+      "answer": "Can I pick it up at five thirty?",
+      "sourceDate": "2026-12-29",
+      "sourceTitle": "Can I Get Breakfast to Go?",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv1",
+      "hint": "Can I pick …?",
+      "reviewCount": 0,
+      "nextReview": "2026-12-30",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-29-choose-drink",
+      "type": "sentence",
+      "zhPrompt": "用 choose 問能否自己選飲料。",
+      "answer": "Can I choose my drink?",
+      "sourceDate": "2026-12-29",
+      "sourceTitle": "Can I Get Breakfast to Go?",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv1",
+      "hint": "Can I choose …?",
+      "reviewCount": 0,
+      "nextReview": "2026-12-30",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-29-deadline",
+      "type": "sentence",
+      "zhPrompt": "網頁寫 Order by 8 p.m.，告訴朋友今晚最晚何時要訂。",
+      "answer": "We need to order by eight tonight.",
+      "sourceDate": "2026-12-29",
+      "sourceTitle": "Can I Get Breakfast to Go?",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv2",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-30",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-29-desk-pickup",
+      "type": "sentence",
+      "zhPrompt": "看到 Front desk pickup from 5 a.m.，告訴朋友幾點起能去哪裡拿。",
+      "answer": "We can pick it up at the front desk from five in the morning.",
+      "sourceDate": "2026-12-29",
+      "sourceTitle": "Can I Get Breakfast to Go?",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv2",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-30",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-29-show-phone",
+      "type": "sentence",
+      "zhPrompt": "想給店員看手機上的訂單，先問對方可不可以。",
+      "answer": "Can I show you the order on my phone?",
+      "sourceDate": "2026-12-29",
+      "sourceTitle": "Can I Get Breakfast to Go?",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv2",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-30",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-29-water-swap",
+      "type": "sentence",
+      "zhPrompt": "你不想喝果汁，想改成水。",
+      "answer": "Could I have water instead of juice?",
+      "sourceDate": "2026-12-29",
+      "sourceTitle": "Can I Get Breakfast to Go?",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv2",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-30",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-29-bus-food",
+      "type": "context",
+      "zhPrompt": "明天搭巴士，需要一份外帶三明治，向店員提出請求。",
+      "answer": "Can I get a sandwich to go for my bus trip tomorrow?",
+      "sourceDate": "2026-12-29",
+      "sourceTitle": "Can I Get Breakfast to Go?",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv3",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-30",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-29-bus-time",
+      "type": "context",
+      "zhPrompt": "巴士七點開，店員說六點半才開門。答應改到六點半取餐並說理由。",
+      "answer": "Six thirty works for me. My bus leaves at seven.",
+      "sourceDate": "2026-12-29",
+      "sourceTitle": "Can I Get Breakfast to Go?",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv3",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-30",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-29-ticket-time",
+      "type": "context",
+      "zhPrompt": "在劇院訂了一張票，問能不能六點去拿，並確認要帶什麼。",
+      "answer": "Can I pick it up at six? What should I bring?",
+      "sourceDate": "2026-12-29",
+      "sourceTitle": "Can I Get Breakfast to Go?",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv3",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-30",
+      "lastReviewedDate": null
     }
   ],
-  "updatedAt": "2026-12-28"
+  "updatedAt": "2026-12-29"
 }

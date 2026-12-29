@@ -1,0 +1,22 @@
+{
+  "provider": "kokoro",
+  "voice": "af_heart",
+  "files": {
+    "1111.mp3": "Can I pick it up at five thirty?",
+    "1112.mp3": "Can I pick it up at six?",
+    "1113.mp3": "Can I pick it up before seven?",
+    "1114.mp3": "Can I pick it up tomorrow morning?",
+    "1211.mp3": "Can I pick my order up at five thirty?",
+    "1212.mp3": "Can I pick my order up at six?",
+    "1213.mp3": "Can I pick my order up before seven?",
+    "1214.mp3": "Can I pick my order up tomorrow morning?",
+    "1311.mp3": "Can I pick the box up at five thirty?",
+    "1312.mp3": "Can I pick the box up at six?",
+    "1313.mp3": "Can I pick the box up before seven?",
+    "1314.mp3": "Can I pick the box up tomorrow morning?",
+    "1411.mp3": "Can I pick my breakfast up at five thirty?",
+    "1412.mp3": "Can I pick my breakfast up at six?",
+    "1413.mp3": "Can I pick my breakfast up before seven?",
+    "1414.mp3": "Can I pick my breakfast up tomorrow morning?"
+  }
+}

@@ -5549,6 +5549,36 @@
       "reviewCount": 0,
       "nextReview": "2026-12-29",
       "lastReviewedDate": null
+    },
+    {
+      "word": "morning",
+      "partOfSpeech": "n.",
+      "chineseMeaning": "早晨、上午",
+      "exampleSentence": "I have an early flight tomorrow morning.",
+      "dateAdded": "2026-12-29",
+      "reviewCount": 0,
+      "nextReview": "2026-12-30",
+      "lastReviewedDate": null
+    },
+    {
+      "word": "open",
+      "partOfSpeech": "adj.",
+      "chineseMeaning": "營業中的、開著的",
+      "exampleSentence": "Is the café open at six?",
+      "dateAdded": "2026-12-29",
+      "reviewCount": 0,
+      "nextReview": "2026-12-30",
+      "lastReviewedDate": null
+    },
+    {
+      "word": "juice",
+      "partOfSpeech": "n.",
+      "chineseMeaning": "果汁",
+      "exampleSentence": "Could I have some orange juice?",
+      "dateAdded": "2026-12-29",
+      "reviewCount": 0,
+      "nextReview": "2026-12-30",
+      "lastReviewedDate": null
     }
   ]
 }

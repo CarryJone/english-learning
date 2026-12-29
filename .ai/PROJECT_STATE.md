@@ -1,10 +1,11 @@
 # 專案當前狀態
 > 用途：短期狀態與下一步接手資訊。
 > 注意：本檔不是開發規則；正式規則請看專案 `AGENTS.md`、`.ai/DECISIONS.md` 或指定的 `SKILL.md`。
-> 最後更新：2026-12-28
+> 最後更新：2026-12-29
 ## 目前目標
 - 維持靜態網站架構，將每日教材發展成以真實任務、可重用語塊、主動提取與 SRS 為核心的個人英文訓練系統。
 ## 目前進度
+- [x] Day 181（2026-12-29）Can I Get Breakfast to Go?（M2）。33 句、281 字、70 個提示、115.494 秒。morning／open／juice、7 到期字、4 Bridge、10 Context Recall、5 核心句。預訂飯店早餐盒，車站點餐盲聽 25.697 秒。Edge 四角色 403，使用 Kokoro。Step 5a 掃描 34 檔與矩陣 32 檔，14＋1 處均為語意停頓、句界、換人或句尾。106 項驗證、35 MP3 解碼、逐句對齊、手機與鍵盤、兩組矩陣全組合播放通過。
 - [x] Day 180（2026-12-28）Do These Come in a Wider Fit?（M2）。32 句、267 字、67 個提示、106.702 秒，pair／try／comfortable、76 到期字、4 Bridge、10 Context Recall、5 核心句。核對鞋寬、折扣與換貨條件，外套調貨盲聽 25.863 秒。Edge 四角色 403，使用 Kokoro。Step 5a 掃描 33 檔，13 處為語意停頓、句界或換人。106 項驗證、34 MP3 解碼、逐句與全文對齊、手機及鍵盤操作通過。
 - [x] Day 179（2026-12-24）Am I in the Right Car?（M1）。32 句、282 字、67 個提示、111.974 秒，car／back／continue、14 到期字、4 Bridge、10 Context Recall、5 核心句。複習 Day 165 分段行駛，核對已坐錯車廂時改走月台、安靜車廂地標與換門。公車轉乘盲聽 27.853 秒。Edge 四角色 403，使用 Kokoro。Step 5a 掃描 33 檔，13 處為語意停頓、句界或換人。100 項驗證、34 MP3 解碼、逐句與全文對齊、手機及鍵盤操作通過。
 - [x] Day 178（2026-12-23）Can I Enter the Greenhouse Now?（M4）。33 句、285 字、71 個提示、115.295 秒，choose／online／enter、3 到期字、4 Bridge、10 Context Recall、5 核心句。核對免費預約、時段圖例與提早入場條件，補齊第 1、5 句提示。城堡盲聽 28.081 秒。Edge 四角色 403，使用 Kokoro。Step 5a 掃描 34 檔，13 處為語意停頓、句界或換人。100 項驗證、35 MP3 解碼、逐句與全文對齊、手機及鍵盤操作通過。
@@ -18,9 +19,8 @@
 - [x] Day 170（2026-12-10）完成 Is It Made with Vegetable Broth?（M2）。34 句、264 字、112.893 秒。25 到期字、4 Bridge、10 Context Recall、5 核心句。通讀核對紅蘿蔔湯用雞高湯、番茄湯用蔬菜高湯、£6 附麵包及內用；語塊轉移到義大利麵、買圍巾與租腳踏車。Step 4a：34 則收合提示與音檔逐句對齊，手機觸控及鍵盤通過。火車外帶盲聽 27.687 秒；edge 試播 403，使用 Kokoro。Step 5a 掃描 35 檔，10 處候選均為分句、句界或換人。98 項驗證、36 個 MP3 解碼與 375／390px 互動通過。
 - [x] Day 169（2026-12-09）完成 Ring the Bell for Oak Lane（M1）。34 句、265 字、106.468 秒。14 到期字、4 Bridge、10 Context Recall、5 核心句。通讀核對招呼站規則、過石橋按鈴、提示燈和過馬路至花園，語塊轉移到露營地接駁與旅館櫃檯。Step 4a：34 則收合提示與音檔逐句對齊，手機觸控及鍵盤通過。市集公車改站盲聽 27.752 秒；edge 試播 403，使用 Kokoro。Step 5a 掃描 35 檔，初篩 12 處；改寫盲聽第 3 回合後重生成，重掃 11 處皆為分句、句界或換人。98 項驗證、36 個 MP3 解碼與 375／390px 互動通過。
 - [x] Day 168（2026-12-08）完成 Do the Wheels Count?（M4）。33 句、287 字、115.047 秒。3 到期字、4 Bridge、10 Context Recall、5 核心句。通讀核對模擬尺寸規則、輪子和把手、把外袋外套穿上後重測；語塊轉移到寄物櫃、火車行李架與郵局。博物館寄物盲聽 27.766 秒。edge 試播 403，使用 Kokoro。Step 5a 掃描 34 檔，初篩 10 處；改寫第 8 句後重建全文並核對波形，重掃 9 處皆為正常分句、句界或換人。98 項驗證、35 個 MP3 解碼與 375／390px 互動通過。
-- [x] Day 167（2026-12-07）完成 A Quick Fix for My Suitcase（M3）。35 句、275 字、111.204 秒。38 到期字、4 Bridge、10 Context Recall、5 核心句。通讀核對鎖緊輪子、15 分鐘、£5 和試拉結果，語塊轉移到眼鏡維修、旅館列印與機場取貨。手錶維修盲聽 27.795 秒。edge 試播 403，使用 Kokoro。Step 5a 掃描 36 檔；初篩 12 處，改寫第 35 句消除內部停頓，同步重建全文並核對波形。重掃 11 處皆為分句、句界或換人。98 項驗證、37 個 MP3 解碼與 375／390px 互動通過。
 - [x] `The Blue Receipt` 已於 2026-07-14 Day 76 封存；正式內容為 `mission-based`，不可自動續寫 Episode 19。
-- [x] Day 77–180 已完成一百零四篇任務型教材；自然口語規則、多聲線與 Survival Lines 自 Day 117 起為常態流程。
+- [x] Day 77–181 已完成一百零五篇任務型教材；自然口語規則、多聲線與 Survival Lines 自 Day 117 起為常態流程。
 - [x] 正式教材格式：角色／聲線以 `assets/voices.json` 為準（新頁依 kokoroVoice（af_sarah／af_heart／am_michael／am_fenrir）；歷史 edge 聲線保留，一篇最多 4 個且一個 role 只能代表一個人）、正文不顯示角色前綴、主音檔 1:45–2:30、每天正好 3 個新字、2–3 個目標語塊貫穿 Article / Key Phrases / Role-play / Context Recall。
 - [x] 主播放器支援 `0.75× / 1× / 1.25×`；Day 112 起可切換視覺句子重音。Mission、資訊輸入、Role-play、Context Recall、能力地圖、單字／句子 SRS 與音檔流程均已接通；未新增 Collocation SRS。
 - [x] 2026-09-10 的長期決策（自然口語三規則＋口語片語、角色聲線契約、音檔 105–150 秒、Survival Lines）已寫入 `.ai/DECISIONS.md`；細節以 SKILL 3a.1 / 3a.2 / 3h.1 為準。
@@ -45,6 +45,6 @@
 - Kokoro 音檔產生器已收進 scripts/；首頁缺漏的 Day 85 仍待補。
 ## 活躍工作區
 - 本機音檔：scripts/generate_daily_kokoro.py、scripts/KOKORO.md；設定 assets/voices.json。環境 .venv-tts/、模型 .tts-cache/ 已 gitignore。新頁 audio-provider=kokoro，舊頁按 edge 驗證。
-- `daily/2026-12-28/`、`index.html`、`profile.json`、`ability_map.json`
+- `daily/2026-12-29/`、`index.html`、`profile.json`、`ability_map.json`
 - `vocabulary/learning.json`、`vocabulary/sentences.json`、`vocabulary/core-phrases.json`、`vocabulary/patterns.json`
 - `.ai/daily-english-learning/SKILL.md`、`assets/voices.json`、`scripts/pick_core_phrases.py`、`scripts/validate_daily.py`

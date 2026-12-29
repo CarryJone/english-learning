@@ -1,0 +1,22 @@
+{
+  "provider": "kokoro",
+  "voice": "af_heart",
+  "files": {
+    "1111.mp3": "Can I get breakfast to go tomorrow morning?",
+    "1112.mp3": "Can I get breakfast to go now?",
+    "1113.mp3": "Can I get breakfast to go at seven?",
+    "1114.mp3": "Can I get breakfast to go before six?",
+    "1211.mp3": "Can I get a sandwich to go tomorrow morning?",
+    "1212.mp3": "Can I get a sandwich to go now?",
+    "1213.mp3": "Can I get a sandwich to go at seven?",
+    "1214.mp3": "Can I get a sandwich to go before six?",
+    "1311.mp3": "Can I get a coffee to go tomorrow morning?",
+    "1312.mp3": "Can I get a coffee to go now?",
+    "1313.mp3": "Can I get a coffee to go at seven?",
+    "1314.mp3": "Can I get a coffee to go before six?",
+    "1411.mp3": "Can I get two bagels to go tomorrow morning?",
+    "1412.mp3": "Can I get two bagels to go now?",
+    "1413.mp3": "Can I get two bagels to go at seven?",
+    "1414.mp3": "Can I get two bagels to go before six?"
+  }
+}
