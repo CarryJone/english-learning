@@ -18572,7 +18572,177 @@
       "reviewCount": 0,
       "nextReview": "2026-12-30",
       "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-30-print-ticket",
+      "type": "sentence",
+      "zhPrompt": "請飯店櫃檯幫你印這張船票。",
+      "answer": "Could you print this ticket for me?",
+      "sourceDate": "2026-12-30",
+      "sourceTitle": "Could You Print This Ticket for Me?",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv1",
+      "hint": "Could you … for me?",
+      "reviewCount": 0,
+      "nextReview": "2026-12-31",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-30-print-email",
+      "type": "sentence",
+      "zhPrompt": "你要印票了，問訂位信是否也需要一起印。",
+      "answer": "Do I need to print the email too?",
+      "sourceDate": "2026-12-30",
+      "sourceTitle": "Could You Print This Ticket for Me?",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv1",
+      "hint": "Do I need to … too?",
+      "reviewCount": 0,
+      "nextReview": "2026-12-31",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-30-print-limit",
+      "type": "sentence",
+      "zhPrompt": "只聽到可以免費列印，想確認有幾頁。",
+      "answer": "How many pages can I print for free?",
+      "sourceDate": "2026-12-30",
+      "sourceTitle": "Could You Print This Ticket for Me?",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv1",
+      "hint": "How many pages …?",
+      "reviewCount": 0,
+      "nextReview": "2026-12-31",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-30-view-ticket",
+      "type": "sentence",
+      "zhPrompt": "按鈕寫著 View ticket，告訴旅伴點這裡打開船票。",
+      "answer": "Tap “View ticket” to open your ticket.",
+      "sourceDate": "2026-12-30",
+      "sourceTitle": "Could You Print This Ticket for Me?",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv2",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-31",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-30-paper-option",
+      "type": "sentence",
+      "zhPrompt": "規則寫著 On your phone or on paper，用英文告訴旅伴可以怎麼出示船票。",
+      "answer": "You can show the ticket on your phone or on paper.",
+      "sourceDate": "2026-12-30",
+      "sourceTitle": "Could You Print This Ticket for Me?",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv2",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-31",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-30-phone-low",
+      "type": "sentence",
+      "zhPrompt": "手機只剩百分之五的電，說明為什麼你仍想拿紙本。",
+      "answer": "My battery's down to five percent. I'd like a paper copy.",
+      "sourceDate": "2026-12-30",
+      "sourceTitle": "Could You Print This Ticket for Me?",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv2",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-31",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-30-scan-again",
+      "type": "sentence",
+      "zhPrompt": "閘門第一次沒讀到票，問能不能再試一次。",
+      "answer": "Can I try again?",
+      "sourceDate": "2026-12-30",
+      "sourceTitle": "Could You Print This Ticket for Me?",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv2",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-31",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-30-museum-print",
+      "type": "context",
+      "zhPrompt": "博物館的票有三頁，請櫃檯幫忙印第一頁，再問第二頁也要印嗎。",
+      "answer": "Could you print the first page for me? Do I need to print the second page too?",
+      "sourceDate": "2026-12-30",
+      "sourceTitle": "Could You Print This Ticket for Me?",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv3",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-31",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-30-map-online",
+      "type": "context",
+      "zhPrompt": "櫃檯說只有第一頁免費。你能上網看地圖，告訴對方只印第一頁。",
+      "answer": "Just the first page, please. I can see the map online.",
+      "sourceDate": "2026-12-30",
+      "sourceTitle": "Could You Print This Ticket for Me?",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv3",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-31",
+      "lastReviewedDate": null
+    },
+    {
+      "id": "2026-12-30-tour-receipt",
+      "type": "context",
+      "zhPrompt": "在旅行社想多印一張收據，詢問能否免費列印。",
+      "answer": "Could you print another copy of my receipt for free?",
+      "sourceDate": "2026-12-30",
+      "sourceTitle": "Could You Print This Ticket for Me?",
+      "abilities": [
+        "travelSpeaking",
+        "dailyResponse"
+      ],
+      "level": "lv3",
+      "hint": "",
+      "reviewCount": 0,
+      "nextReview": "2026-12-31",
+      "lastReviewedDate": null
     }
   ],
-  "updatedAt": "2026-12-29"
+  "updatedAt": "2026-12-30"
 }

@@ -259,6 +259,136 @@
           ]
         ]
       ]
+    },
+    {
+      "end": "?",
+      "firstSeen": "2026-12-30",
+      "reviewCount": 0,
+      "lastReviewedDate": null,
+      "lastRating": null,
+      "nextReview": "2026-12-30",
+      "id": "could-you-for-me",
+      "title": "請對方幫忙處理文件",
+      "zh": "可以幫我{1}{2}嗎？",
+      "columns": [
+        [
+          "禮貌請求",
+          [
+            "Could you",
+            "可以請你"
+          ]
+        ],
+        [
+          "動作",
+          [
+            "print",
+            "列印"
+          ],
+          [
+            "check",
+            "檢查"
+          ],
+          [
+            "copy",
+            "複印"
+          ],
+          [
+            "scan",
+            "掃描"
+          ]
+        ],
+        [
+          "受詞",
+          [
+            "this ticket",
+            "這張票"
+          ],
+          [
+            "this page",
+            "這一頁"
+          ],
+          [
+            "this form",
+            "這份表格"
+          ],
+          [
+            "this map",
+            "這張地圖"
+          ]
+        ],
+        [
+          "受益者",
+          [
+            "for me",
+            "幫我"
+          ]
+        ]
+      ]
+    },
+    {
+      "end": "?",
+      "firstSeen": "2026-12-30",
+      "reviewCount": 0,
+      "lastReviewedDate": null,
+      "lastRating": null,
+      "nextReview": "2026-12-30",
+      "id": "need-document-too",
+      "title": "確認是否也需要另一份資料",
+      "zh": "我也需要{1}{2}嗎？",
+      "columns": [
+        [
+          "詢問必要性",
+          [
+            "Do I need to",
+            "我需要…嗎"
+          ]
+        ],
+        [
+          "動作",
+          [
+            "print",
+            "列印"
+          ],
+          [
+            "show",
+            "出示"
+          ],
+          [
+            "save",
+            "儲存"
+          ],
+          [
+            "send",
+            "傳送"
+          ]
+        ],
+        [
+          "受詞",
+          [
+            "the email",
+            "那封電子郵件"
+          ],
+          [
+            "the ticket",
+            "那張票"
+          ],
+          [
+            "the receipt",
+            "那張收據"
+          ],
+          [
+            "the second page",
+            "第二頁"
+          ]
+        ],
+        [
+          "補充詢問",
+          [
+            "too",
+            "也"
+          ]
+        ]
+      ]
     }
   ]
 }

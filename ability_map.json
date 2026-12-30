@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29",
+  "updatedAt": "2026-12-30",
   "weekStartsOn": "monday",
   "abilities": {
     "travelSpeaking": {
@@ -45,6 +45,26 @@
     }
   },
   "sessions": [
+    {
+      "date": "2026-12-30",
+      "day": 182,
+      "title": "Could You Print This Ticket for Me?",
+      "url": "daily/2026-12-30/",
+      "primary": [
+        "publicEnglish",
+        "travelSpeaking"
+      ],
+      "secondary": [
+        "dailyResponse"
+      ],
+      "evidence": [
+        "Mission: print a ferry ticket at the hotel before the phone battery dies.",
+        "Input: booking email is not valid for boarding. View ticket, show it on a phone or on paper.",
+        "Could you print this ticket for me?",
+        "Do I need to print the email too?",
+        "The first two are free."
+      ]
+    },
     {
       "date": "2026-12-29",
       "day": 181,

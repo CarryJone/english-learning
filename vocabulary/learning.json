@@ -5579,6 +5579,36 @@
       "reviewCount": 0,
       "nextReview": "2026-12-30",
       "lastReviewedDate": null
+    },
+    {
+      "word": "phone",
+      "partOfSpeech": "n.",
+      "chineseMeaning": "電話、手機",
+      "exampleSentence": "Can I show the ticket on my phone?",
+      "dateAdded": "2026-12-30",
+      "reviewCount": 0,
+      "nextReview": "2026-12-31",
+      "lastReviewedDate": null
+    },
+    {
+      "word": "battery",
+      "partOfSpeech": "n.",
+      "chineseMeaning": "電池、電量",
+      "exampleSentence": "My battery is down to five percent.",
+      "dateAdded": "2026-12-30",
+      "reviewCount": 0,
+      "nextReview": "2026-12-31",
+      "lastReviewedDate": null
+    },
+    {
+      "word": "copy",
+      "partOfSpeech": "n.",
+      "chineseMeaning": "一份副本、複本",
+      "exampleSentence": "I'd like a paper copy, please.",
+      "dateAdded": "2026-12-30",
+      "reviewCount": 0,
+      "nextReview": "2026-12-31",
+      "lastReviewedDate": null
     }
   ]
 }

@@ -1,0 +1,253 @@
+{
+  "provider": "kokoro",
+  "speed": 0.8,
+  "language": "en-us",
+  "modelSHA256": "beb0d1848dee9a49da392cc3df26958d46cfa35d321edf434f52949153f0df3a",
+  "voicesSHA256": "bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d",
+  "pauses": {
+    "sameSpeaker": 0.15,
+    "speakerChange": 0.25,
+    "stageChange": 0.4
+  },
+  "sentences": [
+    {
+      "index": 1,
+      "speaker": "narrator",
+      "voice": "af_sarah",
+      "text": "I'm taking the first ferry to the island this morning.",
+      "seconds": 3.552
+    },
+    {
+      "index": 2,
+      "speaker": "narrator",
+      "voice": "af_sarah",
+      "text": "My phone battery's down to five percent.",
+      "seconds": 2.964625
+    },
+    {
+      "index": 3,
+      "speaker": "narrator",
+      "voice": "af_sarah",
+      "text": "I take my phone to the hotel front desk.",
+      "seconds": 3.017333333333333
+    },
+    {
+      "index": 4,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "Hi, could you print this ticket for me?",
+      "seconds": 2.7039583333333335
+    },
+    {
+      "index": 5,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "Sure, is that the ticket on your screen?",
+      "seconds": 3.146
+    },
+    {
+      "index": 6,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "I think so, but I'm not sure.",
+      "seconds": 2.2546666666666666
+    },
+    {
+      "index": 7,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "Let's take a look at the top of the page.",
+      "seconds": 3.2046666666666668
+    },
+    {
+      "index": 8,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "It says booking confirmation.",
+      "seconds": 2.308666666666667
+    },
+    {
+      "index": 9,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "That's just a record of your booking.",
+      "seconds": 2.965333333333333
+    },
+    {
+      "index": 10,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "Oh, there's a link at the bottom.",
+      "seconds": 2.425333333333333
+    },
+    {
+      "index": 11,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "What does it say?",
+      "seconds": 1.5673333333333332
+    },
+    {
+      "index": 12,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "It says “View ticket.”",
+      "seconds": 1.8066666666666666
+    },
+    {
+      "index": 13,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "Go ahead and tap it.",
+      "seconds": 1.9626666666666666
+    },
+    {
+      "index": 14,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "Now I can see my name and a square code.",
+      "seconds": 3.0866666666666664
+    },
+    {
+      "index": 15,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "Great, that's the page we want.",
+      "seconds": 2.5886666666666667
+    },
+    {
+      "index": 16,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "Do I need to print the email too?",
+      "seconds": 2.33
+    },
+    {
+      "index": 17,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "Let's see what the ferry company says.",
+      "seconds": 3.1146666666666665
+    },
+    {
+      "index": 18,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "It says I can show the ticket on my phone or on paper.",
+      "seconds": 3.982666666666667
+    },
+    {
+      "index": 19,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "In that case, you can skip the email.",
+      "seconds": 3.0933333333333333
+    },
+    {
+      "index": 20,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "I'd still like a paper copy in case my battery dies.",
+      "seconds": 4.1706666666666665
+    },
+    {
+      "index": 21,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "No problem, just send the ticket to the address on this card.",
+      "seconds": 4.988
+    },
+    {
+      "index": 22,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "How much does it cost to print one page?",
+      "seconds": 2.7679583333333335
+    },
+    {
+      "index": 23,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "We can print two pages for free before we start charging for each extra page.",
+      "seconds": 6.933333333333334
+    },
+    {
+      "index": 24,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "Sorry, how many pages are free?",
+      "seconds": 2.671333333333333
+    },
+    {
+      "index": 25,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "The first two are free.",
+      "seconds": 2.0693333333333332
+    },
+    {
+      "index": 26,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "Great, I've just sent the ticket.",
+      "seconds": 2.2859583333333333
+    },
+    {
+      "index": 27,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "I've got it, and it's just one page.",
+      "seconds": 3.1333333333333333
+    },
+    {
+      "index": 28,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "Here you go, have a look before you leave.",
+      "seconds": 3.268666666666667
+    },
+    {
+      "index": 29,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "The code looks good, but where's the time?",
+      "seconds": 2.714
+    },
+    {
+      "index": 30,
+      "speaker": "staff",
+      "voice": "am_michael",
+      "text": "It's right under your name, next to the date.",
+      "seconds": 3.498666666666667
+    },
+    {
+      "index": 31,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "There it is, the eight thirty sailing.",
+      "seconds": 2.671333333333333
+    },
+    {
+      "index": 32,
+      "speaker": "traveler",
+      "voice": "af_heart",
+      "text": "Thanks, now I can put my phone away.",
+      "seconds": 2.6399583333333334
+    },
+    {
+      "index": 33,
+      "speaker": "narrator",
+      "voice": "af_sarah",
+      "text": "At the gate, I hold the paper under the scanner.",
+      "seconds": 3.2746666666666666
+    },
+    {
+      "index": 34,
+      "speaker": "narrator",
+      "voice": "af_sarah",
+      "text": "The gate opens, and I walk onto the ferry.",
+      "seconds": 3.135291666666667
+    }
+  ],
+  "articleSeconds": 110.19775
+}

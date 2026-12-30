@@ -1,0 +1,22 @@
+{
+  "provider": "kokoro",
+  "voice": "af_heart",
+  "files": {
+    "1111.mp3": "Could you print this ticket for me?",
+    "1121.mp3": "Could you print this page for me?",
+    "1131.mp3": "Could you print this form for me?",
+    "1141.mp3": "Could you print this map for me?",
+    "1211.mp3": "Could you check this ticket for me?",
+    "1221.mp3": "Could you check this page for me?",
+    "1231.mp3": "Could you check this form for me?",
+    "1241.mp3": "Could you check this map for me?",
+    "1311.mp3": "Could you copy this ticket for me?",
+    "1321.mp3": "Could you copy this page for me?",
+    "1331.mp3": "Could you copy this form for me?",
+    "1341.mp3": "Could you copy this map for me?",
+    "1411.mp3": "Could you scan this ticket for me?",
+    "1421.mp3": "Could you scan this page for me?",
+    "1431.mp3": "Could you scan this form for me?",
+    "1441.mp3": "Could you scan this map for me?"
+  }
+}

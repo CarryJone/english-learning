@@ -1,0 +1,22 @@
+{
+  "provider": "kokoro",
+  "voice": "af_heart",
+  "files": {
+    "1111.mp3": "Do I need to print the email too?",
+    "1121.mp3": "Do I need to print the ticket too?",
+    "1131.mp3": "Do I need to print the receipt too?",
+    "1141.mp3": "Do I need to print the second page too?",
+    "1211.mp3": "Do I need to show the email too?",
+    "1221.mp3": "Do I need to show the ticket too?",
+    "1231.mp3": "Do I need to show the receipt too?",
+    "1241.mp3": "Do I need to show the second page too?",
+    "1311.mp3": "Do I need to save the email too?",
+    "1321.mp3": "Do I need to save the ticket too?",
+    "1331.mp3": "Do I need to save the receipt too?",
+    "1341.mp3": "Do I need to save the second page too?",
+    "1411.mp3": "Do I need to send the email too?",
+    "1421.mp3": "Do I need to send the ticket too?",
+    "1431.mp3": "Do I need to send the receipt too?",
+    "1441.mp3": "Do I need to send the second page too?"
+  }
+}
